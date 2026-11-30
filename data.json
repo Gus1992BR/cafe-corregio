@@ -1,6 +1,6 @@
 {
-  "atualizadoEm": "2026-11-27T18:50-03:00",
-  "humor": "agitado",
+  "atualizadoEm": "2026-11-30T08:59-03:00",
+  "humor": "calmo",
   "indicadores": {
     "selic": {
       "valor": 13.75
@@ -10,8 +10,8 @@
       "mes": "out/2026"
     },
     "dolar": {
-      "valor": 5.5582,
-      "variacao": -1.55
+      "valor": 5.5589,
+      "variacao": 0.12
     },
     "ibov": {
       "valor": 176573,
@@ -20,40 +20,40 @@
   },
   "manchetes": [
     {
-      "titulo": "Petrobras, Vale e Suzano: veja quais ações tiraram euforia do Ibovespa",
+      "titulo": "Curto-circuito provoca incêndio e paralisação de trens na região do Brás, em SP",
       "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/mercados/acoes-ibovespa-quedas-trabuco-27112026/",
-      "hora": "2026-11-27T18:42:26-03:00"
+      "url": "https://www.infomoney.com.br/brasil/curto-circuito-provoca-incendio-e-paralisacao-de-trens-na-regiao-do-bras-em-sp/",
+      "hora": "2026-11-30T08:48:20-03:00"
     },
     {
-      "titulo": "Por que Ibovespa fechou em leve queda após saltar 7 mil pontos com “efeito Trabuco”?",
+      "titulo": "Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta segunda",
       "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/mercados/ibovespa-salta-supera-183-mil-pontos-com-confirmacao-de-trabuco-na-fazenda/",
-      "hora": "2026-11-27T18:36:39-03:00"
+      "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-30112026/",
+      "hora": "2026-11-30T08:46:45-03:00"
     },
     {
-      "titulo": "Petróleo registra primeiro ganho semanal em novembro por temores sobre oferta",
+      "titulo": "Sánchez renuncia à liderança do Partido Socialista espanhol após derrota",
       "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/mercados/petroleo-abertura-fechamento-ira-eua-27112026/",
-      "hora": "2026-11-27T18:30:49-03:00"
+      "url": "https://www.infomoney.com.br/mundo/sanchez-renuncia-a-lideranca-do-partido-socialista-espanhol-apos-derrota/",
+      "hora": "2026-11-30T08:45:56-03:00"
     },
     {
-      "titulo": "Ibovespa anda de lado, mas tem melhor semana desde o primeiro turno; dólar recua 4%",
+      "titulo": "BBI vê Brasil entre grandes apostas da América Latina em 2027 com base em 3 pilares",
       "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-27112026/",
-      "hora": "2026-11-27T18:28:18-03:00"
+      "url": "https://www.infomoney.com.br/mercados/bbi-ve-brasil-entre-grandes-apostas-da-america-latina-em-2027-com-base-em-3-pilares/",
+      "hora": "2026-11-30T08:45:03-03:00"
     },
     {
-      "titulo": "Vendas do Tesouro Direto registram melhor outubro da história",
+      "titulo": "Empresas têm até esta segunda para pagar 1ª parcela do décimo terceiro",
       "fonte": "Agência Brasil",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/vendas-do-tesouro-direto-registram-melhor-outubro-da-historia",
-      "hora": "2026-11-27T18:01:00-03:00"
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/empresas-tem-ate-esta-segunda-para-pagar-1a-parcela-do-decimo-terceiro",
+      "hora": "2026-11-30T07:47:00-03:00"
     },
     {
-      "titulo": "OpenAI processa Apple e acusa empresa de roubar segredos comerciais e bloquear fornecedores",
-      "fonte": "g1",
-      "url": "https://g1.globo.com/tecnologia/noticia/2026/11/27/open-ai-apple-ia-segredo-processo.ghtml",
-      "hora": "2026-11-27T16:47:43-03:00"
+      "titulo": "Receita paga nesta segunda lote da malha fina do Imposto de Renda",
+      "fonte": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/receita-paga-nesta-segunda-lote-da-malha-fina-do-imposto-de-renda",
+      "hora": "2026-11-30T07:18:00-03:00"
     }
   ]
 }
