@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-02T05:41-03:00",
+  "atualizadoEm": "2026-12-02T09:48-03:00",
   "humor": "agitado",
   "indicadores": {
     "selic": {
@@ -10,8 +10,8 @@
       "mes": "out/2026"
     },
     "dolar": {
-      "valor": 5.5892,
-      "variacao": 0.02
+      "valor": 5.5732,
+      "variacao": -0.26
     },
     "ibov": {
       "valor": 174631,
@@ -20,40 +20,40 @@
   },
   "manchetes": [
     {
-      "titulo": "Visão de futuro, grandes sucessos e raros fracassos de Buffett construíram seu legado",
+      "titulo": "Construtoras de baixa renda não convencem só por estarem baratas; veja preferidas",
       "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/mercados/visao-de-futuro-grandes-sucessos-e-raros-fracassos-de-buffett-construiram-seu-legado/",
-      "hora": "2026-12-02T05:30:00-03:00"
+      "url": "https://www.infomoney.com.br/mercados/construtoras-de-baixa-renda-nao-convencem-so-por-estarem-baratas-veja-preferidas/",
+      "hora": "2026-12-02T09:35:00-03:00"
     },
     {
-      "titulo": "Quanto você teria hoje se tivesse investido US$ 100 com Warren Buffett em 1965?",
+      "titulo": "Dólar tem leve baixa na abertura com exterior, PIB e leilões do BC no radar",
       "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/onde-investir/quanto-voce-teria-hoje-se-tivesse-investido-us-100-com-warren-buffett-em-1965/",
-      "hora": "2026-12-02T05:00:00-03:00"
+      "url": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-02122026/",
+      "hora": "2026-12-02T09:22:02-03:00"
     },
     {
-      "titulo": "Efeito Trabuco “esgotou”? Mercado olha para próxima fase após rali de Bolsa e real",
+      "titulo": "Ibovespa Futuro ensaia recuperação após tombo de 2% da véspera; PIB fica no radar",
       "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/mercados/efeito-trabuco-esgotou-mercado-olha-para-proxima-fase-apos-rali-de-bolsa-e-real/",
-      "hora": "2026-12-02T05:00:00-03:00"
+      "url": "https://www.infomoney.com.br/mercados/ibovespa-futuro-ensaia-recuperacao-apos-tombo-de-2-da-vespera-pib-fica-no-radar/",
+      "hora": "2026-12-02T09:19:45-03:00"
     },
     {
-      "titulo": "Vale Day: mineradora aposta em economia de US$ 1 bilhão em 2027",
+      "titulo": "“Warren era único”: de Tim Cook a Bill Gates, líderes homenageiam Buffett",
       "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/mercados/vale-day-mineradora-aposta-em-economia-de-us-1-bilhao-em-2027/",
-      "hora": "2026-12-02T05:00:00-03:00"
+      "url": "https://www.infomoney.com.br/business/de-tim-cook-a-bill-gates-lideres-homenageiam-warren-buffett/",
+      "hora": "2026-12-02T09:17:48-03:00"
     },
     {
-      "titulo": "De quanto era a fortuna de Warren Buffett? Investidor estava entre as 10 pessoas mais ricas do mundo",
+      "titulo": "Economia brasileira recua 0,4% no terceiro trimestre, mostra IBGE",
+      "fonte": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/economia-brasileira-recua-04-no-terceiro-trimestre-mostra-ibge",
+      "hora": "2026-12-02T09:04:00-03:00"
+    },
+    {
+      "titulo": "Bradesco é condenado a pagar R$ 800 mil por exigir trabalho após bater ponto",
       "fonte": "g1",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/02/fortuna-de-warren-buffett-investidor-estava-entre-as-10-pessoas-mais-ricas-do-mundo.ghtml",
-      "hora": "2026-12-02T04:00:00-03:00"
-    },
-    {
-      "titulo": "13º salário, PLR e férias coletivas: o que é direito do trabalhador no fim do ano?",
-      "fonte": "g1",
-      "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/02/o-que-e-direito-do-trabalhador-no-fim-do-ano.ghtml",
-      "hora": "2026-12-02T03:00:00-03:00"
+      "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/02/bradesco-e-condenado-por-exigir-trabalho-apos-bater-ponto.ghtml",
+      "hora": "2026-12-02T09:02:19-03:00"
     }
   ]
 }
