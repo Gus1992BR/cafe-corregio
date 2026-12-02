@@ -1,6 +1,6 @@
 {
-  "atualizadoEm": "2026-12-02T09:48-03:00",
-  "humor": "agitado",
+  "atualizadoEm": "2026-12-02T13:37-03:00",
+  "humor": "calmo",
   "indicadores": {
     "selic": {
       "valor": 13.75
@@ -10,50 +10,50 @@
       "mes": "out/2026"
     },
     "dolar": {
-      "valor": 5.5732,
-      "variacao": -0.26
+      "valor": 5.5842,
+      "variacao": -0.07
     },
     "ibov": {
-      "valor": 174631,
-      "variacao": -2.08
+      "valor": 173924,
+      "variacao": -0.4
     }
   },
   "manchetes": [
     {
-      "titulo": "Construtoras de baixa renda não convencem só por estarem baratas; veja preferidas",
+      "titulo": "Petrobras considera queda de ações como temporária e espera retorno dos investidores",
       "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/mercados/construtoras-de-baixa-renda-nao-convencem-so-por-estarem-baratas-veja-preferidas/",
-      "hora": "2026-12-02T09:35:00-03:00"
+      "url": "https://www.infomoney.com.br/mercados/petrobras-considera-queda-de-acoes-como-temporaria-e-espera-retorno-dos-investidores/",
+      "hora": "2026-12-02T13:26:26-03:00"
     },
     {
-      "titulo": "Dólar tem leve baixa na abertura com exterior, PIB e leilões do BC no radar",
+      "titulo": "Etanol tem alta expressiva em novembro e perde competitividade, diz ValeCard",
       "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-02122026/",
-      "hora": "2026-12-02T09:22:02-03:00"
+      "url": "https://www.infomoney.com.br/economia/etanol-tem-alta-expressiva-em-novembro-e-perde-competitividade-diz-valecard/",
+      "hora": "2026-12-02T13:23:55-03:00"
     },
     {
-      "titulo": "Ibovespa Futuro ensaia recuperação após tombo de 2% da véspera; PIB fica no radar",
+      "titulo": "FII TRBL11 vende três imóveis por R$ 526,7 milhões e prepara expansão do portfólio",
       "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/mercados/ibovespa-futuro-ensaia-recuperacao-apos-tombo-de-2-da-vespera-pib-fica-no-radar/",
-      "hora": "2026-12-02T09:19:45-03:00"
+      "url": "https://www.infomoney.com.br/onde-investir/fii-trbl11-vende-tres-imoveis-por-r-5267-milhoes-e-prepara-expansao-do-portfolio/",
+      "hora": "2026-12-02T13:18:35-03:00"
     },
     {
-      "titulo": "“Warren era único”: de Tim Cook a Bill Gates, líderes homenageiam Buffett",
+      "titulo": "“Vamos literalmente estocar vento”, diz ministro de Minas e Energia",
       "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/business/de-tim-cook-a-bill-gates-lideres-homenageiam-warren-buffett/",
-      "hora": "2026-12-02T09:17:48-03:00"
+      "url": "https://www.infomoney.com.br/politica/vamos-literalmente-estocar-vento-diz-ministro-de-minas-e-energia/",
+      "hora": "2026-12-02T13:16:00-03:00"
     },
     {
-      "titulo": "Economia brasileira recua 0,4% no terceiro trimestre, mostra IBGE",
+      "titulo": "Wolney Queiroz diz que governo alertou fundos sobre Banco Master",
       "fonte": "Agência Brasil",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/economia-brasileira-recua-04-no-terceiro-trimestre-mostra-ibge",
-      "hora": "2026-12-02T09:04:00-03:00"
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/wolney-queiroz-diz-que-governo-alertou-fundos-sobre-banco-master",
+      "hora": "2026-12-02T13:09:00-03:00"
     },
     {
-      "titulo": "Bradesco é condenado a pagar R$ 800 mil por exigir trabalho após bater ponto",
+      "titulo": "UE proíbe IA que cria imagens de nudez sem consentimento e cobra Apple, Google e Meta",
       "fonte": "g1",
-      "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/02/bradesco-e-condenado-por-exigir-trabalho-apos-bater-ponto.ghtml",
-      "hora": "2026-12-02T09:02:19-03:00"
+      "url": "https://g1.globo.com/tecnologia/noticia/2026/12/02/uniao-europeia-proibi-ia-que-cria-imagens-sexualizadas.ghtml",
+      "hora": "2026-12-02T13:02:00-03:00"
     }
   ]
 }
