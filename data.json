@@ -1,6 +1,6 @@
 {
-  "atualizadoEm": "2026-12-01T06:46-03:00",
-  "humor": "calmo",
+  "atualizadoEm": "2026-12-02T05:41-03:00",
+  "humor": "agitado",
   "indicadores": {
     "selic": {
       "valor": 13.75
@@ -10,50 +10,50 @@
       "mes": "out/2026"
     },
     "dolar": {
-      "valor": 5.568,
-      "variacao": -0.05
+      "valor": 5.5892,
+      "variacao": 0.02
     },
     "ibov": {
-      "valor": 178348,
-      "variacao": 1.01
+      "valor": 174631,
+      "variacao": -2.08
     }
   },
   "manchetes": [
     {
-      "titulo": "Trabuco, JOLTS, PMIs e Nvidia: o que movimenta os mercados nesta terça-feira",
+      "titulo": "Visão de futuro, grandes sucessos e raros fracassos de Buffett construíram seu legado",
       "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/mercados/trabuco-jolts-pmis-nvidia-agenda-terca-01122026/",
-      "hora": "2026-12-01T06:04:43-03:00"
+      "url": "https://www.infomoney.com.br/mercados/visao-de-futuro-grandes-sucessos-e-raros-fracassos-de-buffett-construiram-seu-legado/",
+      "hora": "2026-12-02T05:30:00-03:00"
     },
     {
-      "titulo": "Na adoção da IA, mulheres em cargos de liderança estão à frente, diz pesquisa",
+      "titulo": "Quanto você teria hoje se tivesse investido US$ 100 com Warren Buffett em 1965?",
       "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/carreira/mulheres-homens-preparo-inteligencia-artificial-trabalho/",
-      "hora": "2026-12-01T06:00:00-03:00"
+      "url": "https://www.infomoney.com.br/onde-investir/quanto-voce-teria-hoje-se-tivesse-investido-us-100-com-warren-buffett-em-1965/",
+      "hora": "2026-12-02T05:00:00-03:00"
     },
     {
-      "titulo": "Testamento solidário: saiba como transformar parte da herança em legado social",
+      "titulo": "Efeito Trabuco “esgotou”? Mercado olha para próxima fase após rali de Bolsa e real",
       "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/minhas-financas/testamento-solidario-saiba-como-transformar-parte-da-heranca-em-legado-social/",
-      "hora": "2026-12-01T06:00:00-03:00"
+      "url": "https://www.infomoney.com.br/mercados/efeito-trabuco-esgotou-mercado-olha-para-proxima-fase-apos-rali-de-bolsa-e-real/",
+      "hora": "2026-12-02T05:00:00-03:00"
     },
     {
-      "titulo": "Futuros de NY avançam pouco com depoimento de CEO da Nvidia no radar",
+      "titulo": "Vale Day: mineradora aposta em economia de US$ 1 bilhão em 2027",
       "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/mercados/futuros-de-ny-avancam-pouco-com-depoimento-de-ceo-da-nvidia-no-radar/",
-      "hora": "2026-12-01T05:47:17-03:00"
+      "url": "https://www.infomoney.com.br/mercados/vale-day-mineradora-aposta-em-economia-de-us-1-bilhao-em-2027/",
+      "hora": "2026-12-02T05:00:00-03:00"
     },
     {
-      "titulo": "Como proteger suas contas com gerenciadores de senhas e chaves de acesso; VÍDEO",
+      "titulo": "De quanto era a fortuna de Warren Buffett? Investidor estava entre as 10 pessoas mais ricas do mundo",
       "fonte": "g1",
-      "url": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/01/como-proteger-suas-contas-com-gerenciadores-de-senhas-e-chaves-de-acesso-video.ghtml",
-      "hora": "2026-12-01T03:00:00-03:00"
+      "url": "https://g1.globo.com/economia/noticia/2026/12/02/fortuna-de-warren-buffett-investidor-estava-entre-as-10-pessoas-mais-ricas-do-mundo.ghtml",
+      "hora": "2026-12-02T04:00:00-03:00"
     },
     {
-      "titulo": "Vai ficar mais difícil se aposentar em 2027? Veja o que muda e como calcular o benefício",
+      "titulo": "13º salário, PLR e férias coletivas: o que é direito do trabalhador no fim do ano?",
       "fonte": "g1",
-      "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/01/aposentar-em-2027-veja-o-que-muda.ghtml",
-      "hora": "2026-12-01T02:00:00-03:00"
+      "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/02/o-que-e-direito-do-trabalhador-no-fim-do-ano.ghtml",
+      "hora": "2026-12-02T03:00:00-03:00"
     }
   ]
 }
