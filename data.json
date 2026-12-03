@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-02T13:37-03:00",
+  "atualizadoEm": "2026-12-03T10:13-03:00",
   "humor": "calmo",
   "indicadores": {
     "selic": {
@@ -10,50 +10,50 @@
       "mes": "out/2026"
     },
     "dolar": {
-      "valor": 5.5842,
-      "variacao": -0.07
+      "valor": 5.6158,
+      "variacao": 0.46
     },
     "ibov": {
-      "valor": 173924,
-      "variacao": -0.4
+      "valor": 172625,
+      "variacao": -1.15
     }
   },
   "manchetes": [
     {
-      "titulo": "Petrobras considera queda de ações como temporária e espera retorno dos investidores",
+      "titulo": "Computação quântica ameaça o Bitcoin? Entenda o alerta que derrubou a criptomoeda",
       "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/mercados/petrobras-considera-queda-de-acoes-como-temporaria-e-espera-retorno-dos-investidores/",
-      "hora": "2026-12-02T13:26:26-03:00"
+      "url": "https://www.infomoney.com.br/onde-investir/computacao-quantica-ameaca-o-bitcoin-entenda-o-alerta-que-derrubou-a-criptomoeda/",
+      "hora": "2026-12-03T10:03:10-03:00"
     },
     {
-      "titulo": "Etanol tem alta expressiva em novembro e perde competitividade, diz ValeCard",
+      "titulo": "“Imposto do pecado” precisa ser aprovado até dezembro para garantir cobrança em 2027",
       "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/economia/etanol-tem-alta-expressiva-em-novembro-e-perde-competitividade-diz-valecard/",
-      "hora": "2026-12-02T13:23:55-03:00"
+      "url": "https://www.infomoney.com.br/politica/imposto-do-pecado-precisa-ser-aprovado-ate-dezembro-para-garantir-cobranca-em-2027/",
+      "hora": "2026-12-03T09:55:06-03:00"
     },
     {
-      "titulo": "FII TRBL11 vende três imóveis por R$ 526,7 milhões e prepara expansão do portfólio",
+      "titulo": "Grupo Dolly entra com pedido de recuperação extrajudicial",
       "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/onde-investir/fii-trbl11-vende-tres-imoveis-por-r-5267-milhoes-e-prepara-expansao-do-portfolio/",
-      "hora": "2026-12-02T13:18:35-03:00"
+      "url": "https://www.infomoney.com.br/business/grupo-dolly-entra-com-pedido-de-recuperacao-extrajudicial-2/",
+      "hora": "2026-12-03T09:52:24-03:00"
     },
     {
-      "titulo": "“Vamos literalmente estocar vento”, diz ministro de Minas e Energia",
-      "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/politica/vamos-literalmente-estocar-vento-diz-ministro-de-minas-e-energia/",
-      "hora": "2026-12-02T13:16:00-03:00"
-    },
-    {
-      "titulo": "Wolney Queiroz diz que governo alertou fundos sobre Banco Master",
+      "titulo": "Entenda novo programa de incentivo à indústria química sustentável",
       "fonte": "Agência Brasil",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/wolney-queiroz-diz-que-governo-alertou-fundos-sobre-banco-master",
-      "hora": "2026-12-02T13:09:00-03:00"
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/entenda-novo-programa-de-incentivo-industria-quimica-sustentavel",
+      "hora": "2026-12-03T09:52:00-03:00"
     },
     {
-      "titulo": "UE proíbe IA que cria imagens de nudez sem consentimento e cobra Apple, Google e Meta",
-      "fonte": "g1",
-      "url": "https://g1.globo.com/tecnologia/noticia/2026/12/02/uniao-europeia-proibi-ia-que-cria-imagens-sexualizadas.ghtml",
-      "hora": "2026-12-02T13:02:00-03:00"
+      "titulo": "Cyber Monday: faturamento no varejo físico cresce 47,8%, diz TOTVS",
+      "fonte": "InfoMoney",
+      "url": "https://www.infomoney.com.br/consumo/cyber-monday-faturamento-no-varejo-fisico-cresce-478-diz-totvs/",
+      "hora": "2026-12-03T09:50:36-03:00"
+    },
+    {
+      "titulo": "Novo aplicativo da Caixa permite consultar saldos esquecidos",
+      "fonte": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/novo-aplicativo-da-caixa-permite-consultar-saldos-esquecidos",
+      "hora": "2026-12-03T09:38:00-03:00"
     }
   ]
 }
