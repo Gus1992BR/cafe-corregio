@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-03T13:58-03:00",
+  "atualizadoEm": "2026-12-03T17:55-03:00",
   "humor": "calmo",
   "indicadores": {
     "selic": {
@@ -10,50 +10,50 @@
       "mes": "out/2026"
     },
     "dolar": {
-      "valor": 5.6148,
-      "variacao": 0.44
+      "valor": 5.6668,
+      "variacao": 1.37
     },
     "ibov": {
-      "valor": 171666,
-      "variacao": -0.56
+      "valor": 170696,
+      "variacao": -1.12
     }
   },
   "manchetes": [
     {
-      "titulo": "Mercosul corrige foto oficial após Mauro Vieira aparecer com bigode “artificial”",
+      "titulo": "Dólar hoje sobe a R$ 5,86, após notícia sobre recuo em discussão de gastos do governo",
       "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/mundo/mercosul-corrige-foto-oficial-apos-mauro-vieira-aparecer-com-bigode-artificial/",
-      "hora": "2026-12-03T13:51:50-03:00"
+      "url": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-03122026/",
+      "hora": "2026-12-03T17:51:20-03:00"
     },
     {
-      "titulo": "População pode opinar sobre plano de aeroportos para próximos 30 anos",
-      "fonte": "Agência Brasil",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/populacao-pode-opinar-sobre-plano-de-aeroportos-para-proximos-30-anos",
-      "hora": "2026-12-03T13:50:00-03:00"
-    },
-    {
-      "titulo": "Alcolumbre e Motta exaltam união em cerimônia com Lula que promulgou PEC da Segurança",
+      "titulo": "Câmara aprova projeto que regulamenta atuação das big techs no Brasil",
       "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/politica/alcolumbre-e-motta-exaltam-uniao-em-cerimonia-com-lula-que-promulgou-pec-da-seguranca/",
-      "hora": "2026-12-03T13:33:48-03:00"
+      "url": "https://www.infomoney.com.br/politica/camara-aprova-projeto-que-regulamenta-atuacao-das-big-techs-no-brasil/",
+      "hora": "2026-12-03T17:50:07-03:00"
     },
     {
-      "titulo": "Senado aprova Estatuto do Aprendiz e reduz multa a empresas que descumprirem cota",
-      "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/brasil/senado-aprova-estatuto-do-aprendiz-e-reduz-multa-a-empresas-que-descumprirem-cota/",
-      "hora": "2026-12-03T13:31:06-03:00"
-    },
-    {
-      "titulo": "TSE libera Avante para integrar federação com PRD e Solidariedade",
-      "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/politica/tse-libera-avante-para-integrar-federacao-com-prd-e-solidariedade/",
-      "hora": "2026-12-03T13:29:27-03:00"
-    },
-    {
-      "titulo": "Meta restringe recomendações de conteúdo realista gerado por IA sem identificação",
+      "titulo": "Entenda as medidas em discussão na segunda etapa do pacote fiscal do governo federal",
       "fonte": "g1",
-      "url": "https://g1.globo.com/tecnologia/noticia/2026/12/03/instagram-restringe-recomendacoes-de-conteudo-realista-gerado-por-ia-sem-identificacao.ghtml",
-      "hora": "2026-12-03T12:58:14-03:00"
+      "url": "https://g1.globo.com/economia/noticia/2026/12/03/entenda-as-medidas-em-discussao-na-segunda-etapa-do-pacote-fiscal-do-governo-federal.ghtml",
+      "hora": "2026-12-03T17:15:05-03:00"
+    },
+    {
+      "titulo": "Vale projeta EBITDA de até US$ 23 bilhões em 2032 e admite aquisições seletivas",
+      "fonte": "InfoMoney",
+      "url": "https://www.infomoney.com.br/mercados/vale-projeta-ebitda-de-ate-us-23-bilhoes-em-2032-e-admite-aquisicoes-seletivas/",
+      "hora": "2026-12-03T17:05:51-03:00"
+    },
+    {
+      "titulo": "Lula pode entregar articulação política ao MDB e dar espaço ao centrão em ministério",
+      "fonte": "InfoMoney",
+      "url": "https://www.infomoney.com.br/politica/lula-pode-entregar-articulacao-politica-ao-mdb-e-dar-espaco-ao-centrao-em-ministerio/",
+      "hora": "2026-12-03T16:44:54-03:00"
+    },
+    {
+      "titulo": "Amazon encomenda 120 lançamentos à Blue Origin para acelerar projeto de internet via satélite",
+      "fonte": "g1",
+      "url": "https://g1.globo.com/inovacao/noticia/2026/12/03/amazon-encomenda-120-lancamentos-a-blue-origin-para-acelerar-projeto-de-internet-via-satelite.ghtml",
+      "hora": "2026-12-03T15:47:53-03:00"
     }
   ]
 }
