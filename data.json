@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-03T10:13-03:00",
+  "atualizadoEm": "2026-12-03T13:58-03:00",
   "humor": "calmo",
   "indicadores": {
     "selic": {
@@ -10,50 +10,50 @@
       "mes": "out/2026"
     },
     "dolar": {
-      "valor": 5.6158,
-      "variacao": 0.46
+      "valor": 5.6148,
+      "variacao": 0.44
     },
     "ibov": {
-      "valor": 172625,
-      "variacao": -1.15
+      "valor": 171666,
+      "variacao": -0.56
     }
   },
   "manchetes": [
     {
-      "titulo": "Computação quântica ameaça o Bitcoin? Entenda o alerta que derrubou a criptomoeda",
+      "titulo": "Mercosul corrige foto oficial após Mauro Vieira aparecer com bigode “artificial”",
       "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/onde-investir/computacao-quantica-ameaca-o-bitcoin-entenda-o-alerta-que-derrubou-a-criptomoeda/",
-      "hora": "2026-12-03T10:03:10-03:00"
+      "url": "https://www.infomoney.com.br/mundo/mercosul-corrige-foto-oficial-apos-mauro-vieira-aparecer-com-bigode-artificial/",
+      "hora": "2026-12-03T13:51:50-03:00"
     },
     {
-      "titulo": "“Imposto do pecado” precisa ser aprovado até dezembro para garantir cobrança em 2027",
-      "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/politica/imposto-do-pecado-precisa-ser-aprovado-ate-dezembro-para-garantir-cobranca-em-2027/",
-      "hora": "2026-12-03T09:55:06-03:00"
-    },
-    {
-      "titulo": "Grupo Dolly entra com pedido de recuperação extrajudicial",
-      "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/business/grupo-dolly-entra-com-pedido-de-recuperacao-extrajudicial-2/",
-      "hora": "2026-12-03T09:52:24-03:00"
-    },
-    {
-      "titulo": "Entenda novo programa de incentivo à indústria química sustentável",
+      "titulo": "População pode opinar sobre plano de aeroportos para próximos 30 anos",
       "fonte": "Agência Brasil",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/entenda-novo-programa-de-incentivo-industria-quimica-sustentavel",
-      "hora": "2026-12-03T09:52:00-03:00"
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/populacao-pode-opinar-sobre-plano-de-aeroportos-para-proximos-30-anos",
+      "hora": "2026-12-03T13:50:00-03:00"
     },
     {
-      "titulo": "Cyber Monday: faturamento no varejo físico cresce 47,8%, diz TOTVS",
+      "titulo": "Alcolumbre e Motta exaltam união em cerimônia com Lula que promulgou PEC da Segurança",
       "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/consumo/cyber-monday-faturamento-no-varejo-fisico-cresce-478-diz-totvs/",
-      "hora": "2026-12-03T09:50:36-03:00"
+      "url": "https://www.infomoney.com.br/politica/alcolumbre-e-motta-exaltam-uniao-em-cerimonia-com-lula-que-promulgou-pec-da-seguranca/",
+      "hora": "2026-12-03T13:33:48-03:00"
     },
     {
-      "titulo": "Novo aplicativo da Caixa permite consultar saldos esquecidos",
-      "fonte": "Agência Brasil",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/novo-aplicativo-da-caixa-permite-consultar-saldos-esquecidos",
-      "hora": "2026-12-03T09:38:00-03:00"
+      "titulo": "Senado aprova Estatuto do Aprendiz e reduz multa a empresas que descumprirem cota",
+      "fonte": "InfoMoney",
+      "url": "https://www.infomoney.com.br/brasil/senado-aprova-estatuto-do-aprendiz-e-reduz-multa-a-empresas-que-descumprirem-cota/",
+      "hora": "2026-12-03T13:31:06-03:00"
+    },
+    {
+      "titulo": "TSE libera Avante para integrar federação com PRD e Solidariedade",
+      "fonte": "InfoMoney",
+      "url": "https://www.infomoney.com.br/politica/tse-libera-avante-para-integrar-federacao-com-prd-e-solidariedade/",
+      "hora": "2026-12-03T13:29:27-03:00"
+    },
+    {
+      "titulo": "Meta restringe recomendações de conteúdo realista gerado por IA sem identificação",
+      "fonte": "g1",
+      "url": "https://g1.globo.com/tecnologia/noticia/2026/12/03/instagram-restringe-recomendacoes-de-conteudo-realista-gerado-por-ia-sem-identificacao.ghtml",
+      "hora": "2026-12-03T12:58:14-03:00"
     }
   ]
 }
