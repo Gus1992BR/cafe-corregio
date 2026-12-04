@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-03T17:55-03:00",
+  "atualizadoEm": "2026-12-04T07:33-03:00",
   "humor": "calmo",
   "indicadores": {
     "selic": {
@@ -10,50 +10,50 @@
       "mes": "out/2026"
     },
     "dolar": {
-      "valor": 5.6668,
-      "variacao": 1.37
+      "valor": 5.647,
+      "variacao": -0.38
     },
     "ibov": {
-      "valor": 170696,
-      "variacao": -1.12
+      "valor": 170703,
+      "variacao": -1.11
     }
   },
   "manchetes": [
     {
-      "titulo": "Dólar hoje sobe a R$ 5,86, após notícia sobre recuo em discussão de gastos do governo",
+      "titulo": "Suzano (SUZB3) anuncia R$ 5,6 mi em dividendos adicionais; veja quem tem direito",
       "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-03122026/",
-      "hora": "2026-12-03T17:51:20-03:00"
+      "url": "https://www.infomoney.com.br/mercados/suzano-suzb3-anuncia-r-56-mi-em-dividendos-adicionais-veja-quem-tem-direito/",
+      "hora": "2026-12-04T07:18:41-03:00"
     },
     {
-      "titulo": "Câmara aprova projeto que regulamenta atuação das big techs no Brasil",
+      "titulo": "Minidólar (WDOF27): dólar ganha força e busca novas altas em dia de payroll",
       "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/politica/camara-aprova-projeto-que-regulamenta-atuacao-das-big-techs-no-brasil/",
-      "hora": "2026-12-03T17:50:07-03:00"
+      "url": "https://www.infomoney.com.br/mercados/minidolar-hoje-futuro-do-dolar-wdof27-04122026/",
+      "hora": "2026-12-04T07:07:00-03:00"
     },
     {
-      "titulo": "Entenda as medidas em discussão na segunda etapa do pacote fiscal do governo federal",
+      "titulo": "Mini-índice (WINZ26): pressão vendedora ameaça os 170 mil pontos em dia de payroll",
+      "fonte": "InfoMoney",
+      "url": "https://www.infomoney.com.br/mercados/mini-indice-hoje-futuro-ibovespa-winz26-04122026/",
+      "hora": "2026-12-04T07:05:00-03:00"
+    },
+    {
+      "titulo": "Day Trade hoje (4): Ibovespa ameaça suportes e dólar ganha força antes do payroll",
+      "fonte": "InfoMoney",
+      "url": "https://www.infomoney.com.br/mercados/mercados-day-trade-hoje-analistas-04122026/",
+      "hora": "2026-12-04T07:03:00-03:00"
+    },
+    {
+      "titulo": "Menos bois, carne mais cara: por que a produção brasileira deve encolher em 2026 e 2027",
       "fonte": "g1",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/03/entenda-as-medidas-em-discussao-na-segunda-etapa-do-pacote-fiscal-do-governo-federal.ghtml",
-      "hora": "2026-12-03T17:15:05-03:00"
+      "url": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/04/menos-bois-carne-mais-cara-por-que-a-producao-brasileira-deve-encolher-em-2026-e-2027.ghtml",
+      "hora": "2026-12-04T05:00:00-03:00"
     },
     {
-      "titulo": "Vale projeta EBITDA de até US$ 23 bilhões em 2032 e admite aquisições seletivas",
-      "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/mercados/vale-projeta-ebitda-de-ate-us-23-bilhoes-em-2032-e-admite-aquisicoes-seletivas/",
-      "hora": "2026-12-03T17:05:51-03:00"
-    },
-    {
-      "titulo": "Lula pode entregar articulação política ao MDB e dar espaço ao centrão em ministério",
-      "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/politica/lula-pode-entregar-articulacao-politica-ao-mdb-e-dar-espaco-ao-centrao-em-ministerio/",
-      "hora": "2026-12-03T16:44:54-03:00"
-    },
-    {
-      "titulo": "Amazon encomenda 120 lançamentos à Blue Origin para acelerar projeto de internet via satélite",
+      "titulo": "Câmara avança com projeto que prevê até 3 anos de prisão para quem organiza ou divulga rachas",
       "fonte": "g1",
-      "url": "https://g1.globo.com/inovacao/noticia/2026/12/03/amazon-encomenda-120-lancamentos-a-blue-origin-para-acelerar-projeto-de-internet-via-satelite.ghtml",
-      "hora": "2026-12-03T15:47:53-03:00"
+      "url": "https://g1.globo.com/carros/noticia/2026/12/04/camara-avanca-com-projeto-que-preve-ate-3-anos-de-prisao-para-quem-organiza-ou-divulga-rachas.ghtml",
+      "hora": "2026-12-04T04:00:02-03:00"
     }
   ]
 }
