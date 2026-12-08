@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-08T04:00-03:00",
+  "atualizadoEm": "2026-12-08T19:17-03:00",
   "humor": "calmo",
   "indicadores": {
     "selic": {
@@ -10,50 +10,50 @@
       "mes": "out/2026"
     },
     "dolar": {
-      "valor": 5.6825,
-      "variacao": -0.34
+      "valor": 5.7094,
+      "variacao": 0.44
     },
     "ibov": {
-      "valor": 168867,
-      "variacao": -0.83
+      "valor": 167726,
+      "variacao": -0.68
     }
   },
   "manchetes": [
     {
-      "titulo": "De agricultores a especialistas em IA: veja as profissões que devem ganhar e perder espaço até 2032",
-      "fonte": "g1",
-      "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/08/de-agricultores-a-especialistas-em-ia-veja-as-profissoes-que-devem-ganhar-e-perder-espaco-ate-2032.ghtml",
-      "hora": "2026-12-08T03:00:01-03:00"
-    },
-    {
-      "titulo": "Governo Lula propõe imposto de 5% sobre a receita de big techs que atuam no Brasil",
-      "fonte": "g1",
-      "url": "https://g1.globo.com/politica/noticia/2026/12/08/governo-lula-propoe-imposto-de-5percent-sobre-a-receita-de-big-techs-que-atuam-no-brasil.ghtml",
-      "hora": "2026-12-08T02:00:00-03:00"
-    },
-    {
-      "titulo": "Produtores rurais ricos, bancos e Big Techs: quem vai pagar mais imposto com novo pacote de ajuste do Lula?",
-      "fonte": "g1",
-      "url": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/08/produtores-rurais-ricos-bancos-e-big-techs-quem-vai-pagar-mais-imposto-com-novo-pacote-de-ajuste-do-lula.ghtml",
-      "hora": "2026-12-08T00:00:00-03:00"
-    },
-    {
-      "titulo": "Moretti mantém protagonismo na elaboração e negociação do segundo pacote fiscal de Lula",
-      "fonte": "g1",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/08/moretti-mantem-protagonismo-na-elaboracao-e-negociacao-do-segundo-pacote-fiscal-de-lula.ghtml",
-      "hora": "2026-12-08T00:00:00-03:00"
-    },
-    {
-      "titulo": "Dia de Sorte: confira o resultado do concurso 1366 sorteado nesta segunda (7)",
+      "titulo": "Jaques: Tendência é que corte de emendas se concentre apenas em emendas de bancada",
       "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/consumo/dia-de-sorte-confira-o-resultado-do-concurso-1366-sorteado-nesta-segunda-7/",
-      "hora": "2026-12-07T21:18:51-03:00"
+      "url": "https://www.infomoney.com.br/politica/jaques-tendencia-e-que-corte-de-emendas-se-concentre-apenas-em-emendas-de-bancada/",
+      "hora": "2026-12-08T19:16:31-03:00"
     },
     {
-      "titulo": "Lotomania: confira o resultado do concurso 3008 sorteado nesta segunda-feira (7)",
+      "titulo": "Crédito tributário para bancos no pacote fiscal deve ficar restrito a calotes do agro",
       "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/consumo/lotomania-confira-o-resultado-do-concurso-3008-sorteado-nesta-segunda-feira-7/",
-      "hora": "2026-12-07T21:12:46-03:00"
+      "url": "https://www.infomoney.com.br/politica/credito-tributario-para-bancos-no-pacote-fiscal-deve-ficar-restrito-a-calotes-do-agro/",
+      "hora": "2026-12-08T19:07:41-03:00"
+    },
+    {
+      "titulo": "Editora Globo faz demissões e anuncia encerramento do jornal Extra",
+      "fonte": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/editora-globo-faz-demissoes-e-anuncia-encerramento-do-jornal-extra",
+      "hora": "2026-12-08T19:07:00-03:00"
+    },
+    {
+      "titulo": "Maioria dos líderes concorda com redução de R$ 11 bilhões de emendas, diz Benevides",
+      "fonte": "InfoMoney",
+      "url": "https://www.infomoney.com.br/politica/maioria-dos-lideres-concorda-com-reducao-de-r-11-bilhoes-de-emendas-diz-benevides/",
+      "hora": "2026-12-08T19:06:03-03:00"
+    },
+    {
+      "titulo": "Durigan: PEC vai cortar 30% de todas as emendas; definição como caberá ao Congresso",
+      "fonte": "InfoMoney",
+      "url": "https://www.infomoney.com.br/politica/durigan-pec-vai-cortar-30-de-todas-as-emendas-definicao-como-cabera-ao-congresso/",
+      "hora": "2026-12-08T19:04:57-03:00"
+    },
+    {
+      "titulo": "Governo do DF propõe federalização ou privatização do BRB",
+      "fonte": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-do-df-propoe-federalizacao-ou-privatizacao-do-brb",
+      "hora": "2026-12-08T18:15:00-03:00"
     }
   ]
 }
