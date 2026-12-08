@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-08T00:54-03:00",
+  "atualizadoEm": "2026-12-08T04:00-03:00",
   "humor": "calmo",
   "indicadores": {
     "selic": {
@@ -19,6 +19,18 @@
     }
   },
   "manchetes": [
+    {
+      "titulo": "De agricultores a especialistas em IA: veja as profissões que devem ganhar e perder espaço até 2032",
+      "fonte": "g1",
+      "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/08/de-agricultores-a-especialistas-em-ia-veja-as-profissoes-que-devem-ganhar-e-perder-espaco-ate-2032.ghtml",
+      "hora": "2026-12-08T03:00:01-03:00"
+    },
+    {
+      "titulo": "Governo Lula propõe imposto de 5% sobre a receita de big techs que atuam no Brasil",
+      "fonte": "g1",
+      "url": "https://g1.globo.com/politica/noticia/2026/12/08/governo-lula-propoe-imposto-de-5percent-sobre-a-receita-de-big-techs-que-atuam-no-brasil.ghtml",
+      "hora": "2026-12-08T02:00:00-03:00"
+    },
     {
       "titulo": "Produtores rurais ricos, bancos e Big Techs: quem vai pagar mais imposto com novo pacote de ajuste do Lula?",
       "fonte": "g1",
@@ -42,18 +54,6 @@
       "fonte": "InfoMoney",
       "url": "https://www.infomoney.com.br/consumo/lotomania-confira-o-resultado-do-concurso-3008-sorteado-nesta-segunda-feira-7/",
       "hora": "2026-12-07T21:12:46-03:00"
-    },
-    {
-      "titulo": "Lei de Dosimetria pode reduzir inelegibilidade de Bolsonaro",
-      "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/brasil/lei-de-dosimetria-pode-reduzir-inelegibilidade-de-bolsonaro/",
-      "hora": "2026-12-07T21:09:18-03:00"
-    },
-    {
-      "titulo": "Lotofácil hoje, concurso 3848: confira o resultado sorteado neste segunda (7)",
-      "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/consumo/lotofacil-hoje-concurso-3848-confira-o-resultado-sorteado-neste-segunda-7/",
-      "hora": "2026-12-07T21:07:57-03:00"
     }
   ]
 }
