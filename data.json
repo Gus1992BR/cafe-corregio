@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-04T23:47-03:00",
+  "atualizadoEm": "2026-12-07T21:25-03:00",
   "humor": "calmo",
   "indicadores": {
     "selic": {
@@ -10,50 +10,50 @@
       "mes": "out/2026"
     },
     "dolar": {
-      "valor": 5.7034,
-      "variacao": 0.61
+      "valor": 5.6872,
+      "variacao": -0.26
     },
     "ibov": {
-      "valor": 170284,
-      "variacao": -0.25
+      "valor": 168867,
+      "variacao": -0.83
     }
   },
   "manchetes": [
     {
-      "titulo": "Dia de Sorte: confira o resultado do concurso 1364 sorteado nesta sexta-feira (4)",
+      "titulo": "Dia de Sorte: confira o resultado do concurso 1366 sorteado nesta segunda (7)",
       "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/consumo/dia-de-sorte-confira-o-resultado-do-concurso-1364-sorteado-nesta-sexta-feira-4/",
-      "hora": "2026-12-04T21:45:45-03:00"
+      "url": "https://www.infomoney.com.br/consumo/dia-de-sorte-confira-o-resultado-do-concurso-1366-sorteado-nesta-segunda-7/",
+      "hora": "2026-12-07T21:18:51-03:00"
     },
     {
-      "titulo": "RD Saúde (RADL3) aprova R$ 165,8 mi em proventos",
+      "titulo": "Lotomania: confira o resultado do concurso 3008 sorteado nesta segunda-feira (7)",
       "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/mercados/rd-saude-radl3-aprova-r-1658-mi-em-proventos/",
-      "hora": "2026-12-04T21:29:45-03:00"
+      "url": "https://www.infomoney.com.br/consumo/lotomania-confira-o-resultado-do-concurso-3008-sorteado-nesta-segunda-feira-7/",
+      "hora": "2026-12-07T21:12:46-03:00"
     },
     {
-      "titulo": "Lotomania: confira o resultado do concurso 3007 sorteado nesta sexta-feira (4)",
+      "titulo": "Lei de Dosimetria pode reduzir inelegibilidade de Bolsonaro",
       "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/consumo/lotomania-confira-o-resultado-do-concurso-3007-sorteado-nesta-sexta-feira-4/",
-      "hora": "2026-12-04T21:22:36-03:00"
+      "url": "https://www.infomoney.com.br/brasil/lei-de-dosimetria-pode-reduzir-inelegibilidade-de-bolsonaro/",
+      "hora": "2026-12-07T21:09:18-03:00"
     },
     {
-      "titulo": "Lotofácil hoje, concurso 3846: confira o resultado sorteado nesta sexta-feira (4)",
+      "titulo": "Lotofácil hoje, concurso 3848: confira o resultado sorteado neste segunda (7)",
       "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/consumo/lotofacil-hoje-concurso-3846-confira-o-resultado-sorteado-nesta-sexta-feira-4/",
-      "hora": "2026-12-04T21:19:07-03:00"
+      "url": "https://www.infomoney.com.br/consumo/lotofacil-hoje-concurso-3848-confira-o-resultado-sorteado-neste-segunda-7/",
+      "hora": "2026-12-07T21:07:57-03:00"
     },
     {
-      "titulo": "Após proibição das bets, 97% dos apostadores pararam ou reduziram jogo",
+      "titulo": "Pix bate recorde e supera 330 milhões de transações em um dia",
       "fonte": "Agência Brasil",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/apos-proibicao-das-bets-97-dos-apostadores-pararam-ou-reduziram-jogo",
-      "hora": "2026-12-04T19:56:00-03:00"
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pix-bate-recorde-e-supera-330-milhoes-de-transacoes-em-um-dia",
+      "hora": "2026-12-07T20:52:00-03:00"
     },
     {
-      "titulo": "Dólar fecha acima de R$ 5,70 e sobe 3,5% na semana",
+      "titulo": "Big techs concentram poder e ameaçam democracia, diz relatório",
       "fonte": "Agência Brasil",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-fecha-acima-de-r-570-e-sobe-35-na-semana",
-      "hora": "2026-12-04T19:43:00-03:00"
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/big-techs-concentram-poder-e-ameacam-democracia-diz-relatorio",
+      "hora": "2026-12-07T19:49:00-03:00"
     }
   ]
 }
