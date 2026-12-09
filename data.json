@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-08T19:17-03:00",
+  "atualizadoEm": "2026-12-08T22:05-03:00",
   "humor": "calmo",
   "indicadores": {
     "selic": {
@@ -10,8 +10,8 @@
       "mes": "out/2026"
     },
     "dolar": {
-      "valor": 5.7094,
-      "variacao": 0.44
+      "valor": 5.7181,
+      "variacao": 0.6
     },
     "ibov": {
       "valor": 167726,
@@ -20,40 +20,40 @@
   },
   "manchetes": [
     {
-      "titulo": "Jaques: Tendência é que corte de emendas se concentre apenas em emendas de bancada",
+      "titulo": "Dia de Sorte: confira o resultado do concurso 1367 sorteado nesta terça (8)",
       "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/politica/jaques-tendencia-e-que-corte-de-emendas-se-concentre-apenas-em-emendas-de-bancada/",
-      "hora": "2026-12-08T19:16:31-03:00"
+      "url": "https://www.infomoney.com.br/consumo/dia-de-sorte-confira-o-resultado-do-concurso-1367-sorteado-nesta-terca-8/",
+      "hora": "2026-12-08T21:16:59-03:00"
     },
     {
-      "titulo": "Crédito tributário para bancos no pacote fiscal deve ficar restrito a calotes do agro",
+      "titulo": "Lotofácil hoje, concurso 3849: confira o resultado sorteado neste terça (8)",
       "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/politica/credito-tributario-para-bancos-no-pacote-fiscal-deve-ficar-restrito-a-calotes-do-agro/",
-      "hora": "2026-12-08T19:07:41-03:00"
+      "url": "https://www.infomoney.com.br/consumo/lotofacil-hoje-concurso-3849-confira-o-resultado-sorteado-neste-terca-8/",
+      "hora": "2026-12-08T21:14:14-03:00"
     },
     {
-      "titulo": "Editora Globo faz demissões e anuncia encerramento do jornal Extra",
+      "titulo": "Quina hoje, concurso 7181: confira o resultado sorteado nesta terça (8)",
+      "fonte": "InfoMoney",
+      "url": "https://www.infomoney.com.br/consumo/quina-hoje-concurso-7181-confira-o-resultado-sorteado-nesta-terca-8/",
+      "hora": "2026-12-08T21:06:10-03:00"
+    },
+    {
+      "titulo": "Mega-Sena hoje, concurso 3096: confira o resultado sorteado nesta terça-feira (8)",
+      "fonte": "InfoMoney",
+      "url": "https://www.infomoney.com.br/consumo/mega-sena-hoje-concurso-3096-confira-o-resultado-sorteado-nesta-terca-feira-8/",
+      "hora": "2026-12-08T21:02:54-03:00"
+    },
+    {
+      "titulo": "Mega-Sena 3.096 acumula e prêmio vai a R$ 7 milhões; veja os números sorteados",
+      "fonte": "g1",
+      "url": "https://g1.globo.com/loterias/mega-sena/noticia/2026/12/08/mega-sena-concurso-3096-confira-os-numeros-sorteados.ghtml",
+      "hora": "2026-12-08T21:02:28-03:00"
+    },
+    {
+      "titulo": "Governo conclui Portal Único para simplificar comércio exterior",
       "fonte": "Agência Brasil",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/editora-globo-faz-demissoes-e-anuncia-encerramento-do-jornal-extra",
-      "hora": "2026-12-08T19:07:00-03:00"
-    },
-    {
-      "titulo": "Maioria dos líderes concorda com redução de R$ 11 bilhões de emendas, diz Benevides",
-      "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/politica/maioria-dos-lideres-concorda-com-reducao-de-r-11-bilhoes-de-emendas-diz-benevides/",
-      "hora": "2026-12-08T19:06:03-03:00"
-    },
-    {
-      "titulo": "Durigan: PEC vai cortar 30% de todas as emendas; definição como caberá ao Congresso",
-      "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/politica/durigan-pec-vai-cortar-30-de-todas-as-emendas-definicao-como-cabera-ao-congresso/",
-      "hora": "2026-12-08T19:04:57-03:00"
-    },
-    {
-      "titulo": "Governo do DF propõe federalização ou privatização do BRB",
-      "fonte": "Agência Brasil",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-do-df-propoe-federalizacao-ou-privatizacao-do-brb",
-      "hora": "2026-12-08T18:15:00-03:00"
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-conclui-portal-unico-para-simplificar-comercio-exterior",
+      "hora": "2026-12-08T20:56:00-03:00"
     }
   ]
 }
