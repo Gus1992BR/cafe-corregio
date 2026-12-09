@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-08T22:05-03:00",
+  "atualizadoEm": "2026-12-09T02:22-03:00",
   "humor": "calmo",
   "indicadores": {
     "selic": {
@@ -10,8 +10,8 @@
       "mes": "out/2026"
     },
     "dolar": {
-      "valor": 5.7181,
-      "variacao": 0.6
+      "valor": 5.7107,
+      "variacao": -0.11
     },
     "ibov": {
       "valor": 167726,
@@ -19,6 +19,30 @@
     }
   },
   "manchetes": [
+    {
+      "titulo": "VÍDEO: veja 5 problemas no carro que podem causar um prejuízo enorme se você ignorar",
+      "fonte": "g1",
+      "url": "https://g1.globo.com/carros/noticia/2026/12/09/video-veja-5-problemas-no-carro-que-podem-causar-um-prejuizo-enorme-se-voce-ignorar.ghtml",
+      "hora": "2026-12-09T02:00:41-03:00"
+    },
+    {
+      "titulo": "Presidente do BRB vai à Câmara do DF nesta quarta para explicar possível federalização do banco",
+      "fonte": "g1",
+      "url": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/09/presidente-do-brb-vai-a-camara-do-df-nesta-quarta-para-explicar-possivel-federalizacao-do-banco.ghtml",
+      "hora": "2026-12-09T00:02:18-03:00"
+    },
+    {
+      "titulo": "Abono salarial PIS/Pasep 2026: mais de 265 mil trabalhadores ainda não sacaram o benefício",
+      "fonte": "g1",
+      "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/09/abono-salarial-pispasep-2026.ghtml",
+      "hora": "2026-12-09T00:02:14-03:00"
+    },
+    {
+      "titulo": "BC deve manter juros em 13,75% ao ano nesta quarta, mesmo nível do início do governo; veja 'sobe e desce' no 3º mandato de Lula",
+      "fonte": "g1",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/09/bc-deve-manter-juro-em-1375percent-ao-ano-nesta-quarta-mesmo-nivel-do-inicio-do-governo-veja-sobe-e-desce-no-3o-mandato-de-lula.ghtml",
+      "hora": "2026-12-09T00:02:04-03:00"
+    },
     {
       "titulo": "Dia de Sorte: confira o resultado do concurso 1367 sorteado nesta terça (8)",
       "fonte": "InfoMoney",
@@ -30,30 +54,6 @@
       "fonte": "InfoMoney",
       "url": "https://www.infomoney.com.br/consumo/lotofacil-hoje-concurso-3849-confira-o-resultado-sorteado-neste-terca-8/",
       "hora": "2026-12-08T21:14:14-03:00"
-    },
-    {
-      "titulo": "Quina hoje, concurso 7181: confira o resultado sorteado nesta terça (8)",
-      "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/consumo/quina-hoje-concurso-7181-confira-o-resultado-sorteado-nesta-terca-8/",
-      "hora": "2026-12-08T21:06:10-03:00"
-    },
-    {
-      "titulo": "Mega-Sena hoje, concurso 3096: confira o resultado sorteado nesta terça-feira (8)",
-      "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/consumo/mega-sena-hoje-concurso-3096-confira-o-resultado-sorteado-nesta-terca-feira-8/",
-      "hora": "2026-12-08T21:02:54-03:00"
-    },
-    {
-      "titulo": "Mega-Sena 3.096 acumula e prêmio vai a R$ 7 milhões; veja os números sorteados",
-      "fonte": "g1",
-      "url": "https://g1.globo.com/loterias/mega-sena/noticia/2026/12/08/mega-sena-concurso-3096-confira-os-numeros-sorteados.ghtml",
-      "hora": "2026-12-08T21:02:28-03:00"
-    },
-    {
-      "titulo": "Governo conclui Portal Único para simplificar comércio exterior",
-      "fonte": "Agência Brasil",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-conclui-portal-unico-para-simplificar-comercio-exterior",
-      "hora": "2026-12-08T20:56:00-03:00"
     }
   ]
 }
