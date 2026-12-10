@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-09T02:22-03:00",
+  "atualizadoEm": "2026-12-09T22:23-03:00",
   "humor": "calmo",
   "indicadores": {
     "selic": {
@@ -10,50 +10,50 @@
       "mes": "out/2026"
     },
     "dolar": {
-      "valor": 5.7107,
-      "variacao": -0.11
+      "valor": 5.6774,
+      "variacao": -0.69
     },
     "ibov": {
-      "valor": 167726,
-      "variacao": -0.68
+      "valor": 168112,
+      "variacao": 0.23
     }
   },
   "manchetes": [
     {
-      "titulo": "VÍDEO: veja 5 problemas no carro que podem causar um prejuízo enorme se você ignorar",
+      "titulo": "Câmara discute projeto que aumenta impostos de big techs",
       "fonte": "g1",
-      "url": "https://g1.globo.com/carros/noticia/2026/12/09/video-veja-5-problemas-no-carro-que-podem-causar-um-prejuizo-enorme-se-voce-ignorar.ghtml",
-      "hora": "2026-12-09T02:00:41-03:00"
+      "url": "https://g1.globo.com/politica/ao-vivo/camara-novo-pacote-ajuste-fiscal.ghtml",
+      "hora": "2026-12-09T21:38:12-03:00"
     },
     {
-      "titulo": "Presidente do BRB vai à Câmara do DF nesta quarta para explicar possível federalização do banco",
-      "fonte": "g1",
-      "url": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/09/presidente-do-brb-vai-a-camara-do-df-nesta-quarta-para-explicar-possivel-federalizacao-do-banco.ghtml",
-      "hora": "2026-12-09T00:02:18-03:00"
+      "titulo": "Setor produtivo e centrais sindicais criticam manutenção da Taxa Selic",
+      "fonte": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/setor-produtivo-e-centrais-sindicais-criticam-manutencao-da-taxa-selic",
+      "hora": "2026-12-09T21:28:00-03:00"
     },
     {
-      "titulo": "Abono salarial PIS/Pasep 2026: mais de 265 mil trabalhadores ainda não sacaram o benefício",
-      "fonte": "g1",
-      "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/09/abono-salarial-pispasep-2026.ghtml",
-      "hora": "2026-12-09T00:02:14-03:00"
-    },
-    {
-      "titulo": "BC deve manter juros em 13,75% ao ano nesta quarta, mesmo nível do início do governo; veja 'sobe e desce' no 3º mandato de Lula",
-      "fonte": "g1",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/09/bc-deve-manter-juro-em-1375percent-ao-ano-nesta-quarta-mesmo-nivel-do-inicio-do-governo-veja-sobe-e-desce-no-3o-mandato-de-lula.ghtml",
-      "hora": "2026-12-09T00:02:04-03:00"
-    },
-    {
-      "titulo": "Dia de Sorte: confira o resultado do concurso 1367 sorteado nesta terça (8)",
+      "titulo": "Dia de Sorte: confira o resultado do concurso 1368 sorteado nesta quarta (9)",
       "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/consumo/dia-de-sorte-confira-o-resultado-do-concurso-1367-sorteado-nesta-terca-8/",
-      "hora": "2026-12-08T21:16:59-03:00"
+      "url": "https://www.infomoney.com.br/consumo/dia-de-sorte-confira-o-resultado-do-concurso-1368-sorteado-nesta-quarta-9/",
+      "hora": "2026-12-09T21:27:08-03:00"
     },
     {
-      "titulo": "Lotofácil hoje, concurso 3849: confira o resultado sorteado neste terça (8)",
+      "titulo": "Caminhões de mineração testam sistema que fornece energia elétrica em movimento",
       "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/consumo/lotofacil-hoje-concurso-3849-confira-o-resultado-sorteado-neste-terca-8/",
-      "hora": "2026-12-08T21:14:14-03:00"
+      "url": "https://www.infomoney.com.br/mercados/caminhoes-de-mineracao-testam-sistema-que-fornece-energia-eletrica-em-movimento/",
+      "hora": "2026-12-09T21:14:26-03:00"
+    },
+    {
+      "titulo": "Lotomania: confira o resultado do concurso 3009 sorteado nesta quarta-feira (9)",
+      "fonte": "InfoMoney",
+      "url": "https://www.infomoney.com.br/consumo/lotomania-confira-o-resultado-do-concurso-3009-sorteado-nesta-quarta-feira-9/",
+      "hora": "2026-12-09T21:10:41-03:00"
+    },
+    {
+      "titulo": "Lotofácil hoje, concurso 3850: confira o resultado sorteado neste quarta (9)",
+      "fonte": "InfoMoney",
+      "url": "https://www.infomoney.com.br/consumo/lotofacil-hoje-concurso-3850-confira-o-resultado-sorteado-neste-quarta-9/",
+      "hora": "2026-12-09T21:07:22-03:00"
     }
   ]
 }
