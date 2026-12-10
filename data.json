@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-10T02:22-03:00",
+  "atualizadoEm": "2026-12-10T06:15-03:00",
   "humor": "calmo",
   "indicadores": {
     "selic": {
@@ -10,8 +10,8 @@
       "mes": "out/2026"
     },
     "dolar": {
-      "valor": 5.6774,
-      "variacao": -0.01
+      "valor": 5.6978,
+      "variacao": 0.35
     },
     "ibov": {
       "valor": 168112,
@@ -20,40 +20,40 @@
   },
   "manchetes": [
     {
+      "titulo": "Após Copom manter Selic, desafio na renda fixa é dosar riscos, dizem XP e Monte Bravo",
+      "fonte": "InfoMoney",
+      "url": "https://www.infomoney.com.br/onde-investir/apos-copom-manter-selic-desafio-na-renda-fixa-e-dosar-riscos-dizem-xp-e-monte-bravo/",
+      "hora": "2026-12-10T06:00:00-03:00"
+    },
+    {
+      "titulo": "JPMorgan: IA reforça tendência de alta dos investimentos brasileiros em software",
+      "fonte": "InfoMoney",
+      "url": "https://www.infomoney.com.br/business/jp-morgan-ia-reforca-tendencia-de-aumento-dos-investimentos-brasileiros-em-software/",
+      "hora": "2026-12-10T06:00:00-03:00"
+    },
+    {
+      "titulo": "Dow Jones Futuro cai após Fed indicar novas altas de juros em 2027",
+      "fonte": "InfoMoney",
+      "url": "https://www.infomoney.com.br/mercados/dow-jones-futuro-cai-apos-fed-indicar-novas-altas-de-juros-em-2027/",
+      "hora": "2026-12-10T05:52:20-03:00"
+    },
+    {
+      "titulo": "Fed sobe juros, Copom mantém Selic: como Ibovespa e dólar podem reagir após decisões?",
+      "fonte": "InfoMoney",
+      "url": "https://www.infomoney.com.br/mercados/fed-sobe-juros-copom-mantem-selic-como-ibovespa-e-dolar-podem-reagir-apos-decisoes/",
+      "hora": "2026-12-10T05:00:00-03:00"
+    },
+    {
+      "titulo": "Festa da firma: pode beber, flertar e dançar? Veja como evitar gafes",
+      "fonte": "g1",
+      "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/10/festa-da-firma-como-evitar-gafes.ghtml",
+      "hora": "2026-12-10T03:00:01-03:00"
+    },
+    {
       "titulo": "A fase 2 do ajuste fiscal de Lula - O Assunto #1863",
       "fonte": "g1",
       "url": "https://g1.globo.com/podcast/o-assunto/noticia/2026/12/10/a-fase-2-do-ajuste-fiscal-de-lula-o-assunto-1863.ghtml",
       "hora": "2026-12-10T01:20:40-03:00"
-    },
-    {
-      "titulo": "Senado adia votação da PEC que prevê corte de emendas parlamentares e redução de gastos públicos",
-      "fonte": "g1",
-      "url": "https://g1.globo.com/politica/ao-vivo/senado-pec-ajuste-fical.ghtml",
-      "hora": "2026-12-10T01:11:44-03:00"
-    },
-    {
-      "titulo": "Bolsa Família 2026: pagamentos de dezembro são realizados nesta quinta",
-      "fonte": "g1",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/10/bolsa-familia-2026-pagamentos-de-dezembro-sao-realizados-nesta-quinta.ghtml",
-      "hora": "2026-12-10T00:00:01-03:00"
-    },
-    {
-      "titulo": "Mega-Sena pode pagar R$ 7 milhões nesta quinta-feira; g1 transmite ao vivo",
-      "fonte": "g1",
-      "url": "https://g1.globo.com/loterias/mega-sena/noticia/2026/12/10/mega-sena-pode-pagar-r-7-milhoes-nesta-quinta-feira-g1-transmite-ao-vivo.ghtml",
-      "hora": "2026-12-10T00:00:01-03:00"
-    },
-    {
-      "titulo": "Setor produtivo e centrais sindicais criticam manutenção da Taxa Selic",
-      "fonte": "Agência Brasil",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/setor-produtivo-e-centrais-sindicais-criticam-manutencao-da-taxa-selic",
-      "hora": "2026-12-09T21:28:00-03:00"
-    },
-    {
-      "titulo": "Dia de Sorte: confira o resultado do concurso 1368 sorteado nesta quarta (9)",
-      "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/consumo/dia-de-sorte-confira-o-resultado-do-concurso-1368-sorteado-nesta-quarta-9/",
-      "hora": "2026-12-09T21:27:08-03:00"
     }
   ]
 }
