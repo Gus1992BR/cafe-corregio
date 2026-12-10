@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-09T22:23-03:00",
+  "atualizadoEm": "2026-12-10T02:22-03:00",
   "humor": "calmo",
   "indicadores": {
     "selic": {
@@ -11,7 +11,7 @@
     },
     "dolar": {
       "valor": 5.6774,
-      "variacao": -0.69
+      "variacao": -0.01
     },
     "ibov": {
       "valor": 168112,
@@ -20,10 +20,28 @@
   },
   "manchetes": [
     {
-      "titulo": "Câmara discute projeto que aumenta impostos de big techs",
+      "titulo": "A fase 2 do ajuste fiscal de Lula - O Assunto #1863",
       "fonte": "g1",
-      "url": "https://g1.globo.com/politica/ao-vivo/camara-novo-pacote-ajuste-fiscal.ghtml",
-      "hora": "2026-12-09T21:38:12-03:00"
+      "url": "https://g1.globo.com/podcast/o-assunto/noticia/2026/12/10/a-fase-2-do-ajuste-fiscal-de-lula-o-assunto-1863.ghtml",
+      "hora": "2026-12-10T01:20:40-03:00"
+    },
+    {
+      "titulo": "Senado adia votação da PEC que prevê corte de emendas parlamentares e redução de gastos públicos",
+      "fonte": "g1",
+      "url": "https://g1.globo.com/politica/ao-vivo/senado-pec-ajuste-fical.ghtml",
+      "hora": "2026-12-10T01:11:44-03:00"
+    },
+    {
+      "titulo": "Bolsa Família 2026: pagamentos de dezembro são realizados nesta quinta",
+      "fonte": "g1",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/10/bolsa-familia-2026-pagamentos-de-dezembro-sao-realizados-nesta-quinta.ghtml",
+      "hora": "2026-12-10T00:00:01-03:00"
+    },
+    {
+      "titulo": "Mega-Sena pode pagar R$ 7 milhões nesta quinta-feira; g1 transmite ao vivo",
+      "fonte": "g1",
+      "url": "https://g1.globo.com/loterias/mega-sena/noticia/2026/12/10/mega-sena-pode-pagar-r-7-milhoes-nesta-quinta-feira-g1-transmite-ao-vivo.ghtml",
+      "hora": "2026-12-10T00:00:01-03:00"
     },
     {
       "titulo": "Setor produtivo e centrais sindicais criticam manutenção da Taxa Selic",
@@ -36,24 +54,6 @@
       "fonte": "InfoMoney",
       "url": "https://www.infomoney.com.br/consumo/dia-de-sorte-confira-o-resultado-do-concurso-1368-sorteado-nesta-quarta-9/",
       "hora": "2026-12-09T21:27:08-03:00"
-    },
-    {
-      "titulo": "Caminhões de mineração testam sistema que fornece energia elétrica em movimento",
-      "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/mercados/caminhoes-de-mineracao-testam-sistema-que-fornece-energia-eletrica-em-movimento/",
-      "hora": "2026-12-09T21:14:26-03:00"
-    },
-    {
-      "titulo": "Lotomania: confira o resultado do concurso 3009 sorteado nesta quarta-feira (9)",
-      "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/consumo/lotomania-confira-o-resultado-do-concurso-3009-sorteado-nesta-quarta-feira-9/",
-      "hora": "2026-12-09T21:10:41-03:00"
-    },
-    {
-      "titulo": "Lotofácil hoje, concurso 3850: confira o resultado sorteado neste quarta (9)",
-      "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/consumo/lotofacil-hoje-concurso-3850-confira-o-resultado-sorteado-neste-quarta-9/",
-      "hora": "2026-12-09T21:07:22-03:00"
     }
   ]
 }
