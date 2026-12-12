@@ -1,13 +1,13 @@
 {
-  "atualizadoEm": "2026-12-12T01:03-03:00",
+  "atualizadoEm": "2026-12-12T04:20-03:00",
   "humor": "calmo",
   "indicadores": {
     "selic": {
       "valor": 13.75
     },
     "ipca12": {
-      "valor": 4.63,
-      "mes": "out/2026"
+      "valor": 4.82,
+      "mes": "nov/2026"
     },
     "dolar": {
       "valor": 5.7445,
@@ -19,6 +19,12 @@
     }
   },
   "manchetes": [
+    {
+      "titulo": "A 'flor do Natal' tem folhas que parecem pétalas e libera substância tóxica; entenda",
+      "fonte": "g1",
+      "url": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/12/a-flor-do-natal-tem-folhas-que-parecem-petalas-e-libera-substancia-toxica-entenda.ghtml",
+      "hora": "2026-12-12T03:00:01-03:00"
+    },
     {
       "titulo": "Dia de Sorte: confira o resultado do concurso 1369 sorteado nesta sexta-feira (11)",
       "fonte": "InfoMoney",
@@ -48,12 +54,6 @@
       "fonte": "InfoMoney",
       "url": "https://www.infomoney.com.br/consumo/lotofacil-hoje-concurso-3852-confira-o-resultado-sorteado-nesta-sexta-feira-11/",
       "hora": "2026-12-11T21:24:06-03:00"
-    },
-    {
-      "titulo": "Ajuste fiscal: Congresso promulga PEC que trava gastos, e Câmara libera financiamento de empresas a campanhas",
-      "fonte": "g1",
-      "url": "https://g1.globo.com/jornal-nacional/noticia/2026/12/11/congresso-aprova-projeto-que-cria-imposto-para-big-techs-e-promulga-pec-que-trava-gastos-camara-libera-financiamento-de-empresas-a-campanhas.ghtml",
-      "hora": "2026-12-11T21:03:04-03:00"
     }
   ]
 }
