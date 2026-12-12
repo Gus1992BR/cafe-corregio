@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-12T04:20-03:00",
+  "atualizadoEm": "2026-12-12T07:54-03:00",
   "humor": "calmo",
   "indicadores": {
     "selic": {
@@ -20,40 +20,40 @@
   },
   "manchetes": [
     {
-      "titulo": "A 'flor do Natal' tem folhas que parecem pétalas e libera substância tóxica; entenda",
+      "titulo": "Manutenção da Selic, pacote fiscal e IA; veja os destaques da semana",
+      "fonte": "InfoMoney",
+      "url": "https://www.infomoney.com.br/onde-investir/manutencao-da-selic-pacote-fiscal-e-ia-veja-os-destaques-da-semana/",
+      "hora": "2026-12-12T07:00:00-03:00"
+    },
+    {
+      "titulo": "Genoa vê Bolsa e dólar sob pressão em 2027 e mantém aposta em juros",
+      "fonte": "InfoMoney",
+      "url": "https://www.infomoney.com.br/onde-investir/genoa-ve-bolsa-e-dolar-sob-pressao-em-2027-e-mantem-aposta-em-juros/",
+      "hora": "2026-12-12T07:00:00-03:00"
+    },
+    {
+      "titulo": "PGBL, gastos com saúde, botox e mais 5 formas de reduzir o IR 2027 ainda em 2026",
+      "fonte": "InfoMoney",
+      "url": "https://www.infomoney.com.br/minhas-financas/pgbl-gastos-com-saude-botox-e-mais-5-formas-de-reduzir-o-ir-2027-ainda-em-2026/",
+      "hora": "2026-12-12T07:00:00-03:00"
+    },
+    {
+      "titulo": "Venezuela volta ao radar dos investidores, mas recuperação deve ser gradual",
+      "fonte": "InfoMoney",
+      "url": "https://www.infomoney.com.br/mercados/venezuela-volta-ao-radar-dos-investidores-mas-recuperacao-deve-ser-gradual/",
+      "hora": "2026-12-12T06:00:00-03:00"
+    },
+    {
+      "titulo": "Reforma tributária pode encarecer serviços e pressionar inflação de 2027, diz economista",
       "fonte": "g1",
-      "url": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/12/a-flor-do-natal-tem-folhas-que-parecem-petalas-e-libera-substancia-toxica-entenda.ghtml",
-      "hora": "2026-12-12T03:00:01-03:00"
+      "url": "https://g1.globo.com/economia/noticia/2026/12/12/reforma-tributaria-pode-encarecer-servicos-e-pressionar-inflacao-de-2027-diz-economista.ghtml",
+      "hora": "2026-12-12T05:00:01-03:00"
     },
     {
-      "titulo": "Dia de Sorte: confira o resultado do concurso 1369 sorteado nesta sexta-feira (11)",
-      "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/consumo/dia-de-sorte-confira-o-resultado-do-concurso-1369-sorteado-nesta-sexta-feira-11/",
-      "hora": "2026-12-11T21:42:23-03:00"
-    },
-    {
-      "titulo": "Estado americano declara situação de emergência após onda de ataques cibernéticos",
+      "titulo": "Dario Amodei, CEO da Anthropic, conversa com cavalo para tomar decisões: 'É surpreendentemente eficaz'",
       "fonte": "g1",
-      "url": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/11/estado-americano-declara-situacao-de-emergencia-apos-onda-de-ataques-ciberneticos.ghtml",
-      "hora": "2026-12-11T21:33:30-03:00"
-    },
-    {
-      "titulo": "Lotomania: confira o resultado do concurso 3010 sorteado nesta sexta-feira (11)",
-      "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/consumo/lotomania-confira-o-resultado-do-concurso-3010-sorteado-nesta-sexta-feira-11/",
-      "hora": "2026-12-11T21:30:34-03:00"
-    },
-    {
-      "titulo": "Quina hoje, concurso 7184: confira o resultado sorteado nesta sexta-feira (11)",
-      "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/consumo/quina-hoje-concurso-7184-confira-o-resultado-sorteado-nesta-sexta-feira-11/",
-      "hora": "2026-12-11T21:25:52-03:00"
-    },
-    {
-      "titulo": "Lotofácil hoje, concurso 3852: confira o resultado sorteado nesta sexta-feira (11)",
-      "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/consumo/lotofacil-hoje-concurso-3852-confira-o-resultado-sorteado-nesta-sexta-feira-11/",
-      "hora": "2026-12-11T21:24:06-03:00"
+      "url": "https://g1.globo.com/economia/noticia/2026/12/12/dario-amodei-ceo-da-anthropic-conversa-com-cavalo-para-tomar-decisoes-e-surpreendentemente-eficaz.ghtml",
+      "hora": "2026-12-12T05:00:00-03:00"
     }
   ]
 }
