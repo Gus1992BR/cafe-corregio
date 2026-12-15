@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-12T07:54-03:00",
+  "atualizadoEm": "2026-12-15T05:27-03:00",
   "humor": "calmo",
   "indicadores": {
     "selic": {
@@ -10,50 +10,50 @@
       "mes": "nov/2026"
     },
     "dolar": {
-      "valor": 5.7445,
-      "variacao": -0.53
+      "valor": 5.7619,
+      "variacao": -0.22
     },
     "ibov": {
-      "valor": 165174,
-      "variacao": -0.24
+      "valor": 163550,
+      "variacao": -0.98
     }
   },
   "manchetes": [
     {
-      "titulo": "Manutenção da Selic, pacote fiscal e IA; veja os destaques da semana",
+      "titulo": "Comércio de minerais críticos dispara 61% em um ano, mostra relatório da ONU",
       "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/onde-investir/manutencao-da-selic-pacote-fiscal-e-ia-veja-os-destaques-da-semana/",
-      "hora": "2026-12-12T07:00:00-03:00"
+      "url": "https://www.infomoney.com.br/mercados/comercio-de-minerais-criticos-cresce-61-e-esta-entre-os-que-mais-avancam-em-2026/",
+      "hora": "2026-12-15T05:00:00-03:00"
     },
     {
-      "titulo": "Genoa vê Bolsa e dólar sob pressão em 2027 e mantém aposta em juros",
+      "titulo": "Natal mais caro: compra de Kevin em ‘Esqueceram de Mim’ sobe 229% desde 1990",
       "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/onde-investir/genoa-ve-bolsa-e-dolar-sob-pressao-em-2027-e-mantem-aposta-em-juros/",
-      "hora": "2026-12-12T07:00:00-03:00"
+      "url": "https://www.infomoney.com.br/business/global/compra-de-kevin-no-mercado-em-esqueceram-de-mim-subiu-31-acima-da-inflacao/",
+      "hora": "2026-12-15T05:00:00-03:00"
     },
     {
-      "titulo": "PGBL, gastos com saúde, botox e mais 5 formas de reduzir o IR 2027 ainda em 2026",
+      "titulo": "Vai viajar usando Ozempic ou Mounjaro? Veja como transportar as canetas sem estragar",
       "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/minhas-financas/pgbl-gastos-com-saude-botox-e-mais-5-formas-de-reduzir-o-ir-2027-ainda-em-2026/",
-      "hora": "2026-12-12T07:00:00-03:00"
+      "url": "https://www.infomoney.com.br/business/global/vai-levar-seu-medicamento-da-classe-glp-1-na-viagem-saiba-os-cuidados-a-tomar/",
+      "hora": "2026-12-15T05:00:00-03:00"
     },
     {
-      "titulo": "Venezuela volta ao radar dos investidores, mas recuperação deve ser gradual",
+      "titulo": "Corrida por LCI e LCA isentas antes do IR de 5% pode sair cara; veja quando compensa",
       "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/mercados/venezuela-volta-ao-radar-dos-investidores-mas-recuperacao-deve-ser-gradual/",
-      "hora": "2026-12-12T06:00:00-03:00"
+      "url": "https://www.infomoney.com.br/onde-investir/vale-correr-atras-de-lci-e-lca-antes-do-ir-de-5-saiba-quando-a-pressa-compensa/",
+      "hora": "2026-12-15T05:00:00-03:00"
     },
     {
-      "titulo": "Reforma tributária pode encarecer serviços e pressionar inflação de 2027, diz economista",
+      "titulo": "Festa da firma: sou obrigado a participar? Veja como recusar o convite sem prejudicar a carreira",
       "fonte": "g1",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/12/reforma-tributaria-pode-encarecer-servicos-e-pressionar-inflacao-de-2027-diz-economista.ghtml",
-      "hora": "2026-12-12T05:00:01-03:00"
+      "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/15/festa-da-firma-sou-obrigado-a-participar.ghtml",
+      "hora": "2026-12-15T03:00:00-03:00"
     },
     {
-      "titulo": "Dario Amodei, CEO da Anthropic, conversa com cavalo para tomar decisões: 'É surpreendentemente eficaz'",
+      "titulo": "VÍDEO: você usa pouco o carro? Veja quanto paga por cada saída da garagem",
       "fonte": "g1",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/12/dario-amodei-ceo-da-anthropic-conversa-com-cavalo-para-tomar-decisoes-e-surpreendentemente-eficaz.ghtml",
-      "hora": "2026-12-12T05:00:00-03:00"
+      "url": "https://g1.globo.com/carros/noticia/2026/12/15/video-voce-usa-pouco-o-carro-veja-quanto-paga-por-cada-saida-da-garagem.ghtml",
+      "hora": "2026-12-15T02:00:01-03:00"
     }
   ]
 }
