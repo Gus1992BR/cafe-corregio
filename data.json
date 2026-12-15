@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-15T08:46-03:00",
+  "atualizadoEm": "2026-12-15T12:18-03:00",
   "humor": "calmo",
   "indicadores": {
     "selic": {
@@ -10,50 +10,50 @@
       "mes": "nov/2026"
     },
     "dolar": {
-      "valor": 5.7727,
-      "variacao": -0.04
+      "valor": 5.7801,
+      "variacao": 0.09
     },
     "ibov": {
-      "valor": 163550,
-      "variacao": -0.98
+      "valor": 164126,
+      "variacao": 0.35
     }
   },
   "manchetes": [
     {
-      "titulo": "Petrobras, Pine, M. Dias, Blau, Kepler Weber e mais ações para acompanhar hoje",
+      "titulo": "Nigéria vira o país mais letal do mundo depois da Ucrânia, aponta relatório",
       "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/mercados/petrobras-pine-m-dias-blau-kepler-weber-e-mais-acoes-para-acompanhar-hoje/",
-      "hora": "2026-12-15T08:46:22-03:00"
+      "url": "https://www.infomoney.com.br/mundo/nigeria-vira-o-pais-mais-letal-do-mundo-depois-da-ucrania-aponta-relatorio/",
+      "hora": "2026-12-15T12:17:09-03:00"
     },
     {
-      "titulo": "Rombo do BRB chega a R$ 30 bilhões, o que inviabiliza federalização",
+      "titulo": "FII ALZR11 compra imóvel educacional em São Paulo por até R$ 84,5 milhões",
+      "fonte": "InfoMoney",
+      "url": "https://www.infomoney.com.br/onde-investir/fii-alzr11-compra-imovel-educacional-em-sao-paulo-por-ate-r-845-milhoes/",
+      "hora": "2026-12-15T12:15:41-03:00"
+    },
+    {
+      "titulo": "Ibovespa Hoje Ao Vivo: Bolsa oscila após ata do BC e com dados de inflação",
+      "fonte": "InfoMoney",
+      "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-15122026/",
+      "hora": "2026-12-15T12:11:13-03:00"
+    },
+    {
+      "titulo": "Consumo de combustíveis leves deve perder força em 2027, diz StoneX",
+      "fonte": "InfoMoney",
+      "url": "https://www.infomoney.com.br/consumo/consumo-de-combustiveis-leves-deve-perder-forca-em-2027-diz-stonex/",
+      "hora": "2026-12-15T12:09:32-03:00"
+    },
+    {
+      "titulo": "Notas de euro terão novo visual pela primeira vez em mais de 20 anos; veja como ficarão",
       "fonte": "g1",
-      "url": "https://g1.globo.com/economia/blog/ana-flor/post/2026/12/15/rombo-do-brb-chega-a-r-30-bilhoes-o-que-inviabiliza-federalizacao.ghtml",
-      "hora": "2026-12-15T08:42:41-03:00"
+      "url": "https://g1.globo.com/economia/noticia/2026/12/15/novas-notas-euro.ghtml",
+      "hora": "2026-12-15T12:04:23-03:00"
     },
     {
-      "titulo": "IGP-10 desacelera para 0,65% em dezembro e fecha ano em alta de 6,27%, diz FGV",
-      "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/economia/igp-10-desacelera-para-065-em-dezembro-e-fecha-ano-em-alta-de-627-diz-fgv/",
-      "hora": "2026-12-15T08:42:33-03:00"
-    },
-    {
-      "titulo": "Banco Pine (PINE4; PINE3) aprovou a aquisição de até 10 milhões de ações",
-      "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/mercados/banco-pine-pine4-pine3-aprovou-a-aquisicao-de-ate-10-milhoes-de-acoes/",
-      "hora": "2026-12-15T08:41:37-03:00"
-    },
-    {
-      "titulo": "Petrobras recebe R$ 9,7 bilhões de programas de subvenção ao diesel e gasolina",
-      "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/mercados/petrobras-recebe-r-97-bilhoes-de-programas-de-subvencao-ao-diesel-e-gasolina/",
-      "hora": "2026-12-15T08:40:50-03:00"
-    },
-    {
-      "titulo": "Índia e EUA fecham acordo comercial com meta de US$ 500 bilhões até 2030",
-      "fonte": "g1",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/15/india-e-eua-fecham-acordo-comercial-com-meta-de-us-500-bilhoes-ate-2030.ghtml",
-      "hora": "2026-12-15T08:11:18-03:00"
+      "titulo": "PIB do Brasil deve crescer 0,5% em 2027, projeta CNI",
+      "fonte": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pib-do-brasil-deve-crescer-05-em-2027-projeta-cni",
+      "hora": "2026-12-15T11:53:00-03:00"
     }
   ]
 }
