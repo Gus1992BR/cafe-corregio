@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-15T05:27-03:00",
+  "atualizadoEm": "2026-12-15T08:46-03:00",
   "humor": "calmo",
   "indicadores": {
     "selic": {
@@ -10,8 +10,8 @@
       "mes": "nov/2026"
     },
     "dolar": {
-      "valor": 5.7619,
-      "variacao": -0.22
+      "valor": 5.7727,
+      "variacao": -0.04
     },
     "ibov": {
       "valor": 163550,
@@ -20,40 +20,40 @@
   },
   "manchetes": [
     {
-      "titulo": "Comércio de minerais críticos dispara 61% em um ano, mostra relatório da ONU",
+      "titulo": "Petrobras, Pine, M. Dias, Blau, Kepler Weber e mais ações para acompanhar hoje",
       "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/mercados/comercio-de-minerais-criticos-cresce-61-e-esta-entre-os-que-mais-avancam-em-2026/",
-      "hora": "2026-12-15T05:00:00-03:00"
+      "url": "https://www.infomoney.com.br/mercados/petrobras-pine-m-dias-blau-kepler-weber-e-mais-acoes-para-acompanhar-hoje/",
+      "hora": "2026-12-15T08:46:22-03:00"
     },
     {
-      "titulo": "Natal mais caro: compra de Kevin em ‘Esqueceram de Mim’ sobe 229% desde 1990",
-      "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/business/global/compra-de-kevin-no-mercado-em-esqueceram-de-mim-subiu-31-acima-da-inflacao/",
-      "hora": "2026-12-15T05:00:00-03:00"
-    },
-    {
-      "titulo": "Vai viajar usando Ozempic ou Mounjaro? Veja como transportar as canetas sem estragar",
-      "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/business/global/vai-levar-seu-medicamento-da-classe-glp-1-na-viagem-saiba-os-cuidados-a-tomar/",
-      "hora": "2026-12-15T05:00:00-03:00"
-    },
-    {
-      "titulo": "Corrida por LCI e LCA isentas antes do IR de 5% pode sair cara; veja quando compensa",
-      "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/onde-investir/vale-correr-atras-de-lci-e-lca-antes-do-ir-de-5-saiba-quando-a-pressa-compensa/",
-      "hora": "2026-12-15T05:00:00-03:00"
-    },
-    {
-      "titulo": "Festa da firma: sou obrigado a participar? Veja como recusar o convite sem prejudicar a carreira",
+      "titulo": "Rombo do BRB chega a R$ 30 bilhões, o que inviabiliza federalização",
       "fonte": "g1",
-      "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/15/festa-da-firma-sou-obrigado-a-participar.ghtml",
-      "hora": "2026-12-15T03:00:00-03:00"
+      "url": "https://g1.globo.com/economia/blog/ana-flor/post/2026/12/15/rombo-do-brb-chega-a-r-30-bilhoes-o-que-inviabiliza-federalizacao.ghtml",
+      "hora": "2026-12-15T08:42:41-03:00"
     },
     {
-      "titulo": "VÍDEO: você usa pouco o carro? Veja quanto paga por cada saída da garagem",
+      "titulo": "IGP-10 desacelera para 0,65% em dezembro e fecha ano em alta de 6,27%, diz FGV",
+      "fonte": "InfoMoney",
+      "url": "https://www.infomoney.com.br/economia/igp-10-desacelera-para-065-em-dezembro-e-fecha-ano-em-alta-de-627-diz-fgv/",
+      "hora": "2026-12-15T08:42:33-03:00"
+    },
+    {
+      "titulo": "Banco Pine (PINE4; PINE3) aprovou a aquisição de até 10 milhões de ações",
+      "fonte": "InfoMoney",
+      "url": "https://www.infomoney.com.br/mercados/banco-pine-pine4-pine3-aprovou-a-aquisicao-de-ate-10-milhoes-de-acoes/",
+      "hora": "2026-12-15T08:41:37-03:00"
+    },
+    {
+      "titulo": "Petrobras recebe R$ 9,7 bilhões de programas de subvenção ao diesel e gasolina",
+      "fonte": "InfoMoney",
+      "url": "https://www.infomoney.com.br/mercados/petrobras-recebe-r-97-bilhoes-de-programas-de-subvencao-ao-diesel-e-gasolina/",
+      "hora": "2026-12-15T08:40:50-03:00"
+    },
+    {
+      "titulo": "Índia e EUA fecham acordo comercial com meta de US$ 500 bilhões até 2030",
       "fonte": "g1",
-      "url": "https://g1.globo.com/carros/noticia/2026/12/15/video-voce-usa-pouco-o-carro-veja-quanto-paga-por-cada-saida-da-garagem.ghtml",
-      "hora": "2026-12-15T02:00:01-03:00"
+      "url": "https://g1.globo.com/economia/noticia/2026/12/15/india-e-eua-fecham-acordo-comercial-com-meta-de-us-500-bilhoes-ate-2030.ghtml",
+      "hora": "2026-12-15T08:11:18-03:00"
     }
   ]
 }
