@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-16T17:13-03:00",
+  "atualizadoEm": "2026-12-16T19:26-03:00",
   "humor": "calmo",
   "indicadores": {
     "selic": {
@@ -10,50 +10,50 @@
       "mes": "nov/2026"
     },
     "dolar": {
-      "valor": 5.7727,
-      "variacao": -0.08
+      "valor": 5.7625,
+      "variacao": -0.26
     },
     "ibov": {
-      "valor": 163405,
-      "variacao": 0.58
+      "valor": 163610,
+      "variacao": 0.7
     }
   },
   "manchetes": [
     {
-      "titulo": "Parlamento da Noruega destitui presidente do comitê do Prêmio Nobel da Paz",
+      "titulo": "Dólar sobe com visão de Fed duro, enquanto peso resiste à recessão técnica argentina",
       "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/mundo/parlamento-da-noruega-destitui-presidente-do-comite-do-premio-nobel-da-paz/",
-      "hora": "2026-12-16T17:06:57-03:00"
+      "url": "https://www.infomoney.com.br/mercados/dolar-sobe-com-visao-de-fed-duro-enquanto-peso-resiste-a-recessao-tecnica-argentina/",
+      "hora": "2026-12-16T19:00:30-03:00"
     },
     {
-      "titulo": "ViaMobilidade tem sete dias para se pronunciar sobre processos",
-      "fonte": "Agência Brasil",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/viamobilidade-tem-sete-dias-para-se-pronunciar-sobre-processos",
-      "hora": "2026-12-16T17:05:00-03:00"
-    },
-    {
-      "titulo": "Brasil registra quase 3 mil casos de mpox em 2026, maior número em quatro anos",
+      "titulo": "Bradesco (BBDC4) aprova pagamento de R$ 3,9 bi em JCP a acionistas; confira condições",
       "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/saude/brasil-registra-quase-3-mil-casos-de-mpox-em-2026-maior-numero-em-quatro-anos/",
-      "hora": "2026-12-16T17:01:42-03:00"
+      "url": "https://www.infomoney.com.br/mercados/bradesco-bbdc4-aprova-pagamento-de-r-39-bi-em-jcp-a-acionistas-confira-condicoes/",
+      "hora": "2026-12-16T18:57:08-03:00"
     },
     {
-      "titulo": "PIB da Argentina cai 1,6% no 3º trimestre e confirma recessão técnica no país",
+      "titulo": "Cortar vale-alimentação com fim da escala 6×1 seria “mesquinharia”, diz Marinho",
       "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/economia/pib-da-argentina-cai-16-no-3o-trimestre-e-confirma-recessao-tecnica-no-pais/",
-      "hora": "2026-12-16T16:57:07-03:00"
+      "url": "https://www.infomoney.com.br/politica/cortar-vale-alimentacao-com-fim-da-escala-6x1-seria-mesquinharia-diz-marinho/",
+      "hora": "2026-12-16T18:55:37-03:00"
     },
     {
-      "titulo": "Mendonça pede vista em julgamento de decisão de Fux sobre diplomação de Dallagnol",
+      "titulo": "Preço do ouro em 2027 tende a permanecer estável, segundo WGC",
       "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/politica/mendonca-pede-vista-em-julgamento-de-decisao-de-fux-sobre-diplomacao-de-dallagnol/",
-      "hora": "2026-12-16T16:54:57-03:00"
+      "url": "https://www.infomoney.com.br/mercados/preco-do-ouro-em-2027-tende-a-permanecer-estavel-segundo-wgc/",
+      "hora": "2026-12-16T18:54:30-03:00"
     },
     {
-      "titulo": "Muse, agente de IA da Meta, ganha voz em português no Brasil",
+      "titulo": "Como a Argentina de Milei foi do 'crescimento sem emprego' à recessão sem emprego",
       "fonte": "g1",
-      "url": "https://g1.globo.com/tecnologia/noticia/2026/12/16/muse-agente-de-ia-da-meta-ganha-voz-em-portugues-no-brasil.ghtml",
-      "hora": "2026-12-16T16:01:31-03:00"
+      "url": "https://g1.globo.com/economia/noticia/2026/12/16/como-a-argentina-de-milei-foi-do-crescimento-sem-emprego-a-recessao-sem-emprego.ghtml",
+      "hora": "2026-12-16T17:50:19-03:00"
+    },
+    {
+      "titulo": "Justiça prorroga até junho de 2027 suspensão de cobranças contra a Braskem",
+      "fonte": "g1",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/16/justica-prorroga-ate-junho-de-2027-suspensao-de-cobrancas-contra-a-braskem.ghtml",
+      "hora": "2026-12-16T17:24:49-03:00"
     }
   ]
 }
