@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-16T06:27-03:00",
+  "atualizadoEm": "2026-12-16T17:13-03:00",
   "humor": "calmo",
   "indicadores": {
     "selic": {
@@ -10,50 +10,50 @@
       "mes": "nov/2026"
     },
     "dolar": {
-      "valor": 5.7897,
-      "variacao": 0.21
+      "valor": 5.7727,
+      "variacao": -0.08
     },
     "ibov": {
-      "valor": 163550,
-      "variacao": -0.98
+      "valor": 163405,
+      "variacao": 0.58
     }
   },
   "manchetes": [
     {
-      "titulo": "Varejo e indústria nos EUA, Orçamento 2027 e mais destaques desta quarta-feira",
+      "titulo": "Parlamento da Noruega destitui presidente do comitê do Prêmio Nobel da Paz",
       "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/mercados/varejo-e-industria-nos-eua-orcamento-2027-e-mais-destaques-desta-quarta-feira/",
-      "hora": "2026-12-16T06:15:01-03:00"
+      "url": "https://www.infomoney.com.br/mundo/parlamento-da-noruega-destitui-presidente-do-comite-do-premio-nobel-da-paz/",
+      "hora": "2026-12-16T17:06:57-03:00"
     },
     {
-      "titulo": "Mesmo com Selic parada, Bolsa pode subir em 2027 se juros longos caírem, diz Itaú BBA",
-      "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/mercados/queda-da-selic-garante-alta-da-bolsa-itau-bba-aponta-o-que-realmente-move-o-ibovespa/",
-      "hora": "2026-12-16T06:00:00-03:00"
+      "titulo": "ViaMobilidade tem sete dias para se pronunciar sobre processos",
+      "fonte": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/viamobilidade-tem-sete-dias-para-se-pronunciar-sobre-processos",
+      "hora": "2026-12-16T17:05:00-03:00"
     },
     {
-      "titulo": "No mês da Black Friday, varejo cai 2,9% e tem a maior queda em quase dois anos",
+      "titulo": "Brasil registra quase 3 mil casos de mpox em 2026, maior número em quatro anos",
       "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/economia/mesmo-com-black-friday-varejo-tem-em-novembro-a-maior-queda-mensal-desde-2024/",
-      "hora": "2026-12-16T06:00:00-03:00"
+      "url": "https://www.infomoney.com.br/saude/brasil-registra-quase-3-mil-casos-de-mpox-em-2026-maior-numero-em-quatro-anos/",
+      "hora": "2026-12-16T17:01:42-03:00"
     },
     {
-      "titulo": "Futuros de NY sobem após dois dias de perdas, com impulso de ações de tecnologia",
+      "titulo": "PIB da Argentina cai 1,6% no 3º trimestre e confirma recessão técnica no país",
       "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/mercados/futuros-de-ny-sobem-apos-dois-dias-de-perdas-com-impulso-de-acoes-de-tecnologia/",
-      "hora": "2026-12-16T05:58:19-03:00"
+      "url": "https://www.infomoney.com.br/economia/pib-da-argentina-cai-16-no-3o-trimestre-e-confirma-recessao-tecnica-no-pais/",
+      "hora": "2026-12-16T16:57:07-03:00"
     },
     {
-      "titulo": "Senado aprova projeto que endurece regras para empresas de criptomoedas no Brasil",
+      "titulo": "Mendonça pede vista em julgamento de decisão de Fux sobre diplomação de Dallagnol",
+      "fonte": "InfoMoney",
+      "url": "https://www.infomoney.com.br/politica/mendonca-pede-vista-em-julgamento-de-decisao-de-fux-sobre-diplomacao-de-dallagnol/",
+      "hora": "2026-12-16T16:54:57-03:00"
+    },
+    {
+      "titulo": "Muse, agente de IA da Meta, ganha voz em português no Brasil",
       "fonte": "g1",
-      "url": "https://g1.globo.com/politica/noticia/2026/12/16/senado-aprova-projeto-que-endurece-regras-para-empresas-de-criptomoedas-no-brasil.ghtml",
-      "hora": "2026-12-16T01:36:56-03:00"
-    },
-    {
-      "titulo": "Escala 5x2: hora extra fica mais cara a partir desta quarta; calculadora do g1 mostra como fica",
-      "fonte": "g1",
-      "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/16/hora-extra-calculadora-5x2.ghtml",
-      "hora": "2026-12-16T00:00:01-03:00"
+      "url": "https://g1.globo.com/tecnologia/noticia/2026/12/16/muse-agente-de-ia-da-meta-ganha-voz-em-portugues-no-brasil.ghtml",
+      "hora": "2026-12-16T16:01:31-03:00"
     }
   ]
 }
