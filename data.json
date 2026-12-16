@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-16T04:15-03:00",
+  "atualizadoEm": "2026-12-16T06:27-03:00",
   "humor": "calmo",
   "indicadores": {
     "selic": {
@@ -10,8 +10,8 @@
       "mes": "nov/2026"
     },
     "dolar": {
-      "valor": 5.785,
-      "variacao": 0.13
+      "valor": 5.7897,
+      "variacao": 0.21
     },
     "ibov": {
       "valor": 163550,
@@ -19,6 +19,30 @@
     }
   },
   "manchetes": [
+    {
+      "titulo": "Varejo e indústria nos EUA, Orçamento 2027 e mais destaques desta quarta-feira",
+      "fonte": "InfoMoney",
+      "url": "https://www.infomoney.com.br/mercados/varejo-e-industria-nos-eua-orcamento-2027-e-mais-destaques-desta-quarta-feira/",
+      "hora": "2026-12-16T06:15:01-03:00"
+    },
+    {
+      "titulo": "Mesmo com Selic parada, Bolsa pode subir em 2027 se juros longos caírem, diz Itaú BBA",
+      "fonte": "InfoMoney",
+      "url": "https://www.infomoney.com.br/mercados/queda-da-selic-garante-alta-da-bolsa-itau-bba-aponta-o-que-realmente-move-o-ibovespa/",
+      "hora": "2026-12-16T06:00:00-03:00"
+    },
+    {
+      "titulo": "No mês da Black Friday, varejo cai 2,9% e tem a maior queda em quase dois anos",
+      "fonte": "InfoMoney",
+      "url": "https://www.infomoney.com.br/economia/mesmo-com-black-friday-varejo-tem-em-novembro-a-maior-queda-mensal-desde-2024/",
+      "hora": "2026-12-16T06:00:00-03:00"
+    },
+    {
+      "titulo": "Futuros de NY sobem após dois dias de perdas, com impulso de ações de tecnologia",
+      "fonte": "InfoMoney",
+      "url": "https://www.infomoney.com.br/mercados/futuros-de-ny-sobem-apos-dois-dias-de-perdas-com-impulso-de-acoes-de-tecnologia/",
+      "hora": "2026-12-16T05:58:19-03:00"
+    },
     {
       "titulo": "Senado aprova projeto que endurece regras para empresas de criptomoedas no Brasil",
       "fonte": "g1",
@@ -30,30 +54,6 @@
       "fonte": "g1",
       "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/16/hora-extra-calculadora-5x2.ghtml",
       "hora": "2026-12-16T00:00:01-03:00"
-    },
-    {
-      "titulo": "Fim da escala 6x1 afeta quem trabalha de segunda a sexta; entenda",
-      "fonte": "g1",
-      "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/16/fim-da-escala-6x1-trabalha-de-segunda-a-sexta.ghtml",
-      "hora": "2026-12-16T00:00:00-03:00"
-    },
-    {
-      "titulo": "Novas contratações, mais custos e funcionários mais satisfeitos: as experiências de empresas que já adotaram a 5x2",
-      "fonte": "g1",
-      "url": "https://g1.globo.com/empreendedorismo/noticia/2026/12/16/novas-contratacoes-mais-custos-e-funcionarios-mais-satisfeitos-as-experiencias-de-empresas-que-ja-adotaram-a-5x2.ghtml",
-      "hora": "2026-12-16T00:00:00-03:00"
-    },
-    {
-      "titulo": "EBC adota medidas para implantar escala 5x2 para todos os empregados",
-      "fonte": "Agência Brasil",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ebc-adota-medidas-para-implantar-escala-5x2-para-todos-os-empregados",
-      "hora": "2026-12-15T21:55:00-03:00"
-    },
-    {
-      "titulo": "Dia de Sorte: confira o resultado do concurso 1373 sorteado nesta terça-feira (15)",
-      "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/consumo/dia-de-sorte-confira-o-resultado-do-concurso-1373-sorteado-nesta-terca-feira-15/",
-      "hora": "2026-12-15T21:23:27-03:00"
     }
   ]
 }
