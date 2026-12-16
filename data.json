@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-15T12:18-03:00",
+  "atualizadoEm": "2026-12-16T01:58-03:00",
   "humor": "calmo",
   "indicadores": {
     "selic": {
@@ -10,50 +10,50 @@
       "mes": "nov/2026"
     },
     "dolar": {
-      "valor": 5.7801,
-      "variacao": 0.09
+      "valor": 5.785,
+      "variacao": 0.13
     },
     "ibov": {
-      "valor": 164126,
-      "variacao": 0.35
+      "valor": 163550,
+      "variacao": -0.98
     }
   },
   "manchetes": [
     {
-      "titulo": "Nigéria vira o país mais letal do mundo depois da Ucrânia, aponta relatório",
-      "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/mundo/nigeria-vira-o-pais-mais-letal-do-mundo-depois-da-ucrania-aponta-relatorio/",
-      "hora": "2026-12-15T12:17:09-03:00"
-    },
-    {
-      "titulo": "FII ALZR11 compra imóvel educacional em São Paulo por até R$ 84,5 milhões",
-      "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/onde-investir/fii-alzr11-compra-imovel-educacional-em-sao-paulo-por-ate-r-845-milhoes/",
-      "hora": "2026-12-15T12:15:41-03:00"
-    },
-    {
-      "titulo": "Ibovespa Hoje Ao Vivo: Bolsa oscila após ata do BC e com dados de inflação",
-      "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-15122026/",
-      "hora": "2026-12-15T12:11:13-03:00"
-    },
-    {
-      "titulo": "Consumo de combustíveis leves deve perder força em 2027, diz StoneX",
-      "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/consumo/consumo-de-combustiveis-leves-deve-perder-forca-em-2027-diz-stonex/",
-      "hora": "2026-12-15T12:09:32-03:00"
-    },
-    {
-      "titulo": "Notas de euro terão novo visual pela primeira vez em mais de 20 anos; veja como ficarão",
+      "titulo": "Senado aprova projeto que endurece regras para empresas de criptomoedas no Brasil",
       "fonte": "g1",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/15/novas-notas-euro.ghtml",
-      "hora": "2026-12-15T12:04:23-03:00"
+      "url": "https://g1.globo.com/politica/noticia/2026/12/16/senado-aprova-projeto-que-endurece-regras-para-empresas-de-criptomoedas-no-brasil.ghtml",
+      "hora": "2026-12-16T01:36:56-03:00"
     },
     {
-      "titulo": "PIB do Brasil deve crescer 0,5% em 2027, projeta CNI",
+      "titulo": "Escala 5x2: hora extra fica mais cara a partir desta quarta; calculadora do g1 mostra como fica",
+      "fonte": "g1",
+      "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/16/hora-extra-calculadora-5x2.ghtml",
+      "hora": "2026-12-16T00:00:01-03:00"
+    },
+    {
+      "titulo": "Fim da escala 6x1 afeta quem trabalha de segunda a sexta; entenda",
+      "fonte": "g1",
+      "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/16/fim-da-escala-6x1-trabalha-de-segunda-a-sexta.ghtml",
+      "hora": "2026-12-16T00:00:00-03:00"
+    },
+    {
+      "titulo": "Novas contratações, mais custos e funcionários mais satisfeitos: as experiências de empresas que já adotaram a 5x2",
+      "fonte": "g1",
+      "url": "https://g1.globo.com/empreendedorismo/noticia/2026/12/16/novas-contratacoes-mais-custos-e-funcionarios-mais-satisfeitos-as-experiencias-de-empresas-que-ja-adotaram-a-5x2.ghtml",
+      "hora": "2026-12-16T00:00:00-03:00"
+    },
+    {
+      "titulo": "EBC adota medidas para implantar escala 5x2 para todos os empregados",
       "fonte": "Agência Brasil",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pib-do-brasil-deve-crescer-05-em-2027-projeta-cni",
-      "hora": "2026-12-15T11:53:00-03:00"
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ebc-adota-medidas-para-implantar-escala-5x2-para-todos-os-empregados",
+      "hora": "2026-12-15T21:55:00-03:00"
+    },
+    {
+      "titulo": "Dia de Sorte: confira o resultado do concurso 1373 sorteado nesta terça-feira (15)",
+      "fonte": "InfoMoney",
+      "url": "https://www.infomoney.com.br/consumo/dia-de-sorte-confira-o-resultado-do-concurso-1373-sorteado-nesta-terca-feira-15/",
+      "hora": "2026-12-15T21:23:27-03:00"
     }
   ]
 }
