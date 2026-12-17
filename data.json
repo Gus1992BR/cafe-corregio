@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-16T19:26-03:00",
+  "atualizadoEm": "2026-12-16T22:44-03:00",
   "humor": "calmo",
   "indicadores": {
     "selic": {
@@ -10,7 +10,7 @@
       "mes": "nov/2026"
     },
     "dolar": {
-      "valor": 5.7625,
+      "valor": 5.7623,
       "variacao": -0.26
     },
     "ibov": {
@@ -20,40 +20,40 @@
   },
   "manchetes": [
     {
-      "titulo": "Dólar sobe com visão de Fed duro, enquanto peso resiste à recessão técnica argentina",
+      "titulo": "EUA e Colômbia fecham acordo comercial que reduz tarifas sobre exportações",
       "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/mercados/dolar-sobe-com-visao-de-fed-duro-enquanto-peso-resiste-a-recessao-tecnica-argentina/",
-      "hora": "2026-12-16T19:00:30-03:00"
+      "url": "https://www.infomoney.com.br/mundo/eua-e-colombia-fecham-acordo-comercial-que-reduz-tarifas-sobre-exportacoes/",
+      "hora": "2026-12-16T21:34:14-03:00"
     },
     {
-      "titulo": "Bradesco (BBDC4) aprova pagamento de R$ 3,9 bi em JCP a acionistas; confira condições",
+      "titulo": "Dia de Sorte: confira o resultado do concurso 1374 sorteado nesta quarta-feira (16)",
       "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/mercados/bradesco-bbdc4-aprova-pagamento-de-r-39-bi-em-jcp-a-acionistas-confira-condicoes/",
-      "hora": "2026-12-16T18:57:08-03:00"
+      "url": "https://www.infomoney.com.br/consumo/dia-de-sorte-confira-o-resultado-do-concurso-1374-sorteado-nesta-quarta-feira-16/",
+      "hora": "2026-12-16T21:29:09-03:00"
     },
     {
-      "titulo": "Cortar vale-alimentação com fim da escala 6×1 seria “mesquinharia”, diz Marinho",
+      "titulo": "Lotomania: confira o resultado do concurso 3012 sorteado nesta quarta-feira (16)",
       "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/politica/cortar-vale-alimentacao-com-fim-da-escala-6x1-seria-mesquinharia-diz-marinho/",
-      "hora": "2026-12-16T18:55:37-03:00"
+      "url": "https://www.infomoney.com.br/consumo/lotomania-confira-o-resultado-do-concurso-3012-sorteado-nesta-quarta-feira-16/",
+      "hora": "2026-12-16T21:10:38-03:00"
     },
     {
-      "titulo": "Preço do ouro em 2027 tende a permanecer estável, segundo WGC",
+      "titulo": "Lotofácil hoje, concurso 3856: confira o resultado sorteado nesta quarta-feira (16)",
       "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/mercados/preco-do-ouro-em-2027-tende-a-permanecer-estavel-segundo-wgc/",
-      "hora": "2026-12-16T18:54:30-03:00"
+      "url": "https://www.infomoney.com.br/consumo/lotofacil-hoje-concurso-3856-confira-o-resultado-sorteado-nesta-quarta-feira-16/",
+      "hora": "2026-12-16T21:06:50-03:00"
     },
     {
-      "titulo": "Como a Argentina de Milei foi do 'crescimento sem emprego' à recessão sem emprego",
-      "fonte": "g1",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/16/como-a-argentina-de-milei-foi-do-crescimento-sem-emprego-a-recessao-sem-emprego.ghtml",
-      "hora": "2026-12-16T17:50:19-03:00"
+      "titulo": "Imposto de 12% sobre exportação de petróleo é estendido por 60 dias",
+      "fonte": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/imposto-de-12-sobre-exportacao-de-petroleo-e-estendido-por-60-dias",
+      "hora": "2026-12-16T20:47:00-03:00"
     },
     {
-      "titulo": "Justiça prorroga até junho de 2027 suspensão de cobranças contra a Braskem",
-      "fonte": "g1",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/16/justica-prorroga-ate-junho-de-2027-suspensao-de-cobrancas-contra-a-braskem.ghtml",
-      "hora": "2026-12-16T17:24:49-03:00"
+      "titulo": "Tarifas de preservativos femininos e simuladores médicos são zeradas",
+      "fonte": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/tarifas-de-preservativos-femininos-e-simuladores-medicos-sao-zeradas",
+      "hora": "2026-12-16T20:45:00-03:00"
     }
   ]
 }
