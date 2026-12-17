@@ -1,6 +1,6 @@
 {
-  "atualizadoEm": "2026-12-17T14:09-03:00",
-  "humor": "calmo",
+  "atualizadoEm": "2026-12-17T16:28-03:00",
+  "humor": "agitado",
   "indicadores": {
     "selic": {
       "valor": 13.75
@@ -10,50 +10,50 @@
       "mes": "nov/2026"
     },
     "dolar": {
-      "valor": 5.7044,
-      "variacao": -1.1
+      "valor": 5.6722,
+      "variacao": -1.66
     },
     "ibov": {
-      "valor": 165078,
-      "variacao": 0.9
+      "valor": 165314,
+      "variacao": 1.04
     }
   },
   "manchetes": [
     {
-      "titulo": "José Sarney está internado com pneumonia e Insuficiência cardíaca",
+      "titulo": "Ouro fecha em alta com dólar mais fraco apesar das incertezas sobre Fed",
       "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/politica/jose-sarney-esta-internado-com-pneumonia-e-insuficiencia-cardiaca/",
-      "hora": "2026-12-17T14:01:19-03:00"
+      "url": "https://www.infomoney.com.br/mercados/ouro-fecha-em-alta-com-dolar-mais-fraco-apesar-das-incertezas-sobre-fed/",
+      "hora": "2026-12-17T16:22:24-03:00"
     },
     {
-      "titulo": "Trabuco irá trazer a Lula outras possibilidades de medidas de ajuste, afirma Durigan",
+      "titulo": "Inframerica vence sozinha leilão de repactuação de aeroporto de Brasília",
       "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/politica/trabuco-ira-trazer-a-lula-outras-possibilidades-de-medidas-de-ajuste-afirma-durigan/",
-      "hora": "2026-12-17T14:00:09-03:00"
+      "url": "https://www.infomoney.com.br/business/inframerica-vence-sozinha-leilao-de-repactuacao-de-aeroporto-de-brasilia/",
+      "hora": "2026-12-17T16:17:50-03:00"
     },
     {
-      "titulo": "Axia (AXIA3) está barata? JPMorgan vê dividendos acima de 12% nos próximos anos",
+      "titulo": "Ibovespa Hoje Ao Vivo: Bolsa sobe com PETR4, VALE3 e exterior; dólar perde mais de 1%",
       "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/mercados/axia-axia3-esta-barata-jpmorgan-ve-dividendos-acima-de-12-nos-proximos-anos/",
-      "hora": "2026-12-17T14:00:00-03:00"
+      "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-17122026/",
+      "hora": "2026-12-17T16:12:36-03:00"
     },
     {
-      "titulo": "Vendas pendentes de imóveis nos EUA caem 0,6% em novembro ante outubro",
-      "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/economia/vendas-pendentes-de-imoveis-nos-eua-caem-06-em-novembro-ante-outubro/",
-      "hora": "2026-12-17T13:33:55-03:00"
-    },
-    {
-      "titulo": "Teto Simples Nacional: Durigan estima impacto de até R$ 100 bilhões com ampliação do limite de faturamento",
-      "fonte": "g1",
-      "url": "https://g1.globo.com/politica/noticia/2026/12/17/teto-simples-nacional-durigan-estima-impacto-de-ate-r-100-bilhoes-com-ampliacao-do-limite-de-faturamento.ghtml",
-      "hora": "2026-12-17T13:00:30-03:00"
-    },
-    {
-      "titulo": "Plano para BRB prevê repasse de dívida de R$ 24 bi ao Distrito Federal",
+      "titulo": "Fazenda defende limitar verbas indenizatórias a 20% acima do teto",
       "fonte": "Agência Brasil",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/plano-para-brb-preve-repasse-de-divida-de-r-24-bi-ao-distrito-federal",
-      "hora": "2026-12-17T12:51:00-03:00"
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fazenda-defende-limitar-verbas-indenizatorias-20-acima-do-teto",
+      "hora": "2026-12-17T16:07:00-03:00"
+    },
+    {
+      "titulo": "Congresso analisa vetos de Lula com impacto nas contas públicas antes do recesso",
+      "fonte": "InfoMoney",
+      "url": "https://www.infomoney.com.br/politica/congresso-analisa-vetos-de-lula-com-impacto-nas-contas-publicas-antes-do-recesso/",
+      "hora": "2026-12-17T16:03:21-03:00"
+    },
+    {
+      "titulo": "Ministro da Fazenda prevê déficit de até R$ 60 bi nas contas de 2026",
+      "fonte": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ministro-da-fazenda-preve-deficit-de-ate-r-60-bi-nas-contas-de-2026",
+      "hora": "2026-12-17T15:17:00-03:00"
     }
   ]
 }
