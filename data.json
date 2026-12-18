@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-18T13:40-03:00",
+  "atualizadoEm": "2026-12-18T16:23-03:00",
   "humor": "calmo",
   "indicadores": {
     "selic": {
@@ -10,50 +10,50 @@
       "mes": "nov/2026"
     },
     "dolar": {
-      "valor": 5.6712,
-      "variacao": 0.11
+      "valor": 5.6617,
+      "variacao": -0.05
     },
     "ibov": {
-      "valor": 165253,
-      "variacao": 0.14
+      "valor": 164847,
+      "variacao": -0.11
     }
   },
   "manchetes": [
     {
-      "titulo": "Grandes aportes em VGBL “praticamente acabaram” após IOF, diz Bradesco",
+      "titulo": "Moraes reduz pena de ‘Débora do Batom’ após STF validar Lei da Dosimetria",
       "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/minhas-financas/vgbl-aportes-acima-isencao-iof-bradesco/",
-      "hora": "2026-12-18T13:30:00-03:00"
+      "url": "https://www.infomoney.com.br/politica/moraes-reduz-pena-de-debora-do-batom-apos-stf-validar-lei-da-dosimetria/",
+      "hora": "2026-12-18T16:20:17-03:00"
     },
     {
-      "titulo": "Ibovespa Hoje Ao Vivo: Bolsa oscila e ronda os 165 mil pontos",
+      "titulo": "Após semana caótica de alagamentos, veja como fica o tempo em SP no final de semana",
       "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-18122026/",
-      "hora": "2026-12-18T13:21:55-03:00"
+      "url": "https://www.infomoney.com.br/brasil/apos-semana-caotica-de-alagamentos-veja-como-fica-o-tempo-em-sp-no-final-de-semana/",
+      "hora": "2026-12-18T16:16:35-03:00"
     },
     {
-      "titulo": "Ao lado de Trabuco, Lula diz que ninguém pode gastar mais do que ganha: ‘Se errar no cálculo, quem paga é o povo brasileiro'",
+      "titulo": "Conheça Audo Faleiro, diplomata de carreira escolhido por Lula para o Itamaraty",
+      "fonte": "InfoMoney",
+      "url": "https://www.infomoney.com.br/politica/conheca-audo-faleiro-diplomata-de-carreira-escolhido-por-lula-para-o-itamaraty/",
+      "hora": "2026-12-18T16:07:32-03:00"
+    },
+    {
+      "titulo": "Itamaraty: Lula escolhe assessor da Presidência para ser seu chanceler",
+      "fonte": "InfoMoney",
+      "url": "https://www.infomoney.com.br/politica/itamaraty-lula-escolhe-assessor-da-presidencia-para-ser-seu-chanceler/",
+      "hora": "2026-12-18T16:06:42-03:00"
+    },
+    {
+      "titulo": "Dívida Pública Federal pode alcançar até R$ 11,5 trilhões em 2027",
+      "fonte": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/divida-publica-federal-pode-alcancar-ate-r-115-trilhoes-em-2027",
+      "hora": "2026-12-18T16:05:00-03:00"
+    },
+    {
+      "titulo": "Dívida pública pode chegar a R$ 11,5 trilhões em 2027, prevê Tesouro Nacional",
       "fonte": "g1",
-      "url": "https://g1.globo.com/politica/noticia/2026/12/18/ao-lado-de-trabuco-lula-diz-que-ninguem-pode-gastar-mais-do-que-ganha-se-errar-no-calculo-quem-paga-e-o-povo-brasileiro.ghtml",
-      "hora": "2026-12-18T13:21:14-03:00"
-    },
-    {
-      "titulo": "PGR diz ao STF que não se opõe a acordo entre União e DF sobre BRB",
-      "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/politica/pgr-diz-ao-stf-que-nao-se-opoe-a-acordo-entre-uniao-e-df-sobre-brb/",
-      "hora": "2026-12-18T13:16:05-03:00"
-    },
-    {
-      "titulo": "Gilmar defende ‘pacto’ para discussão sobre reforma do Judiciário após caso Deltan",
-      "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/politica/gilmar-defende-pacto-para-discussao-sobre-reforma-do-judiciario-apos-caso-deltan/",
-      "hora": "2026-12-18T13:08:32-03:00"
-    },
-    {
-      "titulo": "Lula sanciona lei que amplia incentivos fiscais e beneficia catadores de recicláveis",
-      "fonte": "g1",
-      "url": "https://g1.globo.com/politica/noticia/2026/12/18/lula-sanciona-projeto-de-lei-que-preve-isencao-de-impostos-para-catadores.ghtml",
-      "hora": "2026-12-18T12:45:25-03:00"
+      "url": "https://g1.globo.com/economia/noticia/2026/12/18/divida-publica-pode-chegar-a-r-115-trilhoes-em-2027-preve-tesouro-nacional.ghtml",
+      "hora": "2026-12-18T14:57:36-03:00"
     }
   ]
 }
