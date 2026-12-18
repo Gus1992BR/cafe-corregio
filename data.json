@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-17T16:28-03:00",
+  "atualizadoEm": "2026-12-17T21:17-03:00",
   "humor": "agitado",
   "indicadores": {
     "selic": {
@@ -10,50 +10,50 @@
       "mes": "nov/2026"
     },
     "dolar": {
-      "valor": 5.6722,
-      "variacao": -1.66
+      "valor": 5.6664,
+      "variacao": -1.76
     },
     "ibov": {
-      "valor": 165314,
-      "variacao": 1.04
+      "valor": 165026,
+      "variacao": 0.87
     }
   },
   "manchetes": [
     {
-      "titulo": "Ouro fecha em alta com dólar mais fraco apesar das incertezas sobre Fed",
+      "titulo": "Quina hoje, concurso 7189: confira o resultado sorteado nesta quinta-feira (X)",
       "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/mercados/ouro-fecha-em-alta-com-dolar-mais-fraco-apesar-das-incertezas-sobre-fed/",
-      "hora": "2026-12-17T16:22:24-03:00"
+      "url": "https://www.infomoney.com.br/consumo/quina-hoje-concurso-7189-confira-o-resultado-sorteado-nesta-quinta-feira-x/",
+      "hora": "2026-12-17T21:07:27-03:00"
     },
     {
-      "titulo": "Inframerica vence sozinha leilão de repactuação de aeroporto de Brasília",
+      "titulo": "Lotofácil hoje, concurso 3857: confira o resultado sorteado nesta quinta-feira (17)",
       "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/business/inframerica-vence-sozinha-leilao-de-repactuacao-de-aeroporto-de-brasilia/",
-      "hora": "2026-12-17T16:17:50-03:00"
+      "url": "https://www.infomoney.com.br/consumo/lotofacil-hoje-concurso-3857-confira-o-resultado-sorteado-nesta-quinta-feira-17/",
+      "hora": "2026-12-17T21:04:22-03:00"
     },
     {
-      "titulo": "Ibovespa Hoje Ao Vivo: Bolsa sobe com PETR4, VALE3 e exterior; dólar perde mais de 1%",
+      "titulo": "Congresso mantém vetos a exigências para compras de equipamentos ao SUS",
       "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-17122026/",
-      "hora": "2026-12-17T16:12:36-03:00"
+      "url": "https://www.infomoney.com.br/politica/congresso-mantem-vetos-a-exigencias-para-compras-de-equipamentos-ao-sus/",
+      "hora": "2026-12-17T20:56:34-03:00"
     },
     {
-      "titulo": "Fazenda defende limitar verbas indenizatórias a 20% acima do teto",
+      "titulo": "Congresso derruba veto que impedia municípios receberem recursos com contas pendentes",
+      "fonte": "InfoMoney",
+      "url": "https://www.infomoney.com.br/politica/congresso-derruba-veto-que-impedia-municipios-receberem-recursos-com-contas-pendentes/",
+      "hora": "2026-12-17T20:54:29-03:00"
+    },
+    {
+      "titulo": "Mark Zuckerberg e Priscilla Chan têm quarto filho; bebê se chama Leo",
+      "fonte": "g1",
+      "url": "https://g1.globo.com/tecnologia/noticia/2026/12/17/mark-zuckerberg-e-priscilla-chan-tem-quarto-filho-bebe-se-chama-leo.ghtml",
+      "hora": "2026-12-17T19:10:02-03:00"
+    },
+    {
+      "titulo": "Conselho do FGTS eleva limite e reduz juros do Minha Casa, Minha Vida",
       "fonte": "Agência Brasil",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fazenda-defende-limitar-verbas-indenizatorias-20-acima-do-teto",
-      "hora": "2026-12-17T16:07:00-03:00"
-    },
-    {
-      "titulo": "Congresso analisa vetos de Lula com impacto nas contas públicas antes do recesso",
-      "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/politica/congresso-analisa-vetos-de-lula-com-impacto-nas-contas-publicas-antes-do-recesso/",
-      "hora": "2026-12-17T16:03:21-03:00"
-    },
-    {
-      "titulo": "Ministro da Fazenda prevê déficit de até R$ 60 bi nas contas de 2026",
-      "fonte": "Agência Brasil",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ministro-da-fazenda-preve-deficit-de-ate-r-60-bi-nas-contas-de-2026",
-      "hora": "2026-12-17T15:17:00-03:00"
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/conselho-do-fgts-eleva-limite-e-reduz-juros-do-minha-casa-minha-vida",
+      "hora": "2026-12-17T18:11:00-03:00"
     }
   ]
 }
