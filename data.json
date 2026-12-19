@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-19T16:05-03:00",
+  "atualizadoEm": "2026-12-19T16:09-03:00",
   "humor": "calmo",
   "indicadores": {
     "selic": {
@@ -20,6 +20,12 @@
   },
   "manchetes": [
     {
+      "titulo": "Governo anuncia acordo para adiar novos impostos da reforma tributária para março",
+      "fonte": "InfoMoney",
+      "url": "https://www.infomoney.com.br/economia/governo-anuncia-acordo-para-adiar-novos-impostos-da-reforma-tributaria-para-marco/",
+      "hora": "2026-12-19T16:07:43-03:00"
+    },
+    {
       "titulo": "Reforma tributária: governo e estados propõem adiar novo imposto federal sobre consumo e imposto do pecado para março",
       "fonte": "g1",
       "url": "https://g1.globo.com/economia/noticia/2026/12/19/reforma-tributaria-governo-acolhe-pedido-de-confederacoes-e-vai-propor-que-novo-imposto-federal-sobre-consumo-comece-em-1o-de-marco.ghtml",
@@ -32,18 +38,6 @@
       "hora": "2026-12-19T15:29:00-03:00"
     },
     {
-      "titulo": "Show de Shakira em BC cancelado: Fever diz que ingressos já foram reembolsados",
-      "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/consumo/shows-cancelado-de-shakira-em-bc-fever-diz-que-ingressos-ja-foram-reembolsados/",
-      "hora": "2026-12-19T15:22:01-03:00"
-    },
-    {
-      "titulo": "STF condena ex-assessor de Moraes que vazou informações de gabinete do TSE",
-      "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/politica/stf-condena-ex-assessor-de-moraes-que-vazou-informacoes-de-gabinete-do-tse/",
-      "hora": "2026-12-19T14:11:00-03:00"
-    },
-    {
       "titulo": "Tesouro lança portal com dados de diversidade em empresas estaduais",
       "fonte": "Agência Brasil",
       "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/tesouro-lanca-portal-com-dados-de-diversidade-em-empresas-estaduais",
@@ -54,6 +48,12 @@
       "fonte": "Agência Brasil",
       "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-limita-repasses-de-dinheiro-noite-e-nos-fins-de-semana",
       "hora": "2026-12-18T19:46:00-03:00"
+    },
+    {
+      "titulo": "Dólar cai 0,31% e fecha a semana cotado a R$ 5,65",
+      "fonte": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-031-e-fecha-semana-cotado-r-565",
+      "hora": "2026-12-18T19:20:00-03:00"
     }
   ]
 }
