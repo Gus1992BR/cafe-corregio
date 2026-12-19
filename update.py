@@ -149,15 +149,21 @@ def coletar_manchetes(antigo):
                     quando = parsedate_to_datetime(data).astimezone(TZ)
                 except Exception:
                     continue
+                if not TEMAS.search(titulo):
+                    continue
                 itens.append({"titulo": titulo, "fonte": fonte, "url": link, "hora": quando.isoformat()})
                 doados += 1
                 if doados >= 4:
                     break
         except Exception as e:
             print(f"Feed {fonte} falhou:", e)
-    relevantes = [it for it in itens if TEMAS.search(it["titulo"])]
-    if len(relevantes) >= 3:
-        itens = relevantes
+    # Fim de semana tem poucas notícias de mercado: completa com as manchetes
+    # anteriores que também são do tema, em vez de mostrar assuntos aleatórios.
+    if len(itens) < 6:
+        atuais = {it["url"] for it in itens}
+        for it in antigo.get("manchetes", []):
+            if it.get("url") not in atuais and TEMAS.search(it.get("titulo", "")):
+                itens.append(it)
     itens.sort(key=lambda x: x["hora"], reverse=True)
     vistos, final = set(), []
     for it in itens:
