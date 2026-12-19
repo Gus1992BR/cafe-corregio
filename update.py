@@ -122,6 +122,16 @@ def humor(ind):
     return "agitado" if movimentos and max(movimentos) >= 1.5 else "calmo"
 
 
+# Só entram manchetes ligadas a mercado, economia e finanças pessoais.
+TEMAS = re.compile(
+    r"bolsa|ibovespa|b3|a[cç][oõ]es?|d[oó]lar|c[aâ]mbio|juro|selic|copom|banco central|\bbc\b|fed|"
+    r"infla[cç][aã]o|ipca|pib|fiscal|d[ií]vida|or[cç]amento|tesouro|imposto|tribut|renda fixa|cdb|"
+    r"fundo|investi|petr[oó]leo|petrobras|vale|banco|bradesco|ita[uú]|santander|lucro|resultado|"
+    r"mercado|empresa|economia|cr[eé]dito|poupan|previd|sal[aá]rio|emprego|desemprego|varejo|commodit",
+    re.I,
+)
+
+
 def coletar_manchetes(antigo):
     itens = []
     for fonte, url in FEEDS:
@@ -145,6 +155,9 @@ def coletar_manchetes(antigo):
                     break
         except Exception as e:
             print(f"Feed {fonte} falhou:", e)
+    relevantes = [it for it in itens if TEMAS.search(it["titulo"])]
+    if len(relevantes) >= 3:
+        itens = relevantes
     itens.sort(key=lambda x: x["hora"], reverse=True)
     vistos, final = set(), []
     for it in itens:
