@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-18T21:10-03:00",
+  "atualizadoEm": "2026-12-19T16:03-03:00",
   "humor": "calmo",
   "indicadores": {
     "selic": {
@@ -20,40 +20,40 @@
   },
   "manchetes": [
     {
-      "titulo": "Governo lança projeto para ampliar cidadania digital em favelas",
+      "titulo": "Gabriel Medina é tetracampeão mundial de surfe e fica atrás só de Kelly Slater",
+      "fonte": "InfoMoney",
+      "url": "https://www.infomoney.com.br/esportes/gabriel-medina-e-tetracampeao-mundial-de-surfe-e-fica-atras-so-de-kelly-slater/",
+      "hora": "2026-12-19T15:58:14-03:00"
+    },
+    {
+      "titulo": "Ebola se aproxima de megacidade no Congo, e especialistas temem crise global",
+      "fonte": "InfoMoney",
+      "url": "https://www.infomoney.com.br/business/global/ebola-se-aproxima-de-megacidade-no-congo-e-especialistas-temem-crise-global/",
+      "hora": "2026-12-19T15:55:50-03:00"
+    },
+    {
+      "titulo": "EUA culpam espiões russos por explosões em fábrica na Sérvia, dizem fontes",
+      "fonte": "InfoMoney",
+      "url": "https://www.infomoney.com.br/business/global/eua-culpam-espioes-russos-por-explosoes-em-fabrica-na-servia-dizem-fontes/",
+      "hora": "2026-12-19T15:43:26-03:00"
+    },
+    {
+      "titulo": "Reforma tributária: governo e estados propõem adiar novo imposto federal sobre consumo e imposto do pecado para março",
+      "fonte": "g1",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/19/reforma-tributaria-governo-acolhe-pedido-de-confederacoes-e-vai-propor-que-novo-imposto-federal-sobre-consumo-comece-em-1o-de-marco.ghtml",
+      "hora": "2026-12-19T15:35:06-03:00"
+    },
+    {
+      "titulo": "Rubio prepara terreno para deportar refugiados somalis dos EUA",
+      "fonte": "InfoMoney",
+      "url": "https://www.infomoney.com.br/mundo/rubio-prepara-terreno-para-deportar-refugiados-somalis-dos-eua/",
+      "hora": "2026-12-19T15:32:00-03:00"
+    },
+    {
+      "titulo": "Turistas estrangeiros gastaram recorde de R$ 55,5 bi no Brasil em 2026",
       "fonte": "Agência Brasil",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-lanca-projeto-para-ampliar-cidadania-digital-em-favelas",
-      "hora": "2026-12-18T20:23:00-03:00"
-    },
-    {
-      "titulo": "Bradesco escolhe Alexandre Glüher para presidir conselho após saída de Trabuco",
-      "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/business/bradesco-escolhe-alexandre-gluher-para-presidir-conselho-apos-saida-de-trabuco/",
-      "hora": "2026-12-18T19:47:07-03:00"
-    },
-    {
-      "titulo": "BC limita repasses de dinheiro à noite e nos fins de semana",
-      "fonte": "Agência Brasil",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-limita-repasses-de-dinheiro-noite-e-nos-fins-de-semana",
-      "hora": "2026-12-18T19:46:00-03:00"
-    },
-    {
-      "titulo": "GM anuncia compra de fábrica no Ceará e investimento de R$ 1,4 bilhão",
-      "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/business/gm-anuncia-compra-de-fabrica-no-ceara-e-investimento-de-r-14-bilhao/",
-      "hora": "2026-12-18T19:40:36-03:00"
-    },
-    {
-      "titulo": "Pesquisadores da OpenAI acertam só 51% das decisões importantes tomadas por IA",
-      "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/business/pesquisadores-da-openai-acertam-so-51-das-decisoes-importantes-tomadas-por-ia/",
-      "hora": "2026-12-18T19:38:55-03:00"
-    },
-    {
-      "titulo": "Trump diz que gostaria de demitir Lisa Cook, diretora do Fed",
-      "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/mundo/trump-diz-que-gostaria-de-demitir-lisa-cook-diretora-do-fed/",
-      "hora": "2026-12-18T19:36:00-03:00"
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/turistas-estrangeiros-gastam-recorde-de-r-555-bi-no-brasil-em-2026",
+      "hora": "2026-12-19T12:05:00-03:00"
     }
   ]
 }
