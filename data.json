@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-19T16:03-03:00",
+  "atualizadoEm": "2026-12-19T16:05-03:00",
   "humor": "calmo",
   "indicadores": {
     "selic": {
@@ -20,40 +20,40 @@
   },
   "manchetes": [
     {
-      "titulo": "Gabriel Medina é tetracampeão mundial de surfe e fica atrás só de Kelly Slater",
-      "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/esportes/gabriel-medina-e-tetracampeao-mundial-de-surfe-e-fica-atras-so-de-kelly-slater/",
-      "hora": "2026-12-19T15:58:14-03:00"
-    },
-    {
-      "titulo": "Ebola se aproxima de megacidade no Congo, e especialistas temem crise global",
-      "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/business/global/ebola-se-aproxima-de-megacidade-no-congo-e-especialistas-temem-crise-global/",
-      "hora": "2026-12-19T15:55:50-03:00"
-    },
-    {
-      "titulo": "EUA culpam espiões russos por explosões em fábrica na Sérvia, dizem fontes",
-      "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/business/global/eua-culpam-espioes-russos-por-explosoes-em-fabrica-na-servia-dizem-fontes/",
-      "hora": "2026-12-19T15:43:26-03:00"
-    },
-    {
       "titulo": "Reforma tributária: governo e estados propõem adiar novo imposto federal sobre consumo e imposto do pecado para março",
       "fonte": "g1",
       "url": "https://g1.globo.com/economia/noticia/2026/12/19/reforma-tributaria-governo-acolhe-pedido-de-confederacoes-e-vai-propor-que-novo-imposto-federal-sobre-consumo-comece-em-1o-de-marco.ghtml",
       "hora": "2026-12-19T15:35:06-03:00"
     },
     {
-      "titulo": "Rubio prepara terreno para deportar refugiados somalis dos EUA",
+      "titulo": "Congresso da Colômbia aprova ajuste fiscal, mas corta quase metade da proposta",
       "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/mundo/rubio-prepara-terreno-para-deportar-refugiados-somalis-dos-eua/",
-      "hora": "2026-12-19T15:32:00-03:00"
+      "url": "https://www.infomoney.com.br/mundo/congresso-da-colombia-aprova-lei-fiscal-desidratada-e-insuficiente/",
+      "hora": "2026-12-19T15:29:00-03:00"
     },
     {
-      "titulo": "Turistas estrangeiros gastaram recorde de R$ 55,5 bi no Brasil em 2026",
+      "titulo": "Show de Shakira em BC cancelado: Fever diz que ingressos já foram reembolsados",
+      "fonte": "InfoMoney",
+      "url": "https://www.infomoney.com.br/consumo/shows-cancelado-de-shakira-em-bc-fever-diz-que-ingressos-ja-foram-reembolsados/",
+      "hora": "2026-12-19T15:22:01-03:00"
+    },
+    {
+      "titulo": "STF condena ex-assessor de Moraes que vazou informações de gabinete do TSE",
+      "fonte": "InfoMoney",
+      "url": "https://www.infomoney.com.br/politica/stf-condena-ex-assessor-de-moraes-que-vazou-informacoes-de-gabinete-do-tse/",
+      "hora": "2026-12-19T14:11:00-03:00"
+    },
+    {
+      "titulo": "Tesouro lança portal com dados de diversidade em empresas estaduais",
       "fonte": "Agência Brasil",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/turistas-estrangeiros-gastam-recorde-de-r-555-bi-no-brasil-em-2026",
-      "hora": "2026-12-19T12:05:00-03:00"
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/tesouro-lanca-portal-com-dados-de-diversidade-em-empresas-estaduais",
+      "hora": "2026-12-19T08:09:00-03:00"
+    },
+    {
+      "titulo": "BC limita repasses de dinheiro à noite e nos fins de semana",
+      "fonte": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-limita-repasses-de-dinheiro-noite-e-nos-fins-de-semana",
+      "hora": "2026-12-18T19:46:00-03:00"
     }
   ]
 }
