@@ -1,7 +1,25 @@
 {
   "revisado": true,
   "atualizadoEm": "2026-12-18",
+  "chamada": "Bolsa parada e dólar em queda na última semana cheia do ano",
   "titulo": "Bolsa fica no zero a zero na semana e dólar cai 1,6%, a R$ 5,66, com o fiscal ainda no radar",
   "texto": "Na sexta-feira (18), o Ibovespa subiu 0,02% e fechou aos 165.061 pontos. Na semana, ficou praticamente estável (-0,07%), a terceira semana seguida de queda. Em dezembro, recua 7,45%, mas no ano ainda sobe 2,44%. O dólar caiu 0,31% na sexta e fechou a R$ 5,66, queda de 1,57% na semana, com ajuda da entrada de recursos e dos leilões do Banco Central na quinta-feira. O petróleo subiu 6% na semana e sustentou as ações da Petrobras. Na terça (15), a ata do Copom reforçou a cautela com a Selic em 13,75%. A preocupação com as contas públicas continua: o Tesouro projeta que a dívida pública chegue a até R$ 11,5 trilhões no fim de 2027. Com o volume de negócios mais baixo, típico de fim de ano, os movimentos tendem a ser menores, mas podem ser mais bruscos. É um bom momento para rever a carteira com calma, pensando nos objetivos de 2027.",
-  "neblina": "O mercado segue atento ao quadro fiscal: a comissão do Congresso aprovou o Orçamento de 2027 com R$ 68,7 bilhões em emendas parlamentares, e o plano de financiamento do Tesouro mostra a dívida pública em alta. A inflação esperada segue acima da meta, o que limita cortes de juros. A B3 não abre em 24, 25 e 31 de dezembro, e o Copom volta a se reunir em 26 e 27 de janeiro."
+  "neblina": "O mercado segue atento ao quadro fiscal: a comissão do Congresso aprovou o Orçamento de 2027 com R$ 68,7 bilhões em emendas parlamentares, e o plano de financiamento do Tesouro mostra a dívida pública em alta. A inflação esperada segue acima da meta, o que limita cortes de juros. A B3 não abre em 24, 25 e 31 de dezembro, e o Copom volta a se reunir em 26 e 27 de janeiro.",
+  "cartoes": [
+    {
+      "rotulo": "IBOVESPA",
+      "valor": "165.061",
+      "nota": "-0,07% na semana"
+    },
+    {
+      "rotulo": "DÓLAR",
+      "valor": "R$ 5,66",
+      "nota": "-1,57% na semana"
+    },
+    {
+      "rotulo": "SELIC",
+      "valor": "13,75%",
+      "nota": "ao ano"
+    }
+  ]
 }
