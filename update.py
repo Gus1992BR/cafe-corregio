@@ -124,10 +124,12 @@ def humor(ind):
 
 # Só entram manchetes ligadas a mercado, economia e finanças pessoais.
 TEMAS = re.compile(
-    r"bolsa|ibovespa|b3|a[cç][oõ]es?|d[oó]lar|c[aâ]mbio|juro|selic|copom|banco central|\bbc\b|fed|"
-    r"infla[cç][aã]o|ipca|pib|fiscal|d[ií]vida|or[cç]amento|tesouro|imposto|tribut|renda fixa|cdb|"
-    r"fundo|investi|petr[oó]leo|petrobras|vale|banco|bradesco|ita[uú]|santander|lucro|resultado|"
-    r"mercado|empresa|economia|cr[eé]dito|poupan|previd|sal[aá]rio|emprego|desemprego|varejo|commodit",
+    r"\b(?:bolsas?\b|ibovespa|b3\b|a[cç][oõ]es\b|d[oó]lar|c[aâ]mbio|juros?\b|selic|copom|banco central|"
+    r"fed\b|federal reserve|infla[cç][aã]o|ipca|pib\b|fiscal|d[ií]vida|or[cç]amento|tesouro|impostos?\b|"
+    r"tribut|renda fixa|cdb|fundos?\b|investi|petr[oó]leo|petrobras|vale\b|bancos?\b|bradesco|ita[uú]|"
+    r"santander|nubank|lucro|balan[cç]o|mercados?\b|economia|econ[oô]mic|cr[eé]dito|poupan|previd|"
+    r"sal[aá]rio|empregos?\b|desemprego|varejo|commodit|criptomoeda|bitcoin|cvm\b|dividendo|"
+    r"dinheiro|pix\b|empresas?\b|ind[uú]stria|exporta|importa[cç])",
     re.I,
 )
 
