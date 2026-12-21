@@ -1,6 +1,6 @@
 {
-  "atualizadoEm": "2026-12-19T16:09-03:00",
-  "humor": "calmo",
+  "atualizadoEm": "2026-12-21T17:09-03:00",
+  "humor": "agitado",
   "indicadores": {
     "selic": {
       "valor": 13.75
@@ -10,50 +10,50 @@
       "mes": "nov/2026"
     },
     "dolar": {
-      "valor": 5.6522,
-      "variacao": -0.22
+      "valor": 5.6556,
+      "variacao": -0.37
     },
     "ibov": {
-      "valor": 165061,
-      "variacao": 0.02
+      "valor": 167701,
+      "variacao": 1.6
     }
   },
   "manchetes": [
     {
-      "titulo": "Governo anuncia acordo para adiar novos impostos da reforma tributária para março",
-      "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/economia/governo-anuncia-acordo-para-adiar-novos-impostos-da-reforma-tributaria-para-marco/",
-      "hora": "2026-12-19T16:07:43-03:00"
-    },
-    {
-      "titulo": "Reforma tributária: governo e estados propõem adiar novo imposto federal sobre consumo e imposto do pecado para março",
+      "titulo": "Novo presidente do conselho do Bradesco prevê 2027 desafiador e diz que Trabuco 'não terá vida fácil' na Fazenda",
       "fonte": "g1",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/19/reforma-tributaria-governo-acolhe-pedido-de-confederacoes-e-vai-propor-que-novo-imposto-federal-sobre-consumo-comece-em-1o-de-marco.ghtml",
-      "hora": "2026-12-19T15:35:06-03:00"
+      "url": "https://g1.globo.com/economia/noticia/2026/12/21/bradesco-gluher-2027-desafiador.ghtml",
+      "hora": "2026-12-21T16:25:02-03:00"
     },
     {
-      "titulo": "Congresso da Colômbia aprova ajuste fiscal, mas corta quase metade da proposta",
+      "titulo": "Novo chairman do Bradesco assume cargo e vê cenário difícil para bancos em 2027",
       "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/mundo/congresso-da-colombia-aprova-lei-fiscal-desidratada-e-insuficiente/",
-      "hora": "2026-12-19T15:29:00-03:00"
+      "url": "https://www.infomoney.com.br/mercados/novo-chairman-do-bradesco-assume-cargo-e-ve-cenario-dificil-para-bancos-em-2027/",
+      "hora": "2026-12-21T15:43:51-03:00"
     },
     {
-      "titulo": "Tesouro lança portal com dados de diversidade em empresas estaduais",
-      "fonte": "Agência Brasil",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/tesouro-lanca-portal-com-dados-de-diversidade-em-empresas-estaduais",
-      "hora": "2026-12-19T08:09:00-03:00"
+      "titulo": "Bolsas da Europa fecham em alta com otimismo sobre IA em semana curta antes do Natal",
+      "fonte": "InfoMoney",
+      "url": "https://www.infomoney.com.br/mercados/bolsas-da-europa-fecham-em-alta-com-otimismo-sobre-ia-em-semana-curta-antes-do-natal/",
+      "hora": "2026-12-21T15:26:27-03:00"
     },
     {
-      "titulo": "BC limita repasses de dinheiro à noite e nos fins de semana",
+      "titulo": "Toffoli homologa acordo que adia reforma tributária em dois meses",
       "fonte": "Agência Brasil",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-limita-repasses-de-dinheiro-noite-e-nos-fins-de-semana",
-      "hora": "2026-12-18T19:46:00-03:00"
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/toffoli-homologa-acordo-que-adia-reforma-tributaria-em-dois-meses",
+      "hora": "2026-12-21T14:46:00-03:00"
     },
     {
-      "titulo": "Dólar cai 0,31% e fecha a semana cotado a R$ 5,65",
+      "titulo": "Toffoli homologa adiamento da reforma tributária para 1º de março de 2027; decisão vai ao plenário do STF",
+      "fonte": "g1",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/21/ministro-dias-toffoli-homologa-adiamento-da-reforma-tributaria.ghtml",
+      "hora": "2026-12-21T14:00:12-03:00"
+    },
+    {
+      "titulo": "Pix bate recorde e supera 331 milhões de transações em um dia",
       "fonte": "Agência Brasil",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-031-e-fecha-semana-cotado-r-565",
-      "hora": "2026-12-18T19:20:00-03:00"
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pix-bate-recorde-e-supera-331-milhoes-de-transacoes-em-um-dia",
+      "hora": "2026-12-21T13:41:00-03:00"
     }
   ]
 }
