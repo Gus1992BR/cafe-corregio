@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-21T19:18-03:00",
+  "atualizadoEm": "2026-12-21T23:34-03:00",
   "humor": "calmo",
   "indicadores": {
     "selic": {
@@ -10,8 +10,8 @@
       "mes": "nov/2026"
     },
     "dolar": {
-      "valor": 5.6416,
-      "variacao": -0.62
+      "valor": 5.6419,
+      "variacao": -0.61
     },
     "ibov": {
       "valor": 167388,
@@ -32,28 +32,28 @@
       "hora": "2026-12-21T18:39:25-03:00"
     },
     {
-      "titulo": "Ibovespa engata 4ª alta seguida, em linha com exterior; dólar vira no final e recua",
-      "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-21122026/",
-      "hora": "2026-12-21T18:26:29-03:00"
-    },
-    {
-      "titulo": "STF julga data de entrada em vigor da reforma tributária; Fux acompanha Toffoli pelo adiamento para 1º de março de 2027",
+      "titulo": "Dino leva julgamento sobre reforma tributária ao plenário físico; adiamento de Toffoli para março de 2027 segue valendo",
       "fonte": "g1",
       "url": "https://g1.globo.com/economia/noticia/2026/12/21/stf-julgamento-adiamento-reforma-administrativa-marco-de-2027.ghtml",
       "hora": "2026-12-21T18:15:20-03:00"
-    },
-    {
-      "titulo": "CVM absolve cinco ex-diretores da Oi em processo sobre irregularidades contábeis",
-      "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/mercados/cvm-absolve-cinco-ex-diretores-da-oi-em-processo-sobre-irregularidades-contabeis/",
-      "hora": "2026-12-21T18:12:56-03:00"
     },
     {
       "titulo": "Petróleo fecha em alta, com mercado dividido entre excesso de oferta e tensões no Oriente Médio",
       "fonte": "g1",
       "url": "https://g1.globo.com/economia/noticia/2026/12/21/petroleo-alta-oriente-medio.ghtml",
       "hora": "2026-12-21T18:04:16-03:00"
+    },
+    {
+      "titulo": "Novo presidente do conselho do Bradesco prevê 2027 desafiador e diz que Trabuco 'não terá vida fácil' na Fazenda",
+      "fonte": "g1",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/21/bradesco-gluher-2027-desafiador.ghtml",
+      "hora": "2026-12-21T16:25:02-03:00"
+    },
+    {
+      "titulo": "Toffoli homologa acordo que adia reforma tributária em dois meses",
+      "fonte": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/toffoli-homologa-acordo-que-adia-reforma-tributaria-em-dois-meses",
+      "hora": "2026-12-21T14:46:00-03:00"
     }
   ]
 }
