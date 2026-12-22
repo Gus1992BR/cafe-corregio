@@ -42,6 +42,8 @@ h1,h2{font-family:'Source Serif 4',serif;font-weight:400;margin:0;letter-spacing
 .group a{color:#fff;font-weight:600}
 @keyframes marquee{from{transform:translate3d(0,0,0)}to{transform:translate3d(calc(-1 * var(--w,100px)),0,0)}}
 @media (prefers-reduced-motion:reduce){.track{animation:none}.ticker .view{overflow-x:auto}}
+/* só no iPad: desce a faixa para fora do desfoque da barra de status; o azul preenche o espaço */
+@supports (-webkit-touch-callout:none){@media (min-width:700px) and (min-height:500px){.ticker{padding-top:28px;min-height:72px}}}
 /* cabeçalho */
 header{background:#fff;border-bottom:1px solid var(--line)}
 header .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;padding-top:12px;padding-bottom:12px}
