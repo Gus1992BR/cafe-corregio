@@ -1,6 +1,6 @@
 {
-  "atualizadoEm": "2026-12-21T23:34-03:00",
-  "humor": "calmo",
+  "atualizadoEm": "2026-12-22T14:54-03:00",
+  "humor": "agitado",
   "indicadores": {
     "selic": {
       "valor": 13.75
@@ -10,50 +10,50 @@
       "mes": "nov/2026"
     },
     "dolar": {
-      "valor": 5.6419,
-      "variacao": -0.61
+      "valor": 5.6705,
+      "variacao": 0.33
     },
     "ibov": {
-      "valor": 167388,
-      "variacao": 1.41
+      "valor": 164796,
+      "variacao": -1.55
     }
   },
   "manchetes": [
     {
-      "titulo": "CSN (CSNA3): ações saltam mais de 10% e lideram alta do Ibovespa nesta segunda-feira",
+      "titulo": "Partnership: regras de saída expõem fragilidade das assessorias de investimentos",
       "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/mercados/csn-csna3-acoes-saltam-mais-de-10-e-lideram-alta-do-ibovespa-nesta-segunda-feira/",
-      "hora": "2026-12-21T18:56:50-03:00"
+      "url": "https://www.infomoney.com.br/advisor/partnership-regras-de-saida-expoem-fragilidade-das-assessorias-de-investimentos/",
+      "hora": "2026-12-22T14:39:58-03:00"
     },
     {
-      "titulo": "Ibovespa: o que explica alta de 1,41% em uma sessão sem grandes catalisadores?",
+      "titulo": "Morgan Stanley lista 10 surpresas que podem movimentar os mercados globais em 2027",
       "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/mercados/ibovespa-o-que-explica-inicio-positivo-da-semana-mais-curta-na-bolsa-brasileira/",
-      "hora": "2026-12-21T18:39:25-03:00"
+      "url": "https://www.infomoney.com.br/mercados/morgan-stanley-lista-10-surpresas-que-podem-movimentar-os-mercados-globais-em-2027/",
+      "hora": "2026-12-22T14:20:00-03:00"
     },
     {
-      "titulo": "Dino leva julgamento sobre reforma tributária ao plenário físico; adiamento de Toffoli para março de 2027 segue valendo",
+      "titulo": "As varejistas mais baratas da Bolsa para 2027, segundo analistas",
+      "fonte": "InfoMoney",
+      "url": "https://www.infomoney.com.br/mercados/as-varejistas-mais-baratas-da-bolsa-para-2027-segundo-analistas/",
+      "hora": "2026-12-22T14:00:00-03:00"
+    },
+    {
+      "titulo": "Depois do tombo nas eleições, ainda há oportunidades no varejo?",
+      "fonte": "InfoMoney",
+      "url": "https://www.infomoney.com.br/mercados/depois-do-tombo-nas-eleicoes-ainda-ha-oportunidades-no-varejo/",
+      "hora": "2026-12-22T14:00:00-03:00"
+    },
+    {
+      "titulo": "Casas Bahia apresenta plano de recuperação judicial para renegociar R$ 17,3 bilhões em dívidas",
       "fonte": "g1",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/21/stf-julgamento-adiamento-reforma-administrativa-marco-de-2027.ghtml",
-      "hora": "2026-12-21T18:15:20-03:00"
+      "url": "https://g1.globo.com/economia/noticia/2026/12/22/casas-bahia-apresenta-plano-de-recuperacao-judicial-para-renegociar-r-173-bilhoes-em-dividas.ghtml",
+      "hora": "2026-12-22T10:06:57-03:00"
     },
     {
-      "titulo": "Petróleo fecha em alta, com mercado dividido entre excesso de oferta e tensões no Oriente Médio",
+      "titulo": "Dólar sobe a R$ 5,67 com adiamento da reforma tributária e inflação no radar; Ibovespa cai mais de 1%",
       "fonte": "g1",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/21/petroleo-alta-oriente-medio.ghtml",
-      "hora": "2026-12-21T18:04:16-03:00"
-    },
-    {
-      "titulo": "Novo presidente do conselho do Bradesco prevê 2027 desafiador e diz que Trabuco 'não terá vida fácil' na Fazenda",
-      "fonte": "g1",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/21/bradesco-gluher-2027-desafiador.ghtml",
-      "hora": "2026-12-21T16:25:02-03:00"
-    },
-    {
-      "titulo": "Toffoli homologa acordo que adia reforma tributária em dois meses",
-      "fonte": "Agência Brasil",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/toffoli-homologa-acordo-que-adia-reforma-tributaria-em-dois-meses",
-      "hora": "2026-12-21T14:46:00-03:00"
+      "url": "https://g1.globo.com/economia/noticia/2026/12/22/dolar-ibovespa.ghtml",
+      "hora": "2026-12-22T09:00:00-03:00"
     }
   ]
 }
