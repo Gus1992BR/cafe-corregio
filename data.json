@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-23T14:48-03:00",
+  "atualizadoEm": "2026-12-23T17:20-03:00",
   "humor": "calmo",
   "indicadores": {
     "selic": {
@@ -10,38 +10,38 @@
       "mes": "nov/2026"
     },
     "dolar": {
-      "valor": 5.6467,
-      "variacao": -0.16
+      "valor": 5.6459,
+      "variacao": -0.18
     },
     "ibov": {
-      "valor": 166920,
-      "variacao": -0.28
+      "valor": 166451,
+      "variacao": -0.56
     }
   },
   "manchetes": [
     {
-      "titulo": "Dívida em alta e economia mais fraca: os desafios da equipe econômica de Lula 4",
+      "titulo": "Tesla entrega primeiro Cybercab a cliente particular em meio a investigação nos EUA",
       "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/politica/divida-em-alta-e-economia-mais-fraca-os-desafios-da-equipe-economica-de-lula-4/",
-      "hora": "2026-12-23T14:37:15-03:00"
+      "url": "https://www.infomoney.com.br/business/tesla-entrega-primeiro-cybercab-a-cliente-particular-em-meio-a-investigacao-nos-eua/",
+      "hora": "2026-12-23T16:36:23-03:00"
     },
     {
-      "titulo": "Estoque de petróleo dos EUA sobe 828 mil de barris na semana, ante projeção de queda",
+      "titulo": "Lula fará balanço de 3º mandato e dará acenos sobre 4º em pronunciamento de Natal",
       "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/mercados/estoque-de-petroleo-dos-eua-sobe-828-mil-de-barris-na-semana-ante-projecao-de-queda/",
-      "hora": "2026-12-23T14:16:48-03:00"
+      "url": "https://www.infomoney.com.br/politica/lula-fara-balanco-de-3o-mandato-e-dara-acenos-sobre-4o-em-pronunciamento-de-natal/",
+      "hora": "2026-12-23T16:30:37-03:00"
     },
     {
-      "titulo": "Ibovespa Hoje Ao Vivo: Bolsa ganha força com atenção à equipe econômica",
+      "titulo": "Ouro fecha em leve alta em sessão de realização de lucros com PCE e dólar no radar",
       "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-23122026/",
-      "hora": "2026-12-23T14:00:00-03:00"
+      "url": "https://www.infomoney.com.br/mercados/ouro-fecha-em-leve-alta-em-sessao-de-realizacao-de-lucros-com-pce-e-dolar-no-radar/",
+      "hora": "2026-12-23T16:26:51-03:00"
     },
     {
-      "titulo": "Construtoras: o setor mais sensível aos juros voltará a brilhar na Bolsa?",
-      "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/mercados/construtoras-o-setor-mais-sensivel-aos-juros-voltara-a-brilhar/",
-      "hora": "2026-12-23T14:00:00-03:00"
+      "titulo": "Trabuco anuncia equipe econômica do Ministério da Fazenda",
+      "fonte": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/trabuco-anuncia-equipe-economica-do-ministerio-da-fazenda",
+      "hora": "2026-12-23T15:22:00-03:00"
     },
     {
       "titulo": "Trabuco anuncia Felipe Salto no Tesouro Nacional; veja as propostas para meta de inflação e ajuste das contas públicas",
