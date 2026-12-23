@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-22T22:07-03:00",
+  "atualizadoEm": "2026-12-23T14:48-03:00",
   "humor": "calmo",
   "indicadores": {
     "selic": {
@@ -10,50 +10,50 @@
       "mes": "nov/2026"
     },
     "dolar": {
-      "valor": 5.6594,
-      "variacao": 0.13
+      "valor": 5.6467,
+      "variacao": -0.16
     },
     "ibov": {
-      "valor": 165945,
-      "variacao": -0.86
+      "valor": 166920,
+      "variacao": -0.28
     }
   },
   "manchetes": [
     {
-      "titulo": "BC comunica exposição de dados de 471 mil chaves Pix",
-      "fonte": "Agência Brasil",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-comunica-exposicao-de-dados-de-471-mil-chaves-pix",
-      "hora": "2026-12-22T19:49:00-03:00"
-    },
-    {
-      "titulo": "Banco Central comunica ocorrência de incidente de segurança na Neon Pagamentos",
+      "titulo": "Dívida em alta e economia mais fraca: os desafios da equipe econômica de Lula 4",
       "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/brasil/banco-central-comunica-ocorrencia-de-incidente-de-seguranca-na-neon-pagamentos/",
-      "hora": "2026-12-22T19:30:57-03:00"
+      "url": "https://www.infomoney.com.br/politica/divida-em-alta-e-economia-mais-fraca-os-desafios-da-equipe-economica-de-lula-4/",
+      "hora": "2026-12-23T14:37:15-03:00"
     },
     {
-      "titulo": "BC comunica vazamento de dados de mais de 471 mil chaves Pix de clientes da Neon Pagamentos",
-      "fonte": "g1",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/22/bc-comunica-vazamento-de-dados-de-mais-de-400-mil-chaves-pix-de-clientes-da-neon-pagamentos.ghtml",
-      "hora": "2026-12-22T18:56:41-03:00"
-    },
-    {
-      "titulo": "Petrobras estende prazo de avaliação de política de preços de combustíveis",
+      "titulo": "Estoque de petróleo dos EUA sobe 828 mil de barris na semana, ante projeção de queda",
       "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/mercados/petrobras-petr4-estende-periodo-para-apuracao-de-politica-de-precos-de-combustiveis/",
-      "hora": "2026-12-22T18:51:04-03:00"
+      "url": "https://www.infomoney.com.br/mercados/estoque-de-petroleo-dos-eua-sobe-828-mil-de-barris-na-semana-ante-projecao-de-queda/",
+      "hora": "2026-12-23T14:16:48-03:00"
     },
     {
-      "titulo": "Félix usa app de mensagens para facilitar envio de dinheiro dos EUA para o Brasil",
-      "fonte": "g1",
-      "url": "https://g1.globo.com/economia/especial-publicitario/felix-pago/noticia/2026/12/22/felix-usa-app-de-mensagens-para-facilitar-envio-de-dinheiro-dos-eua-para-o-brasil.ghtml",
-      "hora": "2026-12-22T17:57:50-03:00"
+      "titulo": "Ibovespa Hoje Ao Vivo: Bolsa ganha força com atenção à equipe econômica",
+      "fonte": "InfoMoney",
+      "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-23122026/",
+      "hora": "2026-12-23T14:00:00-03:00"
     },
     {
-      "titulo": "Itália intensifica cobrança de impostos sobre gigantes de tecnologia e inclui Spotify, TikTok e Google na mira",
+      "titulo": "Construtoras: o setor mais sensível aos juros voltará a brilhar na Bolsa?",
+      "fonte": "InfoMoney",
+      "url": "https://www.infomoney.com.br/mercados/construtoras-o-setor-mais-sensivel-aos-juros-voltara-a-brilhar/",
+      "hora": "2026-12-23T14:00:00-03:00"
+    },
+    {
+      "titulo": "Trabuco anuncia Felipe Salto no Tesouro Nacional; veja as propostas para meta de inflação e ajuste das contas públicas",
       "fonte": "g1",
-      "url": "https://g1.globo.com/tecnologia/noticia/2026/12/22/italia-impostos-bigtechs.ghtml",
-      "hora": "2026-12-22T14:58:54-03:00"
+      "url": "https://g1.globo.com/economia/noticia/2026/12/23/trabuco-anuncia-felipe-salto-no-tesouro-nacional-veja-suas-propostas-para-meta-de-inflacao-e-ajuste-das-contas-publicas.ghtml",
+      "hora": "2026-12-23T13:14:35-03:00"
+    },
+    {
+      "titulo": "Trabuco anuncia nomes da nova equipe econômica do próximo mandato de Lula",
+      "fonte": "g1",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/23/trabuco-anuncia-equipe-economica-do-proximo-mandato-de-lula.ghtml",
+      "hora": "2026-12-23T13:02:43-03:00"
     }
   ]
 }
