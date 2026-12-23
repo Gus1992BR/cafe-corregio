@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-22T17:38-03:00",
+  "atualizadoEm": "2026-12-22T22:07-03:00",
   "humor": "calmo",
   "indicadores": {
     "selic": {
@@ -14,46 +14,46 @@
       "variacao": 0.13
     },
     "ibov": {
-      "valor": 165789,
-      "variacao": -0.96
+      "valor": 165945,
+      "variacao": -0.86
     }
   },
   "manchetes": [
     {
-      "titulo": "Petróleo fecha em alta de 3% com prêmio de risco elevado por tensões no Oriente Médio",
-      "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/mercados/petroleo-abertura-fechamento-ira-eua-22122026/",
-      "hora": "2026-12-22T17:21:34-03:00"
+      "titulo": "BC comunica exposição de dados de 471 mil chaves Pix",
+      "fonte": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-comunica-exposicao-de-dados-de-471-mil-chaves-pix",
+      "hora": "2026-12-22T19:49:00-03:00"
     },
     {
-      "titulo": "Taxas dos DIs recuam de olho em dados de inflação",
+      "titulo": "Banco Central comunica ocorrência de incidente de segurança na Neon Pagamentos",
       "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/mercados/taxas-dos-dis-recuam-de-olho-em-dados-de-inflacao/",
-      "hora": "2026-12-22T17:05:22-03:00"
+      "url": "https://www.infomoney.com.br/brasil/banco-central-comunica-ocorrencia-de-incidente-de-seguranca-na-neon-pagamentos/",
+      "hora": "2026-12-22T19:30:57-03:00"
     },
     {
-      "titulo": "Ações europeias ampliam sequência de alta para quatro pregões com setor automotivo",
-      "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/mercados/acoes-europeias-ampliam-sequencia-de-alta-para-quatro-pregoes-com-setor-automotivo/",
-      "hora": "2026-12-22T16:29:06-03:00"
+      "titulo": "BC comunica vazamento de dados de mais de 471 mil chaves Pix de clientes da Neon Pagamentos",
+      "fonte": "g1",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/22/bc-comunica-vazamento-de-dados-de-mais-de-400-mil-chaves-pix-de-clientes-da-neon-pagamentos.ghtml",
+      "hora": "2026-12-22T18:56:41-03:00"
     },
     {
-      "titulo": "Trabuco convida Samuel Pessôa para Secretaria de Política Econômica, diz jornal",
+      "titulo": "Petrobras estende prazo de avaliação de política de preços de combustíveis",
       "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/politica/trabuco-convida-samuel-pessoa-para-secretaria-de-politica-economica-diz-jornal/",
-      "hora": "2026-12-22T16:09:05-03:00"
+      "url": "https://www.infomoney.com.br/mercados/petrobras-petr4-estende-periodo-para-apuracao-de-politica-de-precos-de-combustiveis/",
+      "hora": "2026-12-22T18:51:04-03:00"
+    },
+    {
+      "titulo": "Félix usa app de mensagens para facilitar envio de dinheiro dos EUA para o Brasil",
+      "fonte": "g1",
+      "url": "https://g1.globo.com/economia/especial-publicitario/felix-pago/noticia/2026/12/22/felix-usa-app-de-mensagens-para-facilitar-envio-de-dinheiro-dos-eua-para-o-brasil.ghtml",
+      "hora": "2026-12-22T17:57:50-03:00"
     },
     {
       "titulo": "Itália intensifica cobrança de impostos sobre gigantes de tecnologia e inclui Spotify, TikTok e Google na mira",
       "fonte": "g1",
       "url": "https://g1.globo.com/tecnologia/noticia/2026/12/22/italia-impostos-bigtechs.ghtml",
       "hora": "2026-12-22T14:58:54-03:00"
-    },
-    {
-      "titulo": "Casas Bahia apresenta plano de recuperação judicial para renegociar R$ 17,3 bilhões em dívidas",
-      "fonte": "g1",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/22/casas-bahia-apresenta-plano-de-recuperacao-judicial-para-renegociar-r-173-bilhoes-em-dividas.ghtml",
-      "hora": "2026-12-22T10:06:57-03:00"
     }
   ]
 }
