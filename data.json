@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-24T14:37-03:00",
+  "atualizadoEm": "2026-12-24T17:24-03:00",
   "humor": "calmo",
   "indicadores": {
     "selic": {
@@ -20,40 +20,40 @@
   },
   "manchetes": [
     {
+      "titulo": "Treasuries: yields ficam mistos com expectativas de aperto monetário pelo Fed em 2027",
+      "fonte": "InfoMoney",
+      "url": "https://www.infomoney.com.br/mercados/treasuries-yields-ficam-mistos-com-expectativas-de-aperto-monetario-pelo-fed-em-2027/",
+      "hora": "2026-12-24T17:00:00-03:00"
+    },
+    {
+      "titulo": "PF diz que Paulo Guedes ampliou atuação em empresa investigada após restrição da CVM",
+      "fonte": "InfoMoney",
+      "url": "https://www.infomoney.com.br/brasil/pf-diz-que-paulo-guedes-ampliou-atuacao-em-empresa-investigada-apos-restricao-da-cvm/",
+      "hora": "2026-12-24T16:20:12-03:00"
+    },
+    {
       "titulo": "Barcos da Previdência fazem mais de 58 mil atendimentos em 2026",
       "fonte": "Agência Brasil",
       "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/barcos-da-previdencia-fazem-mais-de-58-mil-atendimentos-em-2026",
       "hora": "2026-12-24T14:28:00-03:00"
     },
     {
-      "titulo": "VALE3: quanto valeriam R$ 10 mil investidos na Vale em janeiro de 2026?",
-      "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/mercados/vale3-quanto-valeriam-r-10-mil-investidos-na-vale-em-janeiro-de-2026/",
-      "hora": "2026-12-24T14:00:00-03:00"
-    },
-    {
-      "titulo": "Celina Leão: empresa para socorrer BRB será criada por decreto até fim de dezembro",
-      "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/mercados/celina-leao-empresa-para-socorrer-brb-sera-criada-por-decreto-ate-fim-de-dezembro/",
-      "hora": "2026-12-24T13:07:18-03:00"
-    },
-    {
-      "titulo": "Bolsas norte-americanas sobem após extensão da trégua comercial entre EUA e China",
-      "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/mercados/bolsas-norte-americanas-sobem-apos-extensao-da-tregua-comercial-entre-eua-e-china/",
-      "hora": "2026-12-24T13:04:06-03:00"
-    },
-    {
-      "titulo": "PRIO anuncia R$ 1,15 bilhão em dividendos e bancos veem retorno de até 20% em 2027",
-      "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/mercados/prio-anuncia-r-115-bilhao-em-dividendos-e-bancos-veem-retorno-de-ate-20-em-2027/",
-      "hora": "2026-12-24T13:00:00-03:00"
-    },
-    {
       "titulo": "Governo divulga novo calendário de pagamento do Bolsa Família; veja datas",
       "fonte": "g1",
       "url": "https://g1.globo.com/economia/noticia/2026/12/24/governo-divulga-novo-calendario-de-pagamento-do-bolsa-familia-veja-datas.ghtml",
       "hora": "2026-12-24T12:52:38-03:00"
+    },
+    {
+      "titulo": "Decreto que fixa salário mínimo em R$ 1.743 é publicado",
+      "fonte": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/decreto-que-fixa-salario-minimo-em-r-1743-e-publicado",
+      "hora": "2026-12-24T12:06:00-03:00"
+    },
+    {
+      "titulo": "BRB: balanço pendente deve ser publicado em janeiro, diz presidente do banco",
+      "fonte": "g1",
+      "url": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/24/problema-do-brb-esta-resolvido-diz-governadora-do-df.ghtml",
+      "hora": "2026-12-24T11:05:11-03:00"
     }
   ]
 }
