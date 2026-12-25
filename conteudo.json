@@ -175,10 +175,17 @@
       "tipo": "bolso"
     },
     {
+      "data": "2026-12-28",
+      "quando": "28/12 (segunda)",
+      "titulo": "B3 reabre depois do Natal",
+      "texto": "Começam os últimos três pregões de 2026, em geral com pouco volume de negócios.",
+      "tipo": "mercado"
+    },
+    {
       "data": "2026-12-31",
-      "quando": "24, 25 e 31/12",
-      "titulo": "B3 sem pregão no fim do ano",
-      "texto": "A bolsa não funciona na véspera de Natal, no Natal e na véspera de Ano Novo.",
+      "quando": "31/12 e 1/1",
+      "titulo": "B3 sem pregão na virada do ano",
+      "texto": "A bolsa não funciona na véspera de Ano Novo nem no feriado de 1º de janeiro.",
       "tipo": "bolso"
     },
     {

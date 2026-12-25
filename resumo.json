@@ -1,20 +1,20 @@
 {
-  "revisado": true,
-  "atualizadoEm": "2026-12-18",
-  "chamada": "Bolsa parada e dólar em queda na última semana cheia do ano",
-  "titulo": "Bolsa fica no zero a zero na semana e dólar cai 1,6%, a R$ 5,66, com o fiscal ainda no radar",
-  "texto": "Na sexta-feira (18), o Ibovespa subiu 0,02% e fechou aos 165.061 pontos. Na semana, ficou praticamente estável (-0,07%), a terceira semana seguida de queda. Em dezembro, recua 7,45%, mas no ano ainda sobe 2,44%. O dólar caiu 0,31% na sexta e fechou a R$ 5,66, queda de 1,57% na semana, com ajuda da entrada de recursos e dos leilões do Banco Central na quinta-feira. O petróleo subiu 6% na semana e sustentou as ações da Petrobras. Na terça (15), a ata do Copom reforçou a cautela com a Selic em 13,75%. A preocupação com as contas públicas continua: o Tesouro projeta que a dívida pública chegue a até R$ 11,5 trilhões no fim de 2027. Com o volume de negócios mais baixo, típico de fim de ano, os movimentos tendem a ser menores, mas podem ser mais bruscos. É um bom momento para rever a carteira com calma, pensando nos objetivos de 2027.",
-  "neblina": "O mercado segue atento ao quadro fiscal: a comissão do Congresso aprovou o Orçamento de 2027 com R$ 68,7 bilhões em emendas parlamentares, e o plano de financiamento do Tesouro mostra a dívida pública em alta. A inflação esperada segue acima da meta, o que limita cortes de juros. A B3 não abre em 24, 25 e 31 de dezembro, e o Copom volta a se reunir em 26 e 27 de janeiro.",
+  "revisado": false,
+  "atualizadoEm": "2026-12-25",
+  "chamada": "Bolsa sobe e dólar recua com a nova equipe econômica",
+  "titulo": "Bolsa sobe 1,17% na semana do Natal e dólar cai a R$ 5,65, com a nova equipe econômica no radar",
+  "texto": "Na quarta-feira (23), último pregão antes do Natal, o Ibovespa subiu 0,63% e fechou aos 166.987 pontos. Na semana, mais curta por causa do feriado, a bolsa ganhou 1,17% e interrompeu três semanas seguidas de queda. Em dezembro, ainda recua 6,37%, mas no ano sobe 3,64%. O dólar caiu 0,10% na quarta e fechou a R$ 5,65, queda de 0,22% na semana. O principal motivo foi o anúncio da equipe do futuro ministro da Fazenda, Luiz Carlos Trabuco, com nomes como Samuel Pessôa e Felipe Salto, que animou os investidores. Do lado da inflação, a prévia de dezembro (IPCA-15) subiu 0,67% e fechou 2026 em 5,08%, acima do teto da meta, de 4,5%. A Selic segue em 13,75% ao ano, nível mantido pelo Copom na última reunião de 2026. A B3 ficou fechada na quinta e na sexta e volta a funcionar na segunda-feira (28). O fim do ano é uma boa hora para olhar a carteira com calma e conferir se ela continua de acordo com os seus planos para 2027.",
+  "neblina": "A inflação fechou o ano acima do teto da meta, o que dificulta cortes de juros no curto prazo. O mercado também espera os primeiros sinais da nova equipe econômica sobre as contas públicas. A B3 não abre em 31 de dezembro e 1º de janeiro, e o Copom volta a se reunir em 26 e 27 de janeiro.",
   "cartoes": [
     {
       "rotulo": "IBOVESPA",
-      "valor": "165.061",
-      "nota": "-0,07% na semana"
+      "valor": "166.987",
+      "nota": "+1,17% na semana"
     },
     {
       "rotulo": "DÓLAR",
-      "valor": "R$ 5,66",
-      "nota": "-1,57% na semana"
+      "valor": "R$ 5,65",
+      "nota": "-0,22% na semana"
     },
     {
       "rotulo": "SELIC",
