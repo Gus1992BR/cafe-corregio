@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-24T17:24-03:00",
+  "atualizadoEm": "2026-12-24T22:07-03:00",
   "humor": "calmo",
   "indicadores": {
     "selic": {
@@ -10,8 +10,8 @@
       "mes": "nov/2026"
     },
     "dolar": {
-      "valor": 5.6474,
-      "variacao": -0.03
+      "valor": 5.642,
+      "variacao": -0.12
     },
     "ibov": {
       "valor": 166987,
@@ -20,16 +20,22 @@
   },
   "manchetes": [
     {
+      "titulo": "Trump assina memorando para impedir a transferência de empregos qualificados",
+      "fonte": "InfoMoney",
+      "url": "https://www.infomoney.com.br/mundo/trump-assina-memorando-para-impedir-a-transferencia-de-empregos-qualificados/",
+      "hora": "2026-12-24T18:30:00-03:00"
+    },
+    {
+      "titulo": "Governo divulga datas de pagamento do Bolsa Família 2027; confira",
+      "fonte": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-divulga-datas-de-pagamento-do-bolsa-familia-2027-veja-datas",
+      "hora": "2026-12-24T17:38:00-03:00"
+    },
+    {
       "titulo": "Treasuries: yields ficam mistos com expectativas de aperto monetário pelo Fed em 2027",
       "fonte": "InfoMoney",
       "url": "https://www.infomoney.com.br/mercados/treasuries-yields-ficam-mistos-com-expectativas-de-aperto-monetario-pelo-fed-em-2027/",
       "hora": "2026-12-24T17:00:00-03:00"
-    },
-    {
-      "titulo": "PF diz que Paulo Guedes ampliou atuação em empresa investigada após restrição da CVM",
-      "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/brasil/pf-diz-que-paulo-guedes-ampliou-atuacao-em-empresa-investigada-apos-restricao-da-cvm/",
-      "hora": "2026-12-24T16:20:12-03:00"
     },
     {
       "titulo": "Barcos da Previdência fazem mais de 58 mil atendimentos em 2026",
@@ -48,12 +54,6 @@
       "fonte": "Agência Brasil",
       "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/decreto-que-fixa-salario-minimo-em-r-1743-e-publicado",
       "hora": "2026-12-24T12:06:00-03:00"
-    },
-    {
-      "titulo": "BRB: balanço pendente deve ser publicado em janeiro, diz presidente do banco",
-      "fonte": "g1",
-      "url": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/24/problema-do-brb-esta-resolvido-diz-governadora-do-df.ghtml",
-      "hora": "2026-12-24T11:05:11-03:00"
     }
   ]
 }
