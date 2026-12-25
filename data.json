@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-24T22:07-03:00",
+  "atualizadoEm": "2026-12-25T14:35-03:00",
   "humor": "calmo",
   "indicadores": {
     "selic": {
@@ -10,8 +10,8 @@
       "mes": "nov/2026"
     },
     "dolar": {
-      "valor": 5.642,
-      "variacao": -0.12
+      "valor": 5.6474,
+      "variacao": 0.0
     },
     "ibov": {
       "valor": 166987,
@@ -20,22 +20,28 @@
   },
   "manchetes": [
     {
-      "titulo": "Trump assina memorando para impedir a transferência de empregos qualificados",
+      "titulo": "BBAS3: quanto renderam R$ 10 mil investidos no Banco do Brasil em janeiro de 2026?",
       "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/mundo/trump-assina-memorando-para-impedir-a-transferencia-de-empregos-qualificados/",
-      "hora": "2026-12-24T18:30:00-03:00"
+      "url": "https://www.infomoney.com.br/mercados/bbas3-quanto-renderam-r-10-mil-investidos-no-banco-do-brasil-em-janeiro-de-2026/",
+      "hora": "2026-12-25T14:00:00-03:00"
+    },
+    {
+      "titulo": "Das finanças à tecnologia: Trump quer conter a transferência de empregos ao exterior",
+      "fonte": "InfoMoney",
+      "url": "https://www.infomoney.com.br/mundo/trump-empregos-qualificados-terceirizacao-exterior-empresas/",
+      "hora": "2026-12-25T13:11:00-03:00"
+    },
+    {
+      "titulo": "Bolsa Família 2027 muda calendário para pagamento em quatro dias úteis, entenda",
+      "fonte": "g1",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/25/bolsa-familia-2027-muda-calendario-para-pagamento-em-quatro-dias-uteis-entenda.ghtml",
+      "hora": "2026-12-25T00:00:00-03:00"
     },
     {
       "titulo": "Governo divulga datas de pagamento do Bolsa Família 2027; confira",
       "fonte": "Agência Brasil",
       "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-divulga-datas-de-pagamento-do-bolsa-familia-2027-veja-datas",
       "hora": "2026-12-24T17:38:00-03:00"
-    },
-    {
-      "titulo": "Treasuries: yields ficam mistos com expectativas de aperto monetário pelo Fed em 2027",
-      "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/mercados/treasuries-yields-ficam-mistos-com-expectativas-de-aperto-monetario-pelo-fed-em-2027/",
-      "hora": "2026-12-24T17:00:00-03:00"
     },
     {
       "titulo": "Barcos da Previdência fazem mais de 58 mil atendimentos em 2026",
@@ -48,12 +54,6 @@
       "fonte": "g1",
       "url": "https://g1.globo.com/economia/noticia/2026/12/24/governo-divulga-novo-calendario-de-pagamento-do-bolsa-familia-veja-datas.ghtml",
       "hora": "2026-12-24T12:52:38-03:00"
-    },
-    {
-      "titulo": "Decreto que fixa salário mínimo em R$ 1.743 é publicado",
-      "fonte": "Agência Brasil",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/decreto-que-fixa-salario-minimo-em-r-1743-e-publicado",
-      "hora": "2026-12-24T12:06:00-03:00"
     }
   ]
 }
