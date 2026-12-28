@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-25T21:58-03:00",
+  "atualizadoEm": "2026-12-28T18:25-03:00",
   "humor": "calmo",
   "indicadores": {
     "selic": {
@@ -10,50 +10,50 @@
       "mes": "nov/2026"
     },
     "dolar": {
-      "valor": 5.6436,
-      "variacao": -0.07
+      "valor": 5.679,
+      "variacao": 0.56
     },
     "ibov": {
-      "valor": 166987,
-      "variacao": 0.63
+      "valor": 166997,
+      "variacao": 0.01
     }
   },
   "manchetes": [
     {
-      "titulo": "Perdão de dívidas do MEI: entenda quais débitos serão zerados em 2027",
+      "titulo": "Banco Central amplia proteção ao consumidor em empréstimos pelo Pix",
       "fonte": "Agência Brasil",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/perdao-de-dividas-do-mei-entenda-quais-debitos-serao-zerados-em-2027",
-      "hora": "2026-12-25T17:05:00-03:00"
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/banco-central-amplia-protecao-ao-consumidor-em-emprestimos-pelo-pix",
+      "hora": "2026-12-28T18:08:00-03:00"
     },
     {
-      "titulo": "Coreia do Sul investiga uso de IA em ataque que expôs dados de 860 mil viajantes",
+      "titulo": "Do roubo de US$ 6,3 bi na Binance a bancos: as empresas atacadas por hackers em 2026",
       "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/mundo/coreia-do-sul-ataque-cibernetico-ia-vazamento-dados-viajantes/",
-      "hora": "2026-12-25T16:47:23-03:00"
+      "url": "https://www.infomoney.com.br/business/do-roubo-de-us-63-bi-na-binance-a-bancos-as-empresas-atacadas-por-hackers-em-2026/",
+      "hora": "2026-12-28T17:53:53-03:00"
     },
     {
-      "titulo": "Bolsa Família 2027 muda calendário para pagamento em quatro dias úteis, entenda",
+      "titulo": "Dólar hoje fecha em alta ante real, a R$ 5,68, após EUA atacarem Cuba",
+      "fonte": "InfoMoney",
+      "url": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-23122026-2/",
+      "hora": "2026-12-28T17:32:56-03:00"
+    },
+    {
+      "titulo": "Filipinas prorrogam proibição de importação de carne suína, mas permitem isenções limitadas",
       "fonte": "g1",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/25/bolsa-familia-2027-muda-calendario-para-pagamento-em-quatro-dias-uteis-entenda.ghtml",
-      "hora": "2026-12-25T00:00:00-03:00"
+      "url": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/28/filipinas-prorrogam-proibicao-de-importacao-de-carne-suina-mas-permitem-isencoes-limitadas.ghtml",
+      "hora": "2026-12-28T16:50:18-03:00"
     },
     {
-      "titulo": "Governo divulga datas de pagamento do Bolsa Família 2027; confira",
+      "titulo": "Mercado eleva previsão de inflação e reduz a de crescimento econômico",
       "fonte": "Agência Brasil",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-divulga-datas-de-pagamento-do-bolsa-familia-2027-veja-datas",
-      "hora": "2026-12-24T17:38:00-03:00"
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-eleva-previsao-de-inflacao-e-reduz-de-crescimento-economico",
+      "hora": "2026-12-28T15:13:00-03:00"
     },
     {
-      "titulo": "Barcos da Previdência fazem mais de 58 mil atendimentos em 2026",
+      "titulo": "Destaque de CBS aumenta mesmo com adiamento de reforma tributária",
       "fonte": "Agência Brasil",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/barcos-da-previdencia-fazem-mais-de-58-mil-atendimentos-em-2026",
-      "hora": "2026-12-24T14:28:00-03:00"
-    },
-    {
-      "titulo": "Governo divulga novo calendário de pagamento do Bolsa Família; veja datas",
-      "fonte": "g1",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/24/governo-divulga-novo-calendario-de-pagamento-do-bolsa-familia-veja-datas.ghtml",
-      "hora": "2026-12-24T12:52:38-03:00"
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/destaque-de-cbs-aumenta-mesmo-com-adiamento-de-reforma-tributaria",
+      "hora": "2026-12-28T12:27:00-03:00"
     }
   ]
 }
