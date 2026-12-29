@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-29T15:41-03:00",
+  "atualizadoEm": "2026-12-29T18:40-03:00",
   "humor": "calmo",
   "indicadores": {
     "selic": {
@@ -10,50 +10,50 @@
       "mes": "nov/2026"
     },
     "dolar": {
-      "valor": 5.681,
-      "variacao": -0.02
+      "valor": 5.6733,
+      "variacao": -0.16
     },
     "ibov": {
-      "valor": 168200,
-      "variacao": 0.72
+      "valor": 168225,
+      "variacao": 0.74
     }
   },
   "manchetes": [
     {
-      "titulo": "MPF vê riscos em PL que pune bancos por discriminar políticos",
+      "titulo": "Ibovespa fecha em alta com apoio de Petrobras, mas volume reduzido",
       "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/brasil/mpf-ve-riscos-em-pl-que-pune-bancos-por-discriminar-politicos/",
-      "hora": "2026-12-29T15:19:46-03:00"
+      "url": "https://www.infomoney.com.br/mercados/ibovespa-fecha-em-alta-com-apoio-de-petrobras-mas-volume-reduzido/",
+      "hora": "2026-12-29T18:35:56-03:00"
     },
     {
-      "titulo": "Ações do Banco do Brasil sobem com expectativa de mudança no comando",
-      "fonte": "g1",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/29/acoes-do-banco-do-brasil-sobem-com-expectativa-de-mudanca-no-comando.ghtml",
-      "hora": "2026-12-29T13:27:34-03:00"
+      "titulo": "Para IBGE, proximidade de mínimas históricas deve desacelerar queda do desemprego",
+      "fonte": "InfoMoney",
+      "url": "https://www.infomoney.com.br/economia/para-ibge-proximidade-de-minimas-historicas-deve-desacelerar-queda-do-desemprego/",
+      "hora": "2026-12-29T17:57:21-03:00"
     },
     {
-      "titulo": "Ações do Magazine Luiza despencam mais de 11% após empresa negar negociações com gigante chinesa",
-      "fonte": "g1",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/29/acoes-do-magazine-luiza-despencam-mais-de-10percent-apos-empresa-negar-negociacoes-com-gigante-chinesa.ghtml",
-      "hora": "2026-12-29T12:09:01-03:00"
+      "titulo": "Criptomoedas: bitcoin recua em meio à tensão entre EUA e Cuba e a saídas de ETFs",
+      "fonte": "InfoMoney",
+      "url": "https://www.infomoney.com.br/mercados/criptomoedas-bitcoin-recua-em-meio-a-tensao-entre-eua-e-cuba-e-a-saidas-de-etfs/",
+      "hora": "2026-12-29T17:53:34-03:00"
     },
     {
-      "titulo": "Banco Central vai exigir autorização prévia para oferecer empréstimo no PIX",
-      "fonte": "g1",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/29/banco-central-vai-exigir-autorizacao-previa-para-oferecer-emprestimo-no-pix.ghtml",
-      "hora": "2026-12-29T11:55:53-03:00"
-    },
-    {
-      "titulo": "Desemprego cai para 5%, menor taxa desde 2012",
+      "titulo": "Subsídios aos combustíveis impediram superávit em 2026, diz Tesouro",
       "fonte": "Agência Brasil",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/desemprego-cai-para-5-menor-taxa-desde-2012",
-      "hora": "2026-12-29T10:17:00-03:00"
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/subsidios-aos-combustiveis-impediram-superavit-em-2026-diz-tesouro",
+      "hora": "2026-12-29T17:33:00-03:00"
     },
     {
-      "titulo": "Desemprego fica em 5% no trimestre até novembro, menor taxa da série, e ocupação bate recorde",
+      "titulo": "Banco do Brasil confirma indicação de Rossano Maranhão à presidência",
+      "fonte": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/banco-do-brasil-confirma-indicacao-de-rossano-maranhao-presidencia",
+      "hora": "2026-12-29T16:56:00-03:00"
+    },
+    {
+      "titulo": "Banco do Brasil confirma que recebeu indicação de Rossano Maranhão para presidência do banco",
       "fonte": "g1",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/29/desemprego-pnad-novembro.ghtml",
-      "hora": "2026-12-29T09:00:23-03:00"
+      "url": "https://g1.globo.com/politica/noticia/2026/12/29/banco-do-brasil-confirma-que-recebeu-indicacao-de-rossano-maranhao-para-presidencia-do-banco.ghtml",
+      "hora": "2026-12-29T16:12:20-03:00"
     }
   ]
 }
