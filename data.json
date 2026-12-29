@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-29T00:30-03:00",
+  "atualizadoEm": "2026-12-29T15:41-03:00",
   "humor": "calmo",
   "indicadores": {
     "selic": {
@@ -10,50 +10,50 @@
       "mes": "nov/2026"
     },
     "dolar": {
-      "valor": 5.678,
-      "variacao": 0.54
+      "valor": 5.681,
+      "variacao": -0.02
     },
     "ibov": {
-      "valor": 166997,
-      "variacao": 0.01
+      "valor": 168200,
+      "variacao": 0.72
     }
   },
   "manchetes": [
     {
-      "titulo": "Brasil, Canadá e México pedem que EUA evitem novas ações militares em Cuba",
+      "titulo": "MPF vê riscos em PL que pune bancos por discriminar políticos",
       "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/mundo/brasil-canada-e-mexico-pedem-que-eua-evitem-novas-acoes-militares-em-cuba/",
-      "hora": "2026-12-28T23:03:02-03:00"
+      "url": "https://www.infomoney.com.br/brasil/mpf-ve-riscos-em-pl-que-pune-bancos-por-discriminar-politicos/",
+      "hora": "2026-12-29T15:19:46-03:00"
     },
     {
-      "titulo": "Governo propõe avaliação de R$ 547 bilhões em benefícios tributários",
-      "fonte": "Agência Brasil",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-propoe-avaliacao-de-r-547-bilhoes-em-beneficios-tributarios",
-      "hora": "2026-12-28T19:58:00-03:00"
-    },
-    {
-      "titulo": "Banco Central amplia proteção ao consumidor em empréstimos pelo Pix",
-      "fonte": "Agência Brasil",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/banco-central-amplia-protecao-ao-consumidor-em-emprestimos-pelo-pix",
-      "hora": "2026-12-28T18:08:00-03:00"
-    },
-    {
-      "titulo": "Filipinas prorrogam proibição de importação de carne suína, mas permitem isenções limitadas",
+      "titulo": "Ações do Banco do Brasil sobem com expectativa de mudança no comando",
       "fonte": "g1",
-      "url": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/28/filipinas-prorrogam-proibicao-de-importacao-de-carne-suina-mas-permitem-isencoes-limitadas.ghtml",
-      "hora": "2026-12-28T16:50:18-03:00"
+      "url": "https://g1.globo.com/economia/noticia/2026/12/29/acoes-do-banco-do-brasil-sobem-com-expectativa-de-mudanca-no-comando.ghtml",
+      "hora": "2026-12-29T13:27:34-03:00"
     },
     {
-      "titulo": "Mercado eleva previsão de inflação e reduz a de crescimento econômico",
-      "fonte": "Agência Brasil",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-eleva-previsao-de-inflacao-e-reduz-de-crescimento-economico",
-      "hora": "2026-12-28T15:13:00-03:00"
+      "titulo": "Ações do Magazine Luiza despencam mais de 11% após empresa negar negociações com gigante chinesa",
+      "fonte": "g1",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/29/acoes-do-magazine-luiza-despencam-mais-de-10percent-apos-empresa-negar-negociacoes-com-gigante-chinesa.ghtml",
+      "hora": "2026-12-29T12:09:01-03:00"
     },
     {
-      "titulo": "Destaque de CBS aumenta mesmo com adiamento de reforma tributária",
+      "titulo": "Banco Central vai exigir autorização prévia para oferecer empréstimo no PIX",
+      "fonte": "g1",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/29/banco-central-vai-exigir-autorizacao-previa-para-oferecer-emprestimo-no-pix.ghtml",
+      "hora": "2026-12-29T11:55:53-03:00"
+    },
+    {
+      "titulo": "Desemprego cai para 5%, menor taxa desde 2012",
       "fonte": "Agência Brasil",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/destaque-de-cbs-aumenta-mesmo-com-adiamento-de-reforma-tributaria",
-      "hora": "2026-12-28T12:27:00-03:00"
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/desemprego-cai-para-5-menor-taxa-desde-2012",
+      "hora": "2026-12-29T10:17:00-03:00"
+    },
+    {
+      "titulo": "Desemprego fica em 5% no trimestre até novembro, menor taxa da série, e ocupação bate recorde",
+      "fonte": "g1",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/29/desemprego-pnad-novembro.ghtml",
+      "hora": "2026-12-29T09:00:23-03:00"
     }
   ]
 }
