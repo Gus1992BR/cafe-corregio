@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-28T18:25-03:00",
+  "atualizadoEm": "2026-12-28T21:00-03:00",
   "humor": "calmo",
   "indicadores": {
     "selic": {
@@ -10,8 +10,8 @@
       "mes": "nov/2026"
     },
     "dolar": {
-      "valor": 5.679,
-      "variacao": 0.56
+      "valor": 5.672,
+      "variacao": 0.44
     },
     "ibov": {
       "valor": 166997,
@@ -20,40 +20,40 @@
   },
   "manchetes": [
     {
+      "titulo": "Lula diz que ações militares dos EUA contra Cuba são “inaceitáveis” e afrontam paz",
+      "fonte": "InfoMoney",
+      "url": "https://www.infomoney.com.br/mundo/lula-diz-que-acoes-militares-dos-eua-contra-cuba-sao-inaceitaveis-e-afrontam-paz/",
+      "hora": "2026-12-28T20:23:17-03:00"
+    },
+    {
+      "titulo": "Governo propõe avaliação de R$ 547 bilhões em benefícios tributários",
+      "fonte": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-propoe-avaliacao-de-r-547-bilhoes-em-beneficios-tributarios",
+      "hora": "2026-12-28T19:58:00-03:00"
+    },
+    {
+      "titulo": "Preços do petróleo fecham em baixa, ignorando ataque dos EUA a Cuba",
+      "fonte": "InfoMoney",
+      "url": "https://www.infomoney.com.br/mercados/precos-do-petroleo-fecham-em-baixa-ignorando-ataque-dos-eua-a-cuba/",
+      "hora": "2026-12-28T19:13:01-03:00"
+    },
+    {
+      "titulo": "Petrobras serve de contrapeso positivo e Ibovespa fecha sessão estável",
+      "fonte": "InfoMoney",
+      "url": "https://www.infomoney.com.br/mercados/ibovespa-recua-nos-primeiros-negocios-com-aumento-de-tensao-geopolitica/",
+      "hora": "2026-12-28T18:37:00-03:00"
+    },
+    {
       "titulo": "Banco Central amplia proteção ao consumidor em empréstimos pelo Pix",
       "fonte": "Agência Brasil",
       "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/banco-central-amplia-protecao-ao-consumidor-em-emprestimos-pelo-pix",
       "hora": "2026-12-28T18:08:00-03:00"
     },
     {
-      "titulo": "Do roubo de US$ 6,3 bi na Binance a bancos: as empresas atacadas por hackers em 2026",
-      "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/business/do-roubo-de-us-63-bi-na-binance-a-bancos-as-empresas-atacadas-por-hackers-em-2026/",
-      "hora": "2026-12-28T17:53:53-03:00"
-    },
-    {
-      "titulo": "Dólar hoje fecha em alta ante real, a R$ 5,68, após EUA atacarem Cuba",
-      "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-23122026-2/",
-      "hora": "2026-12-28T17:32:56-03:00"
-    },
-    {
       "titulo": "Filipinas prorrogam proibição de importação de carne suína, mas permitem isenções limitadas",
       "fonte": "g1",
       "url": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/28/filipinas-prorrogam-proibicao-de-importacao-de-carne-suina-mas-permitem-isencoes-limitadas.ghtml",
       "hora": "2026-12-28T16:50:18-03:00"
-    },
-    {
-      "titulo": "Mercado eleva previsão de inflação e reduz a de crescimento econômico",
-      "fonte": "Agência Brasil",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-eleva-previsao-de-inflacao-e-reduz-de-crescimento-economico",
-      "hora": "2026-12-28T15:13:00-03:00"
-    },
-    {
-      "titulo": "Destaque de CBS aumenta mesmo com adiamento de reforma tributária",
-      "fonte": "Agência Brasil",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/destaque-de-cbs-aumenta-mesmo-com-adiamento-de-reforma-tributaria",
-      "hora": "2026-12-28T12:27:00-03:00"
     }
   ]
 }
