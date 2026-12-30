@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-29T18:40-03:00",
+  "atualizadoEm": "2026-12-29T22:47-03:00",
   "humor": "calmo",
   "indicadores": {
     "selic": {
@@ -10,8 +10,8 @@
       "mes": "nov/2026"
     },
     "dolar": {
-      "valor": 5.6733,
-      "variacao": -0.16
+      "valor": 5.6739,
+      "variacao": -0.15
     },
     "ibov": {
       "valor": 168225,
@@ -19,24 +19,6 @@
     }
   },
   "manchetes": [
-    {
-      "titulo": "Ibovespa fecha em alta com apoio de Petrobras, mas volume reduzido",
-      "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/mercados/ibovespa-fecha-em-alta-com-apoio-de-petrobras-mas-volume-reduzido/",
-      "hora": "2026-12-29T18:35:56-03:00"
-    },
-    {
-      "titulo": "Para IBGE, proximidade de mínimas históricas deve desacelerar queda do desemprego",
-      "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/economia/para-ibge-proximidade-de-minimas-historicas-deve-desacelerar-queda-do-desemprego/",
-      "hora": "2026-12-29T17:57:21-03:00"
-    },
-    {
-      "titulo": "Criptomoedas: bitcoin recua em meio à tensão entre EUA e Cuba e a saídas de ETFs",
-      "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/mercados/criptomoedas-bitcoin-recua-em-meio-a-tensao-entre-eua-e-cuba-e-a-saidas-de-etfs/",
-      "hora": "2026-12-29T17:53:34-03:00"
-    },
     {
       "titulo": "Subsídios aos combustíveis impediram superávit em 2026, diz Tesouro",
       "fonte": "Agência Brasil",
@@ -54,6 +36,24 @@
       "fonte": "g1",
       "url": "https://g1.globo.com/politica/noticia/2026/12/29/banco-do-brasil-confirma-que-recebeu-indicacao-de-rossano-maranhao-para-presidencia-do-banco.ghtml",
       "hora": "2026-12-29T16:12:20-03:00"
+    },
+    {
+      "titulo": "Ações do Banco do Brasil sobem 2,54% com confirmação de mudança no comando",
+      "fonte": "g1",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/29/acoes-do-banco-do-brasil-sobem-com-expectativa-de-mudanca-no-comando.ghtml",
+      "hora": "2026-12-29T13:27:34-03:00"
+    },
+    {
+      "titulo": "Ações do Magazine Luiza tombam quase 20% após empresa negar negociações com gigante chinesa",
+      "fonte": "g1",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/29/acoes-do-magazine-luiza-despencam-mais-de-10percent-apos-empresa-negar-negociacoes-com-gigante-chinesa.ghtml",
+      "hora": "2026-12-29T12:09:01-03:00"
+    },
+    {
+      "titulo": "Banco Central vai exigir autorização prévia para oferecer empréstimo no PIX",
+      "fonte": "g1",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/29/banco-central-vai-exigir-autorizacao-previa-para-oferecer-emprestimo-no-pix.ghtml",
+      "hora": "2026-12-29T11:55:53-03:00"
     }
   ]
 }
