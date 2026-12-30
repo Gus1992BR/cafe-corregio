@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-29T22:47-03:00",
+  "atualizadoEm": "2026-12-30T15:21-03:00",
   "humor": "calmo",
   "indicadores": {
     "selic": {
@@ -10,50 +10,50 @@
       "mes": "nov/2026"
     },
     "dolar": {
-      "valor": 5.6739,
-      "variacao": -0.15
+      "valor": 5.7324,
+      "variacao": 0.9
     },
     "ibov": {
-      "valor": 168225,
-      "variacao": 0.74
+      "valor": 168144,
+      "variacao": -0.05
     }
   },
   "manchetes": [
     {
-      "titulo": "Subsídios aos combustíveis impediram superávit em 2026, diz Tesouro",
+      "titulo": "Cielo adia de novo pagamento de R$ 3,4 bi em dividendos, agora para 2027",
+      "fonte": "InfoMoney",
+      "url": "https://www.infomoney.com.br/mercados/cielo-adia-de-novo-pagamento-de-r-34-bi-em-dividendos-agora-para-2027/",
+      "hora": "2026-12-30T15:15:55-03:00"
+    },
+    {
+      "titulo": "GPA fecha acordo e terá desconto de 75,9% em dívida tributária de R$ 10,3 bi",
+      "fonte": "InfoMoney",
+      "url": "https://www.infomoney.com.br/mercados/gpa-fecha-acordo-e-tera-desconto-de-759-em-divida-tributaria-de-r-103-bi/",
+      "hora": "2026-12-30T15:09:31-03:00"
+    },
+    {
+      "titulo": "Bolsas europeias fecham em alta modesta com tecnologia e petróleo em queda",
+      "fonte": "InfoMoney",
+      "url": "https://www.infomoney.com.br/mercados/bolsas-europeias-fecham-em-alta-modesta-com-tecnologia-e-petroleo-em-queda/",
+      "hora": "2026-12-30T15:05:11-03:00"
+    },
+    {
+      "titulo": "Marinho: cenário externo e tarifaço dos EUA afetaram emprego no Brasil",
+      "fonte": "InfoMoney",
+      "url": "https://www.infomoney.com.br/politica/marinho-cenario-externo-e-tarifaco-dos-eua-afetaram-emprego-no-brasil/",
+      "hora": "2026-12-30T14:59:02-03:00"
+    },
+    {
+      "titulo": "Lei garante Bolsa Família a trabalhador rural contratado por safra",
       "fonte": "Agência Brasil",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/subsidios-aos-combustiveis-impediram-superavit-em-2026-diz-tesouro",
-      "hora": "2026-12-29T17:33:00-03:00"
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/lei-garante-bolsa-familia-trabalhador-rural-contratado-por-safra",
+      "hora": "2026-12-30T12:54:00-03:00"
     },
     {
-      "titulo": "Banco do Brasil confirma indicação de Rossano Maranhão à presidência",
+      "titulo": "Brasil perde 12 mil empregos em novembro; saldo do ano é positivo",
       "fonte": "Agência Brasil",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/banco-do-brasil-confirma-indicacao-de-rossano-maranhao-presidencia",
-      "hora": "2026-12-29T16:56:00-03:00"
-    },
-    {
-      "titulo": "Banco do Brasil confirma que recebeu indicação de Rossano Maranhão para presidência do banco",
-      "fonte": "g1",
-      "url": "https://g1.globo.com/politica/noticia/2026/12/29/banco-do-brasil-confirma-que-recebeu-indicacao-de-rossano-maranhao-para-presidencia-do-banco.ghtml",
-      "hora": "2026-12-29T16:12:20-03:00"
-    },
-    {
-      "titulo": "Ações do Banco do Brasil sobem 2,54% com confirmação de mudança no comando",
-      "fonte": "g1",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/29/acoes-do-banco-do-brasil-sobem-com-expectativa-de-mudanca-no-comando.ghtml",
-      "hora": "2026-12-29T13:27:34-03:00"
-    },
-    {
-      "titulo": "Ações do Magazine Luiza tombam quase 20% após empresa negar negociações com gigante chinesa",
-      "fonte": "g1",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/29/acoes-do-magazine-luiza-despencam-mais-de-10percent-apos-empresa-negar-negociacoes-com-gigante-chinesa.ghtml",
-      "hora": "2026-12-29T12:09:01-03:00"
-    },
-    {
-      "titulo": "Banco Central vai exigir autorização prévia para oferecer empréstimo no PIX",
-      "fonte": "g1",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/29/banco-central-vai-exigir-autorizacao-previa-para-oferecer-emprestimo-no-pix.ghtml",
-      "hora": "2026-12-29T11:55:53-03:00"
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-perde-12-mil-empregos-em-novembro-saldo-do-ano-e-positivo",
+      "hora": "2026-12-30T12:08:00-03:00"
     }
   ]
 }
