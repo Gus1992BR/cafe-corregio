@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-31T22:48-03:00",
+  "atualizadoEm": "2027-01-01T15:48-03:00",
   "humor": "calmo",
   "indicadores": {
     "selic": {
@@ -10,8 +10,8 @@
       "mes": "nov/2026"
     },
     "dolar": {
-      "valor": 5.7164,
-      "variacao": 0.01
+      "valor": 5.6768,
+      "variacao": 0.0
     },
     "ibov": {
       "valor": 168104,
@@ -20,40 +20,40 @@
   },
   "manchetes": [
     {
-      "titulo": "Tragédia em Búzios: veja as 3 frentes de investigação da morte de goleiro do Santos",
+      "titulo": "Cartões de crédito terão novas regras a partir de janeiro",
       "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/brasil/tragedia-em-buzios-veja-as-3-frentes-de-investigacao-da-morte-de-goleiro-do-santos/",
-      "hora": "2026-12-31T21:21:00-03:00"
+      "url": "https://www.infomoney.com.br/minhas-financas/cartoes-de-credito-terao-novas-regras-a-partir-de-janeiro/",
+      "hora": "2027-01-01T15:00:00-03:00"
     },
     {
-      "titulo": "Governo de São Paulo sanciona orçamento de R$ 411,2 bilhões para 2027",
+      "titulo": "Salário-paternidade pode ser pedido a partir desta sexta; entenda",
       "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/politica/governo-de-sao-paulo-sanciona-orcamento-de-r-4112-bilhoes-para-2027/",
-      "hora": "2026-12-31T18:08:00-03:00"
+      "url": "https://www.infomoney.com.br/minhas-financas/salario-paternidade-pode-ser-pedido-a-partir-desta-sexta-entenda/",
+      "hora": "2027-01-01T15:00:00-03:00"
     },
     {
-      "titulo": "Após ano difícil, bitcoin pode seguir em baixa em 2027, dizem analistas",
-      "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/mercados/apos-ano-dificil-bitcoin-pode-seguir-em-baixa-em-2027-dizem-analistas/",
-      "hora": "2026-12-31T17:17:00-03:00"
-    },
-    {
-      "titulo": "Dívidas do MEI serão perdoadas automaticamente a partir desta sexta",
+      "titulo": "Salário mínimo de R$ 1.743 passa a valer nesta sexta",
       "fonte": "Agência Brasil",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dividas-do-mei-serao-perdoadas-automaticamente-partir-desta-sexta",
-      "hora": "2026-12-31T14:06:00-03:00"
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2027-01/salario-minimo-de-r-1743-passa-valer-nesta-sexta",
+      "hora": "2027-01-01T11:17:00-03:00"
     },
     {
-      "titulo": "CMN reduz juros para parte de famílias do Minha Casa, Minha Vida",
+      "titulo": "Pacote fiscal: veja mudanças que começam a valer nesta sexta-feira",
       "fonte": "Agência Brasil",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/cmn-reduz-juros-para-parte-de-familias-do-minha-casa-minha-vida",
-      "hora": "2026-12-31T11:22:00-03:00"
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pacote-fiscal-veja-mudancas-que-comecam-valer-nesta-sexta-feira",
+      "hora": "2027-01-01T09:31:00-03:00"
     },
     {
-      "titulo": "Quando será o quinto dia útil de janeiro de 2027? Veja data para pagamentos dos salários",
+      "titulo": "Ano novo, regras novas: o que muda para MEIs, pequenas empresas, autônomos e quem quer se aposentar",
       "fonte": "g1",
-      "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/31/quando-sera-o-quinto-dia-util-de-janeiro-de-2027-veja-data-para-pagamentos-dos-salarios.ghtml",
-      "hora": "2026-12-31T00:00:00-03:00"
+      "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2027/01/01/o-que-muda-para-meis-pequenas-empresas-autonomos-e-quem-quer-se-aposentar.ghtml",
+      "hora": "2027-01-01T03:00:00-03:00"
+    },
+    {
+      "titulo": "Bolsa Família 2027: veja as datas de pagamento de janeiro e o calendário completo",
+      "fonte": "g1",
+      "url": "https://g1.globo.com/economia/noticia/2027/01/01/bolsa-familia-2027-veja-as-datas-de-pagamento.ghtml",
+      "hora": "2027-01-01T00:00:00-03:00"
     }
   ]
 }
