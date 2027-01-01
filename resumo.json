@@ -1,20 +1,20 @@
 {
-  "revisado": true,
-  "atualizadoEm": "2026-12-25",
-  "chamada": "Bolsa sobe e dólar recua com a nova equipe econômica",
-  "titulo": "Bolsa sobe 1,17% na semana do Natal e dólar cai a R$ 5,65, com a nova equipe econômica no radar",
-  "texto": "Na quarta-feira (23), último pregão antes do Natal, o Ibovespa subiu 0,63% e fechou aos 166.987 pontos. Na semana, mais curta por causa do feriado, a bolsa ganhou 1,17% e interrompeu três semanas seguidas de queda. Em dezembro, ainda recua 6,37%, mas no ano sobe 3,64%. O dólar caiu 0,10% na quarta e fechou a R$ 5,65, queda de 0,22% na semana. O principal motivo foi o anúncio da equipe do futuro ministro da Fazenda, Luiz Carlos Trabuco, com nomes como Samuel Pessôa e Felipe Salto, que animou os investidores. Do lado da inflação, a prévia de dezembro (IPCA-15) subiu 0,67% e fechou 2026 em 5,08%, acima do teto da meta, de 4,5%. A Selic segue em 13,75% ao ano, nível mantido pelo Copom na última reunião de 2026. Nesta última semana do ano, a B3 funciona de segunda (28) a quarta-feira (30) e só reabre em 4 de janeiro. O fim do ano é uma boa hora para olhar a carteira com calma e conferir se ela continua de acordo com os seus planos para 2027.",
-  "neblina": "A prévia da inflação fechou o ano acima do teto da meta, o que dificulta cortes de juros no curto prazo. O mercado também espera os primeiros sinais da nova equipe econômica sobre as contas públicas. O IPCA oficial de 2026 sai em 12 de janeiro, e o Copom volta a se reunir em 26 e 27 de janeiro.",
+  "revisado": false,
+  "atualizadoEm": "2027-01-01",
+  "chamada": "Bolsa termina o ano no azul e dólar sobe na reta final",
+  "titulo": "Bolsa fecha 2026 com alta de 4,33% e dólar termina o ano a R$ 5,73, numa semana curta e de pouco volume",
+  "texto": "Na quarta-feira (30), último pregão de 2026, o Ibovespa caiu 0,07% e fechou aos 168.104 pontos. Na semana, mais curta por causa do Ano Novo, a bolsa subiu 0,67%, a segunda semana seguida de alta. Em dezembro, recuou 5,74%, mas fechou o ano com ganho de 4,33%. O dólar subiu 0,92% na quarta e terminou o ano a R$ 5,73, alta de 1,46% na semana e de 4,39% em 2026. No último dia, pesaram a queda do petróleo, que derrubou as ações da Petrobras, e dados fracos no Brasil: o país fechou 12,8 mil vagas formais em novembro e a dívida pública bruta chegou a 83,6% do PIB. Nos Estados Unidos, a ata do Fed mostrou que a maioria dos dirigentes vê espaço para novas altas de juros em 2027. A Selic termina o ano em 13,75% ao ano, e não houve reunião do Copom nesta semana. O emprego mais fraco reforçou no mercado a aposta de cortes na Selic ao longo de 2027. A B3 volta a funcionar na segunda-feira (4). O começo do ano é uma boa hora para definir metas e conferir se a reserva de emergência está em dia antes de pensar em novos investimentos.",
+  "neblina": "As contas públicas seguem no centro das atenções: a dívida bruta está no maior nível desde 2021, e o mercado espera os primeiros sinais da nova equipe econômica. Nos Estados Unidos, a possibilidade de novas altas de juros pode fortalecer o dólar. A B3 reabre em 4 de janeiro, e o Copom faz a primeira reunião do ano em 26 e 27 de janeiro.",
   "cartoes": [
     {
       "rotulo": "IBOVESPA",
-      "valor": "166.987",
-      "nota": "+1,17% na semana"
+      "valor": "168.104",
+      "nota": "+0,67% na semana"
     },
     {
       "rotulo": "DÓLAR",
-      "valor": "R$ 5,65",
-      "nota": "-0,22% na semana"
+      "valor": "R$ 5,73",
+      "nota": "+1,46% na semana"
     },
     {
       "rotulo": "SELIC",
