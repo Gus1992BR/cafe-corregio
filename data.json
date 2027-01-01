@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-31T18:08-03:00",
+  "atualizadoEm": "2026-12-31T22:48-03:00",
   "humor": "calmo",
   "indicadores": {
     "selic": {
@@ -20,6 +20,12 @@
   },
   "manchetes": [
     {
+      "titulo": "Tragédia em Búzios: veja as 3 frentes de investigação da morte de goleiro do Santos",
+      "fonte": "InfoMoney",
+      "url": "https://www.infomoney.com.br/brasil/tragedia-em-buzios-veja-as-3-frentes-de-investigacao-da-morte-de-goleiro-do-santos/",
+      "hora": "2026-12-31T21:21:00-03:00"
+    },
+    {
       "titulo": "Governo de São Paulo sanciona orçamento de R$ 411,2 bilhões para 2027",
       "fonte": "InfoMoney",
       "url": "https://www.infomoney.com.br/politica/governo-de-sao-paulo-sanciona-orcamento-de-r-4112-bilhoes-para-2027/",
@@ -30,12 +36,6 @@
       "fonte": "InfoMoney",
       "url": "https://www.infomoney.com.br/mercados/apos-ano-dificil-bitcoin-pode-seguir-em-baixa-em-2027-dizem-analistas/",
       "hora": "2026-12-31T17:17:00-03:00"
-    },
-    {
-      "titulo": "Argélia, Namíbia, Gabão e Costa Rica abrem mercados para produtos do Brasil",
-      "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/mercados/argelia-namibia-gabao-e-costa-rica-abrem-mercados-para-produtos-do-brasil/",
-      "hora": "2026-12-31T15:27:00-03:00"
     },
     {
       "titulo": "Dívidas do MEI serão perdoadas automaticamente a partir desta sexta",
