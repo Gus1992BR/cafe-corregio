@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2027-01-01T18:31-03:00",
+  "atualizadoEm": "2027-01-01T22:50-03:00",
   "humor": "calmo",
   "indicadores": {
     "selic": {
@@ -20,10 +20,16 @@
   },
   "manchetes": [
     {
-      "titulo": "Ganhador da Mega da Virada nunca buscou R$ 162 milhões; veja o destino do dinheiro",
+      "titulo": "Com mercados fechados, Bitcoin cai 5% após novos ataques ao Irã",
       "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/consumo/rascunho-automatico-8/",
-      "hora": "2027-01-01T17:57:00-03:00"
+      "url": "https://www.infomoney.com.br/onde-investir/com-mercados-fechados-bitcoin-cai-5-apos-novos-ataques-ao-ira/",
+      "hora": "2027-01-01T21:28:21-03:00"
+    },
+    {
+      "titulo": "Petróleo: o que esperar dos preços após novo ataque dos EUA ao Irã",
+      "fonte": "InfoMoney",
+      "url": "https://www.infomoney.com.br/mercados/petroleo-fechamento-ano-eua-ira-01012027/",
+      "hora": "2027-01-01T21:09:59-03:00"
     },
     {
       "titulo": "Cartões de crédito terão novas regras a partir de janeiro",
@@ -48,12 +54,6 @@
       "fonte": "Agência Brasil",
       "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pacote-fiscal-veja-mudancas-que-comecam-valer-nesta-sexta-feira",
       "hora": "2027-01-01T09:31:00-03:00"
-    },
-    {
-      "titulo": "Ano novo, regras novas: o que muda para MEIs, pequenas empresas, autônomos e quem quer se aposentar",
-      "fonte": "g1",
-      "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2027/01/01/o-que-muda-para-meis-pequenas-empresas-autonomos-e-quem-quer-se-aposentar.ghtml",
-      "hora": "2027-01-01T03:00:00-03:00"
     }
   ]
 }
